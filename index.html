@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v13</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v14</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#192538;font:14px 'Segoe UI',Arial,sans-serif;--blue:#245ee8;--line:#dfe4ed;--muted:#657389;display:flex;flex-direction:column;height:100dvh;overflow:hidden}header,.row,button,nav,.tools,footer{display:flex;align-items:center;gap:9px}header{padding:0 22px;height:68px;border-bottom:1px solid var(--line);flex:none}b{font-size:18px;letter-spacing:-.55px}.badge{background:#edf3ff;color:var(--blue);font-size:11px;font-weight:700;padding:4px 7px;border-radius:5px}.grow{flex:1}button,input,select{font:inherit;color:inherit;border:1px solid #d9dfea;border-radius:8px;background:white;height:35px;padding:0 11px;min-width:0}button{cursor:pointer;justify-content:center;font-weight:550;font-size:13px;white-space:nowrap}button:hover,.tile:hover{background:#f1f6ff;border-color:#90b0fa;color:var(--blue)}button:disabled{opacity:.35;cursor:default}.primary,.primary:hover{background:var(--blue);color:white;border-color:transparent}.flat{border-color:transparent;background:transparent;padding:0 7px}svg{width:17px;height:17px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.brand{background:var(--blue);color:white;border-radius:10px;width:36px;height:36px;padding:6px;margin-right:3px}.sep{height:22px;border-left:1px solid var(--line);margin:0 6px}main{display:flex;min-height:0;flex:1}aside{width:276px;flex:none;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:21px 16px 12px;gap:13px}h2{font-size:16px;margin:0;letter-spacing:-.3px}.sub,footer,.hint{color:var(--muted);font-size:12px}.search{border:1px solid var(--line);border-radius:8px;padding-left:10px;color:#75849b;gap:0}.search input{border:none;width:100%;color:#203048}.tabs{display:flex;gap:4px;background:#eef1f6;padding:3px;border-radius:9px}.tabs button{flex:1;border:none;height:29px;background:none;font-size:12px;color:var(--muted);padding:0 4px}.tabs .active{color:#223047;background:white;box-shadow:0 1px 3px #1724451c}#list{overflow:auto;scrollbar-width:thin;flex:1;padding:0 3px 12px 0;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-content:start}.group{grid-column:1/-1;font-size:11px;letter-spacing:1px;font-weight:650;color:var(--muted);margin:9px 0 2px;text-transform:uppercase}.tile{display:block;text-align:left;height:112px;position:relative;padding:7px;font-size:12px;touch-action:pan-y;overflow:hidden;text-overflow:ellipsis}.tile img{width:100%;height:61px;object-fit:contain;display:block;margin-bottom:4px;pointer-events:none}.tile small{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:3px}.tile i{position:absolute;right:4px;top:4px;border:1px solid #e0e6f0;background:white;color:var(--blue);width:19px;height:19px;border-radius:5px;font:16px/17px Arial;text-align:center}.chosen{outline:2px solid var(--blue);outline-offset:-2px}section{flex:1;display:flex;flex-direction:column;min-width:0;background:#f3f5fa}nav{padding:12px 18px;background:white;border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:13px}label{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}input[type=number]{width:72px;padding:0 5px 0 9px;color:#192538}#space{position:relative;flex:1;overflow:auto;background:radial-gradient(#d5dbe6 .85px,transparent 1px) 0 0/18px 18px}#stage{position:relative;display:grid;place-items:center;min-width:100%;min-height:100%}#frame{position:relative;box-shadow:0 12px 28px #27355022,0 2px 6px #27355020}canvas{display:block;width:100%;height:100%;touch-action:none}.measure{position:absolute;display:flex;align-items:center;justify-content:center;color:#526078;gap:10px;font-size:12px;font-weight:600;white-space:nowrap;pointer-events:none}.measure:before,.measure:after{content:'';height:9px;background:linear-gradient(#a6b1c3,#a6b1c3) center/100% 1px no-repeat;flex:1;border-left:1px solid #a6b1c3}.measure:after{transform:rotate(180deg)}#mw{top:-32px;width:100%}#mh{left:-34px;top:50%;transform:translate(-50%,-50%) rotate(-90deg)}.tools{padding:9px 14px;background:white;border-top:1px solid var(--line);min-height:56px;flex-wrap:wrap;font-size:13px}footer{padding:9px 16px;border-top:1px solid var(--line);background:#fff}.hot{background:#edf4ff;box-shadow:inset 0 0 0 2px var(--blue)}#ghost{position:fixed;pointer-events:none;z-index:5;opacity:.85;transform:translate(-50%,-50%)}#note{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#17263c;color:white;padding:11px 18px;border-radius:9px;z-index:6}#note:empty{display:none}#grid.active{color:var(--blue);background:#e9f1ff}#list p{grid-column:1/-1;color:var(--muted);line-height:1.6}#sel{flex-wrap:wrap}#sel strong{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:1000px){aside{width:226px;padding:12px 9px}.optional{display:none}nav,header,.tools{gap:5px;padding:8px}button{padding:0 7px}.tile{font-size:11px}}
@@ -132,14 +132,23 @@
 .phone .tile small{letter-spacing:-.2px}
 .phone #tray .search input{padding-right:4px}
 @media(max-width:360px){.phone #tray .search input{padding-left:6px}.phone #boardPane #empty{padding-inline:2px}}
-@media(max-width:410px){.phone header .brand{display:none}.phone #see3,.phone #png{padding:0 7px}.phone header{padding:0 6px}} #viewer{border:none;border-radius:16px;padding:14px;color:#162336;width:min(96vw,960px);max-height:98dvh}#viewer::backdrop{background:#0c182c99}#projection{display:block;width:100%;height:min(68dvh,760px);background:#edf1f7;margin:12px 0;border-radius:8px}#viewer .row{justify-content:center;gap:6px}#viewer small{display:block;text-align:center;color:#53637b;margin-top:8px}#viewer button{min-height:44px}#viewer button.active{background:#2155cc;color:white}#projection{height:clamp(100px,calc(100vh - 205px),760px);height:clamp(100px,calc(100dvh - 205px),760px)}@media(max-height:450px){#viewer{padding:5px}#projection{margin:3px 0;height:calc(100dvh - 154px)}#viewer small{margin-top:2px}}#viewer button{padding:0 11px;background:#edf2fb;color:#24436e;border:0}#viewer #save3{background:#1755d2;color:white}#viewer .row{flex-wrap:nowrap}#viewer{box-shadow:0 25px 90px #091a3650}#viewTitle{font-size:16px}@media(max-width:490px){#viewer{padding:8px;width:98vw;max-width:98vw}#viewer button{padding:0 6px;font-size:12px}#viewTitle{font-size:13px}#viewer .row{gap:3px}}</style>
-<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v13</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
+@media(max-width:410px){.phone header .brand{display:none}.phone #see3,.phone #png{padding:0 7px}.phone header{padding:0 6px}} #viewer{border:none;border-radius:16px;padding:14px;color:#162336;width:min(96vw,960px);max-height:98dvh}#viewer::backdrop{background:#0c182c99}#projection{display:block;width:100%;height:min(68dvh,760px);background:#edf1f7;margin:12px 0;border-radius:8px}#viewer .row{justify-content:center;gap:6px}#viewer small{display:block;text-align:center;color:#53637b;margin-top:8px}#viewer button{min-height:44px}#viewer button.active{background:#2155cc;color:white}#projection{height:clamp(100px,calc(100vh - 205px),760px);height:clamp(100px,calc(100dvh - 205px),760px)}@media(max-height:450px){#viewer{padding:5px}#projection{margin:3px 0;height:calc(100dvh - 154px)}#viewer small{margin-top:2px}}#viewer button{padding:0 11px;background:#edf2fb;color:#24436e;border:0}#viewer #save3{background:#1755d2;color:white}#viewer .row{flex-wrap:nowrap}#viewer{box-shadow:0 25px 90px #091a3650}#viewTitle{font-size:16px}@media(max-width:490px){#viewer{padding:8px;width:98vw;max-width:98vw}#viewer button{padding:0 6px;font-size:12px}#viewTitle{font-size:13px}#viewer .row{gap:3px}}#viewer [hidden]{display:none!important}#modelbar,#modelbar .which{display:flex;align-items:center}#modelbar{gap:10px;border-top:1px solid #dde4ee;margin-top:9px;padding-top:10px;flex-wrap:wrap}#modelbar .which{background:#e9eef5;border-radius:9px;padding:3px}#modelbar .which button{min-height:34px;background:transparent;color:#50617a;font-size:13px;padding:0 14px}#modelbar .which button.active{background:#fff;color:#194eb9;box-shadow:0 1px 4px #25354a21}#watt14{width:auto;padding:6px 9px;height:38px;font-weight:600}#spec14{font-size:13px;color:#34445d;letter-spacing:.01em;margin-left:auto}
+#viewer:has(#modelbar:not([hidden])) #projection{height:clamp(120px,calc(100dvh - 261px),800px)}
+#projection{touch-action:none}#viewer button{cursor:pointer}
+@media(max-width:620px){#spec14{width:100%;text-align:center;font-size:12px}#modelbar{gap:7px;justify-content:space-between}#modelbar .which button{padding:0 9px}#viewer:has(#modelbar:not([hidden])) #projection{height:max(125px,calc(100dvh - 285px))}#viewer .row button{font-size:12px;padding:0 7px}}
+@media(max-height:480px){#viewer #modelbar{padding-top:3px;margin-top:3px}#viewer #modelbar button,#watt14{min-height:30px;height:30px}#viewer:has(#modelbar:not([hidden])) #projection{height:max(100px,calc(100dvh - 196px))}#viewer #spec14{display:none}}
+#viewer #place14{background:#2055c5;color:white;min-height:38px;padding:0 13px;font-size:13px}
+@media(max-width:380px){#viewer #projection+.row button{padding:0 5px;font-size:11.5px}}
+@media(max-width:620px){#modelbar #place14{padding:0 9px;font-size:12px}#modelbar #spec14{order:4;margin:0}#modelbar .which button{padding:0 6px;font-size:12px}#modelbar #watt14{width:71px;padding:3px;font-size:12px}}
+@media(max-width:353px){#modelbar{gap:5px}#modelbar #spec14{font-size:11px}#modelbar .which button{padding:0 4px;font-size:11.5px}#viewer #modelbar #place14{font-size:11.5px;padding:0 6px}#modelbar #watt14{width:66px}#viewer #projection+.row button{padding:0 4px;font-size:11px}#viewer:has(#modelbar:not([hidden])) #projection{height:max(110px,calc(100dvh - 290px))}}
+</style>
+<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v14</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
 <main><aside id="tray"><div class="row"><h2>Inventory</h2><span class="grow"></span><span id="count" class="sub"></span></div><div class="row search" data-i="search"><input type="search" id="query" placeholder="Search products or model codes"></div><div class="mobileOnly" id="chips"></div><div class="tabs"><button id="all" class="active">All items</button><button id="stored">Stored</button></div><div id="list"></div><button id="upload" data-i="plus">Add product</button></aside>
 <section><div class="settings"><select id="target" aria-label="Selected board"></select><button id="addBoard" class="primary" data-i="plus">Add board</button><button id="removeBoard" title="Return this board’s products to inventory and remove it">Remove</button><span class="grow"></span><label>Logo<select id="logo" aria-label="Logo width"><option value="1.3">1.3 ft</option><option value="1.5">1.5 ft</option><option value="1.8">1.8 ft</option><option value="2" id="large">2 ft</option></select></label><label>Footer<select id="foot" aria-label="Footer style"><option value="0">None</option><option value="1">1</option><option value="2">2</option></select></label><div id="papers" class="row" aria-label="Background"><span>Background</span><button id="paper1" title="Original stripes" aria-label="Original stripes"></button><button id="paper2" title="BG2 · Folds" aria-label="BG2 · Folds"></button><button id="paper3" title="BG3 · Gradient" aria-label="BG3 · Gradient"></button><button id="paper4" title="BG4 · Waves" aria-label="BG4 · Waves"></button></div><button class="mobileOnly" id="sizeBtn"></button></div><nav><label>W<input id="w" type="number" step="any"></label><button id="swap" class="flat" title="Swap width and height" data-i="swap"></button><label>H<input id="h" type="number" step="any"></label><select id="unit" aria-label="Board units"><option>ft</option><option>mm</option><option>in</option></select><select id="preset" aria-label="Preset size"><option value="">Presets</option><option>2 × 4 ft</option><option>4 × 4 ft</option><option>4 × 8 ft</option><option>3 × 5 ft</option></select><span class="grow"></span><button class="flat" id="grid" data-i="grid" title="Toggle 6 inch grid"><span class="optional">Grid</span></button><button id="empty" class="optional">Store this board</button><button id="clearAll" title="Move everything to inventory" data-i="box">Store all</button><button class="flat" id="reset" title="Reset to one empty 2 × 4 ft board" data-i="reset"></button></nav>
 <div id="space"><div id="stage"><div id="frame"><div class="measure" id="mw"></div><div class="measure" id="mh"></div><button id="label0"></button><button id="label1"></button><button id="label2"></button><button id="label3"></button><button id="label4"></button><canvas id="board"></canvas></div></div></div>
 <div class="tools"><div id="sel" class="row"></div><span class="grow"></span><button id="minus" class="flat" title="Zoom out">−</button><span id="zoom"></span><button id="plus" class="flat" title="Zoom in">+</button><button id="fit" data-i="fit">Fit</button></div>
 <footer><span id="status"></span><span class="grow"></span><span>Drag back to inventory to store · Arrow keys to nudge</span></footer><div class="mobileOnly" id="dock"></div></section></main><dialog id="mobilePanel" aria-labelledby="panelTitle"><div id="grip"><div class="row"><h2 id="panelTitle"></h2><span id="panelCount" class="sub"></span><span class="grow"></span><button class="flat" id="closePanel" aria-label="Close panel" autofocus>×</button></div></div><div class="mp" id="boardPane"></div><div class="mp" id="designPane"></div><div class="mp" id="morePane"></div></dialog><div id="note"></div><input hidden type="file" accept="image/png,image/webp,image/jpeg" id="photo"><input hidden type="file" accept=".json" id="file">
-<dialog id="export13" style="border:none;padding:12px;border-radius:14px;max-width:94vw"><img id="image13" alt="Board PNG preview" style="display:block;max-width:86vw;max-height:65dvh;margin:auto"><p style="font-size:13px;text-align:center">On mobile, press and hold the image to save it.</p><form method="dialog" style="display:flex;gap:12px;justify-content:center"><a id="download13" style="background:#1755d2;color:white;padding:12px;border-radius:8px;text-decoration:none">Save PNG</a><button>Back</button></form></dialog><dialog id="viewer"><div class="row"><b id="viewTitle"></b><span class="grow"></span><button id="magnify" title="Zoom">1×</button><button id="save3">PNG</button><button id="exit3">Close</button></div><canvas id="projection"></canvas><div class="row"><button id="front3">Front</button><button id="left3">Left 35°</button><button id="angle3">Right 35°</button><button id="side3">Side</button></div><small id="note3">Mounts, tilt and recessed rims are estimated. Custom photos are flat.</small></dialog><script type="text/javascript">/*The MIT License
+<dialog id="export13" style="border:none;padding:12px;border-radius:14px;max-width:94vw"><img id="image13" alt="Board PNG preview" style="display:block;max-width:86vw;max-height:65dvh;margin:auto"><p style="font-size:13px;text-align:center">On mobile, press and hold the image to save it.</p><form method="dialog" style="display:flex;gap:12px;justify-content:center"><a id="download13" style="background:#1755d2;color:white;padding:12px;border-radius:8px;text-decoration:none">Save PNG</a><button>Back</button></form></dialog><dialog id="viewer"><div class="row"><b id="viewTitle"></b><span class="grow"></span><button id="magnify" title="Zoom">1×</button><button id="save3">PNG</button><button id="exit3">Close</button></div><div id="modelbar"><div class="which"><button id="whole14">Board</button><button id="part14">EVOLUTION</button></div><select id="watt14" aria-label="EVOLUTION model"><option value="48">100W</option><option value="49">150W</option><option value="50">200W</option></select><span id="spec14"></span><button id="place14">Add to board</button></div><canvas id="projection"></canvas><div class="row"><button id="front3">Front</button><button id="left3">Left 35°</button><button id="angle3">Right 35°</button><button id="side3">Side</button><button id="fifth14" hidden>Mount</button><button id="sixth14" hidden>Low</button></div><small id="note3">Mounts, tilt and recessed rims are estimated. Custom photos are flat.</small></dialog><script type="text/javascript">/*The MIT License
 
 Copyright © 2010-2023 three.js authors
 
@@ -177,7 +186,7 @@ const specs=[
 ['Recessed S',312,145,69,68,1],['Recessed M',306,262,81,81,1],['Recessed L',303,391,101,101,1],['Surface L',405,109,123,122,1],['Surface M',424,267,97,96,1],['Surface S',435,416,75,75,1],
 ['KELUAR',584,139,256,76,2],['Twin LED',900,151,107,51,2],['Emergency bar',646,246,115,39,2],['Square LED',624,316,53,53,2],['Round LED',735,319,45,46,2],['Twin spot',883,241,137,141,2],
 ['Batten 1 ft',540,396,137,21,3],['Batten 2 ft',540,424,270,22,3],['Batten 3 ft',540,450,403,22,3],['Batten 4 ft',540,477,536,22,3]]
-const catalog=[{"g":0,"name":"Floodlight ULTRA 100W","code":"BSFL-8100-1/ULT","dims":"290 × 214 × 47 mm","w":214,"h":290},{"g":0,"name":"Floodlight ULTRA 150W","code":"BSFL-8150-1/ULT","dims":"320 × 260 × 55 mm","w":260,"h":320},{"g":0,"name":"Floodlight ULTRA 200W","code":"BSFL-8200-1/ULT","dims":"372 × 267 × 55 mm","w":267,"h":372},{"g":0,"name":"Floodlight ULTRA 300W","code":"BSFL-8300-1/ULT","dims":"432 × 318 × 55 mm","w":318,"h":432},{"g":1,"name":"Flood Light ECO 50W","code":"BSFL-3050-2/ECO","dims":"167 × 202 × 31 mm","w":202,"h":167},{"g":1,"name":"Flood Light ECO 100W","code":"BSFL-3100-2/ECO","dims":"221 × 262 × 34 mm","w":262,"h":221},{"g":1,"name":"Flood Light ECO 150W","code":"BSFL-3150-2/ECO","dims":"256 × 300 × 38 mm","w":300,"h":256},{"g":1,"name":"Flood Light ECO 200W","code":"BSFL-3200-2/ECO","dims":"290 × 322 × 40 mm","w":322,"h":290},{"g":1,"name":"Flood Light ECO 300W","code":"BSFL-3300-2/ECO","dims":"319 × 429 × 40 mm","w":429,"h":319},{"g":1,"name":"Flood Light ECO 400W","code":"BSFL-3400-2/ECO","dims":"375 × 494 × 44 mm","w":494,"h":375},{"g":1,"name":"Flood Light ECO 500W","code":"BSFL-3500-2/ECO","dims":"421 × 564 × 51 mm","w":564,"h":421},{"g":2,"name":"Flood Light EVOLUTION 30W","code":"BSFL-8030/EVL","dims":"136 × 181 × 26 mm","w":181,"h":136},{"g":2,"name":"Flood Light EVOLUTION 50W","code":"BSFL-8050/EVL","dims":"158 × 201 × 27 mm","w":201,"h":158},{"g":2,"name":"Flood Light EVOLUTION 100W","code":"BSFL-8100/EVL","dims":"209 × 254 × 27 mm","w":254,"h":209},{"g":2,"name":"Flood Light EVOLUTION 150W","code":"BSFL-8150/EVL","dims":"248 × 327 × 30 mm","w":327,"h":248},{"g":2,"name":"Flood Light EVOLUTION 200W","code":"BSFL-8200/EVL","dims":"291 × 387 × 31 mm","w":387,"h":291},{"g":2,"name":"Flood Light EVOLUTION 300W","code":"BSFL-8300/EVL","dims":"327 × 453 × 33 mm","w":453,"h":327},{"g":3,"name":"Flood Light 3C 30W","code":"BSFL-8030/3C","dims":"109 × 181 × 27 mm","w":181,"h":109},{"g":3,"name":"Flood Light 3C 50W","code":"BSFL-8050/3C","dims":"129 × 201 × 27 mm","w":201,"h":129},{"g":3,"name":"Flood Light 3C 100W","code":"BSFL-8100/3C","dims":"179 × 254 × 27 mm","w":254,"h":179},{"g":3,"name":"Flood Light 3C 150W","code":"BSFL-8150/3C","dims":"216 × 304 × 30 mm","w":304,"h":216},{"g":3,"name":"Flood Light 3C 200W","code":"BSFL-8200/3C","dims":"253 × 407 × 30 mm","w":407,"h":253},{"g":3,"name":"Flood Light 3C 300W","code":"BSFL-8300/3C","dims":"289 × 454 × 30 mm","w":454,"h":289},{"g":4,"name":"Recessed Down Light (R) 4 inch 12W","code":"BS-1060R/12W","dims":"146 × 24 mm","w":146,"h":146,"sprite":3},{"g":4,"name":"Recessed Down Light (R) 6 inch 18W","code":"BS-1080R/18W","dims":"176 × 25 mm","w":176,"h":176,"sprite":4},{"g":4,"name":"Recessed Down Light (R) 8 inch 24W","code":"BS-1099R/24W","dims":"225 × 25.5 mm","w":225,"h":225,"sprite":5},{"g":4,"name":"Surface Down Light (R) 6 inch 12W","code":"BS-1060R-SF/12W","dims":"175 × 35 mm","w":175,"h":175,"sprite":8},{"g":4,"name":"Surface Down Light (R) 8 inch 18W","code":"BS-1080R-SF/18W","dims":"225 × 35 mm","w":225,"h":225,"sprite":7},{"g":4,"name":"Surface Down Light (R) 12 inch 28W","code":"BS-1280R-SF/28W","dims":"289 × 35 mm","w":289,"h":289,"sprite":6},{"g":5,"name":"KELUAR Sign","code":"BKR330","dims":"563 × 168 × 33 mm","w":563,"h":168,"sprite":9},{"g":5,"name":"Twin Lamp Emergency Light","code":"BEL99","dims":"233 × 98 × 68.2 mm","w":233,"h":98,"sprite":10},{"g":5,"name":"Surface Box Up Emergency Light","code":"BEL338","dims":"255.5 × 90 × 50.7 mm","w":255.5,"h":90,"sprite":11},{"g":5,"name":"Surface High Power Emergency Light","code":"BEL448","dims":"150 × 150 × 35 mm","w":150,"h":150,"sprite":12},{"g":5,"name":"Recessed High Power Emergency Light","code":"BEL228","dims":"95 × 60 mm","w":95,"h":95,"sprite":13},{"g":5,"name":"Twin Lamp LED Emergency Light","code":"BEL66P","dims":"270 × 300 × 55 mm","w":270,"h":300,"sprite":14},{"g":6,"name":"T5 Fitting 1 ft","code":"BS-T5105","dims":"300 × 22 × 35 mm","w":300,"h":22,"sprite":15},{"g":6,"name":"T5 Fitting 2 ft","code":"BS-T5209","dims":"600 × 22 × 35 mm","w":600,"h":22,"sprite":16},{"g":6,"name":"T5 Fitting 3 ft","code":"BS-T5314","dims":"900 × 22 × 35 mm","w":900,"h":22,"sprite":17},{"g":6,"name":"T5 Fitting 4 ft","code":"BS-T5418","dims":"1200 × 22 × 35 mm","w":1200,"h":22,"sprite":18},{"g":5,"name":"Surface KELUAR Sign","code":"BKR218C-KM","w":575,"h":225,"dims":"575 × 225 × 25 mm"},{"g":5,"name":"Surface KELUAR Sign Short","code":"BKR218C/D-KLR","w":355,"h":240,"dims":"355 × 240 × 25 mm"},{"g":5,"name":"Surface Box Up LED Emergency Light","code":"BEL908","w":362,"h":116,"dims":"362 × 116 × 80 mm"},{"l":546,"w":213,"d":135,"h":386,"g":8,"name":"Street Light ULTRA 100W","code":"BSSL-8100/ULT","dims":"546 x 213 x 135 mm"},{"l":670,"w":293,"d":150,"h":456,"g":8,"name":"Street Light ULTRA 150W","code":"BSSL-8150/ULT","dims":"670 x 293 x 150 mm"},{"l":675,"w":295,"d":150,"h":458,"g":8,"name":"Street Light ULTRA 200W","code":"BSSL-8200/ULT","dims":"675 x 295 x 150 mm"},{"l":567,"w":179,"d":99,"h":373,"g":9,"name":"Street Light ECO 100W","code":"BSSL-1100-1/ECO","dims":"567 x 179 x 99 mm"},{"l":633,"w":203,"d":99,"h":405,"g":9,"name":"Street Light ECO 150W","code":"BSSL-1150-1/ECO","dims":"633 x 203 x 99 mm"},{"l":624,"w":234,"d":92,"h":396,"g":9,"name":"Street Light ECO 200W","code":"BSSL-1200-1/ECO","dims":"624 x 234 x 92 mm"},{"l":486,"w":185,"d":72,"h":317,"g":10,"name":"LED Street Light EVOLUTION 100W","code":"BSSL-1100/EVL","dims":"486 x 185 x 72 mm"},{"l":575,"w":212,"d":72,"h":359,"g":10,"name":"LED Street Light EVOLUTION 150W","code":"BSSL-1150/EVL","dims":"575 x 212 x 72 mm"},{"l":628,"w":237,"d":72,"h":385,"g":10,"name":"LED Street Light EVOLUTION 200W","code":"BSSL-1200/EVL","dims":"628 x 237 x 72 mm"}],legacy=[0,6,15,23,24,25,28,27,26,29,30,31,32,33,34,35,36,37,38]
+const catalog=[{"g":0,"name":"Floodlight ULTRA 100W","code":"BSFL-8100-1/ULT","dims":"290 × 214 × 47 mm","w":214,"h":290},{"g":0,"name":"Floodlight ULTRA 150W","code":"BSFL-8150-1/ULT","dims":"320 × 260 × 55 mm","w":260,"h":320},{"g":0,"name":"Floodlight ULTRA 200W","code":"BSFL-8200-1/ULT","dims":"372 × 267 × 55 mm","w":267,"h":372},{"g":0,"name":"Floodlight ULTRA 300W","code":"BSFL-8300-1/ULT","dims":"432 × 318 × 55 mm","w":318,"h":432},{"g":1,"name":"Flood Light ECO 50W","code":"BSFL-3050-2/ECO","dims":"167 × 202 × 31 mm","w":202,"h":167},{"g":1,"name":"Flood Light ECO 100W","code":"BSFL-3100-2/ECO","dims":"221 × 262 × 34 mm","w":262,"h":221},{"g":1,"name":"Flood Light ECO 150W","code":"BSFL-3150-2/ECO","dims":"256 × 300 × 38 mm","w":300,"h":256},{"g":1,"name":"Flood Light ECO 200W","code":"BSFL-3200-2/ECO","dims":"290 × 322 × 40 mm","w":322,"h":290},{"g":1,"name":"Flood Light ECO 300W","code":"BSFL-3300-2/ECO","dims":"319 × 429 × 40 mm","w":429,"h":319},{"g":1,"name":"Flood Light ECO 400W","code":"BSFL-3400-2/ECO","dims":"375 × 494 × 44 mm","w":494,"h":375},{"g":1,"name":"Flood Light ECO 500W","code":"BSFL-3500-2/ECO","dims":"421 × 564 × 51 mm","w":564,"h":421},{"g":2,"name":"Flood Light EVOLUTION 30W","code":"BSFL-8030/EVL","dims":"136 × 181 × 26 mm","w":181,"h":136},{"g":2,"name":"Flood Light EVOLUTION 50W","code":"BSFL-8050/EVL","dims":"158 × 201 × 27 mm","w":201,"h":158},{"g":2,"name":"Flood Light EVOLUTION 100W","code":"BSFL-8100/EVL","dims":"209 × 254 × 27 mm","w":254,"h":209},{"g":2,"name":"Flood Light EVOLUTION 150W","code":"BSFL-8150/EVL","dims":"248 × 327 × 30 mm","w":327,"h":248},{"g":2,"name":"Flood Light EVOLUTION 200W","code":"BSFL-8200/EVL","dims":"291 × 387 × 31 mm","w":387,"h":291},{"g":2,"name":"Flood Light EVOLUTION 300W","code":"BSFL-8300/EVL","dims":"327 × 453 × 33 mm","w":453,"h":327},{"g":3,"name":"Flood Light 3C 30W","code":"BSFL-8030/3C","dims":"109 × 181 × 27 mm","w":181,"h":109},{"g":3,"name":"Flood Light 3C 50W","code":"BSFL-8050/3C","dims":"129 × 201 × 27 mm","w":201,"h":129},{"g":3,"name":"Flood Light 3C 100W","code":"BSFL-8100/3C","dims":"179 × 254 × 27 mm","w":254,"h":179},{"g":3,"name":"Flood Light 3C 150W","code":"BSFL-8150/3C","dims":"216 × 304 × 30 mm","w":304,"h":216},{"g":3,"name":"Flood Light 3C 200W","code":"BSFL-8200/3C","dims":"253 × 407 × 30 mm","w":407,"h":253},{"g":3,"name":"Flood Light 3C 300W","code":"BSFL-8300/3C","dims":"289 × 454 × 30 mm","w":454,"h":289},{"g":4,"name":"Recessed Down Light (R) 4 inch 12W","code":"BS-1060R/12W","dims":"146 × 24 mm","w":146,"h":146,"sprite":3},{"g":4,"name":"Recessed Down Light (R) 6 inch 18W","code":"BS-1080R/18W","dims":"176 × 25 mm","w":176,"h":176,"sprite":4},{"g":4,"name":"Recessed Down Light (R) 8 inch 24W","code":"BS-1099R/24W","dims":"225 × 25.5 mm","w":225,"h":225,"sprite":5},{"g":4,"name":"Surface Down Light (R) 6 inch 12W","code":"BS-1060R-SF/12W","dims":"175 × 35 mm","w":175,"h":175,"sprite":8},{"g":4,"name":"Surface Down Light (R) 8 inch 18W","code":"BS-1080R-SF/18W","dims":"225 × 35 mm","w":225,"h":225,"sprite":7},{"g":4,"name":"Surface Down Light (R) 12 inch 28W","code":"BS-1280R-SF/28W","dims":"289 × 35 mm","w":289,"h":289,"sprite":6},{"g":5,"name":"KELUAR Sign","code":"BKR330","dims":"563 × 168 × 33 mm","w":563,"h":168,"sprite":9},{"g":5,"name":"Twin Lamp Emergency Light","code":"BEL99","dims":"233 × 98 × 68.2 mm","w":233,"h":98,"sprite":10},{"g":5,"name":"Surface Box Up Emergency Light","code":"BEL338","dims":"255.5 × 90 × 50.7 mm","w":255.5,"h":90,"sprite":11},{"g":5,"name":"Surface High Power Emergency Light","code":"BEL448","dims":"150 × 150 × 35 mm","w":150,"h":150,"sprite":12},{"g":5,"name":"Recessed High Power Emergency Light","code":"BEL228","dims":"95 × 60 mm","w":95,"h":95,"sprite":13},{"g":5,"name":"Twin Lamp LED Emergency Light","code":"BEL66P","dims":"270 × 300 × 55 mm","w":270,"h":300,"sprite":14},{"g":6,"name":"T5 Fitting 1 ft","code":"BS-T5105","dims":"300 × 22 × 35 mm","w":300,"h":22,"sprite":15},{"g":6,"name":"T5 Fitting 2 ft","code":"BS-T5209","dims":"600 × 22 × 35 mm","w":600,"h":22,"sprite":16},{"g":6,"name":"T5 Fitting 3 ft","code":"BS-T5314","dims":"900 × 22 × 35 mm","w":900,"h":22,"sprite":17},{"g":6,"name":"T5 Fitting 4 ft","code":"BS-T5418","dims":"1200 × 22 × 35 mm","w":1200,"h":22,"sprite":18},{"g":5,"name":"Surface KELUAR Sign","code":"BKR218C-KM","w":575,"h":225,"dims":"575 × 225 × 25 mm"},{"g":5,"name":"Surface KELUAR Sign Short","code":"BKR218C/D-KLR","w":355,"h":240,"dims":"355 × 240 × 25 mm"},{"g":5,"name":"Surface Box Up LED Emergency Light","code":"BEL908","w":362,"h":116,"dims":"362 × 116 × 80 mm"},{"l":546,"w":213,"d":135,"h":386,"g":8,"name":"Street Light ULTRA 100W","code":"BSSL-8100/ULT","dims":"546 x 213 x 135 mm"},{"l":670,"w":293,"d":150,"h":456,"g":8,"name":"Street Light ULTRA 150W","code":"BSSL-8150/ULT","dims":"670 x 293 x 150 mm"},{"l":675,"w":295,"d":150,"h":458,"g":8,"name":"Street Light ULTRA 200W","code":"BSSL-8200/ULT","dims":"675 x 295 x 150 mm"},{"l":567,"w":179,"d":99,"h":373,"g":9,"name":"Street Light ECO 100W","code":"BSSL-1100-1/ECO","dims":"567 x 179 x 99 mm"},{"l":633,"w":203,"d":99,"h":405,"g":9,"name":"Street Light ECO 150W","code":"BSSL-1150-1/ECO","dims":"633 x 203 x 99 mm"},{"l":624,"w":234,"d":92,"h":396,"g":9,"name":"Street Light ECO 200W","code":"BSSL-1200-1/ECO","dims":"624 x 234 x 92 mm"},{"l":486,"w":186,"d":72,"h":189,"g":10,"name":"LED Street Light EVOLUTION 100W","code":"BSSL-1100/EVL","dims":"486 x 186 x 72 mm"},{"l":575,"w":211,"d":72,"h":218,"g":10,"name":"LED Street Light EVOLUTION 150W","code":"BSSL-1150/EVL","dims":"575 x 211 x 72 mm"},{"l":628,"w":236,"d":72,"h":240,"g":10,"name":"LED Street Light EVOLUTION 200W","code":"BSSL-1200/EVL","dims":"628 x 236 x 72 mm"}],legacy=[0,6,15,23,24,25,28,27,26,29,30,31,32,33,34,35,36,37,38]
 const names=['Floodlight ULTRA','Floodlight ECO','Floodlight EVOLUTION','Floodlight 3C','Down Light Round','Emergency Light','LED Battens › Casing','My products','Street Light ULTRA','LED Street Light ECO','LED Street Light EVOLUTION'],load=src=>new Promise((ok,no)=>{let i=new Image;i.onload=()=>ok(i);i.onerror=no;i.src=src}),canvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h}),px=304.8/135,fresh=()=>({w:609.6,h:1219.2,logo:1.8,paper:1,foot:0}),initial=()=>({placed:[],boards:[fresh()],n:1,active:0,items:catalog.map(({name,g,w,h},id)=>({name,id,g,b:0,x:0,y:0,w,h,r:0,on:false}))})
 let s=initial(),images=[],selected=null,stored=false,grid=false,z=1,historyList=[],future=[],drag=null,timer,scale=1
 const board=$('board'),space=$('space'),sel=()=>selected?.on&&s.placed.includes(selected)?selected:null,snapshot=()=>JSON.stringify(s),unit=()=>({ft:304.8,mm:1,in:25.4}[$('unit').value]),fmt=n=>+(n/unit()).toFixed(3),clamp=(v,l,h)=>Math.min(h,Math.max(l,v)),size=a=>{let t=a.r*Math.PI/180,c=Math.abs(Math.cos(t)),u=Math.abs(Math.sin(t));return [a.w*c+a.h*u,a.h*c+a.w*u]}
@@ -206,7 +215,9 @@ function change(fn){let old=snapshot();fn();commit(old)}
 function back(from,to){if(!from.length)return;to.push(snapshot());s=JSON.parse(from.pop());selected=null;refresh()}
 $('undo').onclick=()=>back(historyList,future);$('redo').onclick=()=>back(future,historyList)
 const shells=new Map()
+let drawEV14,openEV14
 function mounted(c,a,C,S){
+ if(a.id>=48&&a.id<=50&&C===1&&S===0&&drawEV14&&drawEV14(c,a))return
  const p=catalog[a.id],w=a.w,L=p.l*a.h/p.h,D=p.d*.65*a.h/p.h,r=a.r*Math.PI/180,u=Math.cos(r),v=Math.sin(r),m=36*a.h/p.h,b=a.h/2-m,arm=L*.13
  c.save();c.translate(C*a.x,a.y)
  const line=(x,y,X,Y,t,col)=>{c.lineWidth=t;c.strokeStyle=col;c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke()}
@@ -335,7 +346,7 @@ function street13(parent,id,w,h,d){
   const steel=mat(0xbcc1ca,.59,.29), graphite=mat(0x303442,.4,.5), dark=mat(0x191f27,.3,.5)
   const plate=group(parent)
   if(id>=48){
-    evolution(plate,w,h,d)
+    evolution14(plate,id)
     return
   }
   const ultra=id<45, straight=ultra||id===47
@@ -421,70 +432,295 @@ function street13(parent,id,w,h,d){
     }
     for(let n=0;n<2;n++)box(head,2.7,12,1.6,sign*(w*.337+n*9),y0+body*.355,front-14,dark,1)
   }
-  function evolution(g,widthEV,lengthEV,depthEV){
-  const cast=mat(0x555f6e,.42,.49), rim=mat(0x303947,.52,.37),
-    black=mat(0x1e2630,.26,.62), silver=mat(0xb0bac5,.68,.29),
-    lens=mat(0xc9d4df,.18,.25), mid=mat(0x727e8c,.51,.43)
-  // 110 mm wall socket + 376 mm from tilt axis to nose.
-  box(g,109,98,8,0,0,4,cast,8)
-  cyl(g,39,42,8,0,0,11,cast,'z')
-  function fastener(parent,x,y,z,r){
-    cyl(parent,r*1.25,r*1.25,1.7,x,y,z,silver,'z')
-    const head=new THREE.Mesh(new THREE.CylinderGeometry(r,r,r*.76,6),silver)
-    head.rotation.x=Math.PI/2;head.position.set(x,y,z+.8+r*.38);parent.add(head)
-    cyl(parent,r*.42,r*.42,.4,x,y,z+1.05+r*.76,black,'z')
-  }
-  for(const x of [-43,43])for(const y of [-37,37])fastener(g,x,y,9,5.6)
-  cyl(g,30,33,86,0,0,55,cast,'z')
-  cyl(g,33,33,3,0,0,18,mid,'z')
-  for(const z of [36,76]){
-    cyl(g,8,8,7,0,-32,z,mid,'y')
-    cyl(g,6,6,4,0,-37,z,silver,'y')
-    cyl(g,2.7,2.7,.6,0,-39.2,z,black,'y')
-  }
-  cyl(g,26,26,72,0,0,110,cast,'x')
-  for(const side of [-1,1]){
-    cyl(g,18,18,3,side*37,0,110,rim,'x')
-    cyl(g,10,10,5,side*40,0,110,silver,'x')
-    cyl(g,4,4,.8,side*42.7,0,110,black,'x')
-  }
-  const h=group(g);h.position.z=110;h.rotation.x=65*Math.PI/180;h.scale.set(widthEV/184,(lengthEV-110)/376,depthEV/72)
-  box(h,51,67,41,0,28,0,cast,7)
-  box(h,88,32,12,0,35,21,cast,7)
-  for(const x of [-33,33])fastener(h,x,33,28,5)
-  // Die-cast back, stepped bezel and gasket. Local +Z faces down and out.
-  function shell(w,tip,y0,y1,z0,z1,m,b){
-    const p=new THREE.Shape()
-    p.moveTo(-w+22,y0);p.lineTo(w-22,y0)
-    p.quadraticCurveTo(w,y0,w,y0+24)
-    p.bezierCurveTo(w+1,y0+100,tip+4,y1-77,tip,y1-36)
-    p.quadraticCurveTo(tip-2,y1,tip-35,y1)
-    p.lineTo(-tip+35,y1);p.quadraticCurveTo(-tip+2,y1,-tip,y1-36)
-    p.bezierCurveTo(-tip-4,y1-77,-w-1,y0+100,-w,y0+24)
-    p.quadraticCurveTo(-w,y0,-w+22,y0)
-    const mesh=new THREE.Mesh(new THREE.ExtrudeGeometry(p,{depth:z1-z0-2*b,bevelEnabled:true,bevelSegments:4,bevelThickness:b,bevelSize:b,curveSegments:14}),m)
-    mesh.position.z=z0+b;h.add(mesh)
-  }
-  shell(81,65,20,369,-36,9,cast,10)
-  shell(90,73,44,374,5,23,cast,2)
-  shell(89,72,46,373,23,28,black,1.5)
-  shell(87,71,47,372,28,33,rim,1.2)
-  shell(78,62,55,364,33,35,lens,.7)
-  const face=new THREE.Mesh(new THREE.PlaneGeometry(151,299,1,48),photo(id,.097,.035,.898,id===48?.647:id===49?.669:.689))
-  const pos=face.geometry.attributes.position
-  for(let i=0;i<pos.count;i++)pos.setX(i,pos.getX(i)*(1-.21*Math.pow(pos.getY(i)/299+.5,1.6)))
-  pos.needsUpdate=true;face.position.set(0,207,36);h.add(face)
-  for(const sign of [-1,1]){
-    for(const [x,y] of [[82,55],[84,99],[83,148],[81,199],[78,250],[74,300],[65,346],[24,367]]){
-      cyl(h,3.1,3.1,1.5,x*sign,y,33.8,silver,'z')
-      cyl(h,1.25,1.25,.55,x*sign,y,34.7,black,'z')
-    }
-    for(const x of [30,44])box(h,3,270,6,x*sign,200,-33,mid,1.3)
-  }
 }
-
+// Coordinates in the straight RL-G drawing: X across the casting, Y from the mounting
+// surface towards the nose, +Z towards the optics. The socket stays fixed when installed.
+function evolution14(root,id,installed=true){
+ const i=id-48,L=[486,575,628][i],W=[186,211,236][i],B=W/2,
+ labelW=[147,170,194][i],labelH=[56,65,80][i],labelY=[173,193,194][i],
+ foot=[116,136,136][i],edge=foot+41,head=group(root)
+ if(installed){
+  root.rotation.x=Math.PI/2
+  const pivot=new T.Vector3(0,edge,-20)
+  head.rotation.x=-25*Math.PI/180
+  head.position.copy(pivot).sub(pivot.clone().applyEuler(head.rotation))
+ }
+ const alloy=mat(0x687384,.28,.55),rib=mat(0x728091,.25,.48),
+ seal=mat(0x1a222d,.1,.6),trim=mat(0x394253,.24,.39),black=mat(0x101722,.15,.59),
+ stainless=mat(0xc0c9d5,.45,.28),nickel=mat(0x929fb0,.44,.32),
+ porcelain=mat(0xe4edf8,.02,.37),prism=mat(0xd7e3ee,.12,.28),highlight=mat(0xf6fbff,.08,.22)
+ porcelain.emissive.setHex(0x5d6270);prism.emissive.setHex(0x565d6d)
+ const tau=2*Math.PI
+ function obj(g,geo,m,x=0,y=0,z=0){return mesh(g,geo,m,x,y,z)}
+ function rounded(w,h,r){
+  const a=w/2,b=h/2,p=new T.Shape()
+  p.moveTo(-a+r,-b);p.lineTo(a-r,-b);p.quadraticCurveTo(a,-b,a,-b+r)
+  p.lineTo(a,b-r);p.quadraticCurveTo(a,b,a-r,b);p.lineTo(-a+r,b)
+  p.quadraticCurveTo(-a,b,-a,b-r);p.lineTo(-a,-b+r);p.quadraticCurveTo(-a,-b,-a+r,-b)
+  return p
+ }
+ function cast(g,path,z0,z1,m,b=0){
+  const geo=new T.ExtrudeGeometry(path,{depth:z1-z0-2*b,curveSegments:24,bevelEnabled:b>0,bevelThickness:b,bevelSize:b,bevelSegments:4})
+  geo.translate(0,0,z0+b);return obj(g,geo,m)
+ }
+ // Sweep closed cross-sections, smoothing around a rounded edge. Every section
+ // uses the same perimeter topology. End caps have their own normals.
+ function loft(g,rings,m){
+  let pos=[],idx=[],n=rings[0].length
+  for(let [j,ring] of rings.entries()){
+   for(let [k,v] of ring.entries()){
+    pos.push(...v)
+    if(j){let a=(j-1)*n+k,b=(j-1)*n+(k+1)%n;idx.push(a,b,b+n,a,b+n,a+n)}
+   }
+  }
+  for(let j of [0,rings.length-1]){
+   let start=pos.length/3;for(let v of rings[j])pos.push(...v)
+   if(n>20&&n%2===1){
+    const tri=(a,b,c)=>idx.push(start+a,start+(j?b:c),start+(j?c:b))
+    for(let k=0;k<(n-1)/2;k++){tri(k,k+1,n-k-1);if(k+1<n-k-2)tri(k+1,n-k-2,n-k-1)}
+   }else for(let k=1;k<n-1;k++)idx.push(start,start+k+(j?0:1),start+k+(j?1:0))
+  }
+  let geo=new T.BufferGeometry()
+  geo.setAttribute('position',new T.Float32BufferAttribute(pos,3));geo.setIndex(idx);geo.computeVertexNormals()
+  m.side=T.DoubleSide
+  return obj(g,geo,m)
+ }
+ // Nose, side bow and rounded shoulders traced as stations on the three drawings.
+ const tip=B-[17,19,20][i], shoulder=B-[5,7,10][i]
+ const half=(t)=>B-(B-tip)*Math.pow(Math.max(0,(t-.16)/.74),1.84)-(B-shoulder)*Math.pow(Math.max(0,1-t/.16),3)
+ const len=L-edge
+ function contour(bottom,inset,topCut,z,back=false){
+  const pts=[],at=(x,y)=>pts.push([x,y,typeof z==='function'?z(y,x):z])
+  if(back){
+   for(let n=0;n<=20;n++){
+    let a=n/20*Math.PI/2
+    at(54+(shoulder-54)*Math.sin(a)-inset,foot+inset+(41-inset)*(1-Math.cos(a)))
+   }
+  }else{
+   for(let j=0;j<=6;j++){let a=j*Math.PI/12;at(half((bottom+5-edge)/len)-inset-5+5*Math.sin(a),bottom+5-5*Math.cos(a))}
+  }
+  let y0=back?edge:bottom+5, yn=L-topCut-36
+  for(let n=1;n<=40;n++){
+   const y=y0+(yn-y0)*n/40
+   at(half((y-edge)/len)-inset,y)
+  }
+  let a=half((yn-edge)/len)-inset
+  for(let n=1;n<=22;n++){
+   let t=n/22,u=1-t
+   at(a*u*u*u+3*(a-4)*u*u*t+3*(a-14)*u*t*t+(a-38)*t*t*t,yn+3*29*u*u*t+3*33*u*t*t+34*t*t*t)
+  }
+  const x=a-38
+  for(let n=1;n<=12;n++)at(x*(1-n/12),L-topCut-2*(1-n/12)**2)
+  return pts.concat(pts.slice(0,-1).reverse().map(([x,y,z])=>[-x,y,z]))
+ }
+ const rear=y=>-1.9+2.7*((y-edge)/len-.5)**2
+ const front=y=>16+5.8*Math.pow(Math.max(0,(L-y)/len),2.4)
+ const tail=y=>-20+Math.sqrt(Math.max(0,42*42-(edge-y)**2))
+ // A variable-section thin casting with rolled edges, instead of a constant-depth slab.
+ const shell=loft(head,[[2,0],[.75,.045],[0,.18],[0,.78],[.35,.91],[1,.98],[2,1]].map(([off,t])=>
+  contour(0,off,off,y=>rear(y)+(front(y)-5.1-rear(y))*t,true)),alloy)
+ // Form the narrow changing section of the cradle below the lens.
+ const pa=shell.geometry.attributes.position
+ for(let k=0;k<pa.count;k++){
+  let y=pa.getY(k)
+  if(y<edge){
+   const f=(pa.getZ(k)-rear(y))/(front(y)-5.1-rear(y))
+   pa.setZ(k,Math.min(rear(y),tail(y)-6)+(tail(y)-4-Math.min(rear(y),tail(y)-6))*f)
+  }
+ }
+ shell.geometry.computeVertexNormals()
+ function skin(m,levels){
+  return loft(head,levels.map(([off,height])=>contour(edge+off,off,off,y=>front(y)+height)),m)
+ }
+ skin(seal,[[1.45,-5.7],[.95,-5],[.95,-4.1],[1.3,-3.8]])
+ skin(trim,[[1.5,-4.25],[1.2,-3.6],[1.25,-2.2],[2,-1.4],[3,-1.2]])
+ skin(nickel,[[2.4,-1.7],[2.5,-1.1],[3.25,-1.08]])
+ skin(trim,[[3.1,-1.25],[3.4,-.84],[4,-.7]])
+ // Stiffening rails follow the shell taper and flare as they approach the heel.
+ for(const side of [-1,1])for(const outer of [0,1]){
+  const start=outer?edge+9:foot+5,end=L-6
+  const rings=[]
+  for(let j=0;j<=38;j++){
+   let t=j/38,y=start+t*(end-start)
+   let x=(outer?B-6:57)+(outer?B*.50-(B-6):B*.36-57)*(1-(1-t)**1.5)
+   x=Math.min(x,half((y-edge)/len)-5)
+   let z=y<edge?Math.min(rear(y),tail(y)-6):rear(y),ht=(outer?4.4:6.9)*Math.min(1,.25+t*9,.2+10*(1-t))
+   rings.push([[-4,1],[-2.7,-.4],[-1.65,-ht+.7],[-1,-ht],[1,-ht],[1.65,-ht+.7],[2.7,-.4],[4,1]].map(([dx,dz])=>[side*x+dx,y,z+dz]))
+  }
+  loft(head,rings,rib)
+ }
+ const arch=new T.Shape()
+ arch.moveTo(-53,foot+1);arch.lineTo(53,foot+1);arch.lineTo(42,foot+79)
+ arch.bezierCurveTo(34,foot+131,-34,foot+131,-42,foot+79);arch.closePath()
+ cast(head,arch,-12.8,.5,alloy,2.4)
+ for(let [x,y] of [[0,0],[-25,0],[25,0],[0,-25],[0,25]])cyl(head,1.3,1.3,.3,x,foot+78+y,-12.85,trim,'z')
+ // Recessed reflector and individually moulded lenses.
+ let low=labelY+labelH+10,high=L-29.2,topWidth=[42,49,57][i],lowerWidth=[58,69,83][i]
+ function opticsRing(r,dz){
+  let side=[]
+  const at=(x,y)=>side.push([x,y,front(y)+dz])
+  at(lowerWidth+r-4,low-r);at(lowerWidth+r,low-r+4)
+  for(let n=1;n<=32;n++){
+   let t=n/32
+   at(lowerWidth+r-(lowerWidth-topWidth)*t**1.68,low-r+4+(high+r-18-low+r)*t)
+  }
+  for(let n=1;n<=14;n++){
+   let a=n*Math.PI/28;at(topWidth+r-12+12*Math.cos(a),high+r-14+12*Math.sin(a))
+  }
+  for(let n=1;n<=10;n++)at((topWidth+r-12)*(1-n/10),high+r-2*(1-n/10)**2)
+  return side.concat(side.slice(0,-1).reverse().map(([x,y,z])=>[-x,y,z]))
+ }
+ loft(head,[opticsRing(18,-1),opticsRing(17,.48),opticsRing(16,.86),opticsRing(7,.31)],prism)
+ loft(head,[opticsRing(7.4,.12),opticsRing(7,.52)],porcelain)
+ // Fine prism flutes run across the sloping margins of the reflector.
+ const flutes=[]
+ for(let y=low+1;y<high-12;y+=1.46){
+  const t=(y-low)/(high-low-11),x=lowerWidth-(lowerWidth-topWidth)*t**1.68
+  for(let side of [-1,1])flutes.push([side*(x+11.7),y,front(y)+.63])
+ }
+ repeat(new T.BoxGeometry(8.2,.4,.32),highlight,flutes)
+ // Lens centre lines from each drawing, in mm from the longitudinal centre.
+ const spans=[
+  [42,43.5,45,46,46.5,48,49.5,50.5,51.5,52.5,53.5,54.5,55,56,56.5,57,58,58],
+  [49,52.5,54,55,56,57.5,58.5,60,60.5,61.5,62.5,63.5,64,65,66,66.5,67,68,68,68.5,69,69,69.5],
+  [54,60.5,62.5,64,65,66.5,68,69,70,71,72,73,74,75,76,77,77.5,78,79,79.5,80,80.5,81,81.5,82,82]
+ ][i]
+ const rows=spans.length,positions=[],rowY=n=>L-34-n*[12,11.88,12][i]
+ for(let row=0;row<rows;row++){
+  const count=i===0?(row<5?7:row<13?8:9):i===1?(row===0?8:row<9?9:10):(row===0?8:row<6?10:row<13?11:12)
+  const span=spans[row],y=rowY(row)
+  for(let k=0;k<count;k++){
+   let x=span*(2*k/(count-1)-1)
+   if(i===1&&row===8&&k===4)continue
+   positions.push([x,y,front(y)+.5])
+  }
+ }
+ const guides=[[[22.5,2.5],[36,15.5]],[[46.5,1.5],[57.5,12.5],[61,20.5]],[[27.5,1.5],[41,12.5],[44,22.5]]][i]
+ for(let [r,n] of guides)for(let sign of [-1,1]){
+  const y=rowY(n),z=front(y)
+  cyl(head,3.15,4.2,2,sign*r,y,z+1.36,prism,'z')
+  cyl(head,2.5,2.5,.3,sign*r,y,z+2.45,highlight,'z')
+ }
+ if(i>0)for(let n of i===1?[8,16.5]:[5.5,16.5])bolt(head,0,rowY(n),front(rowY(n))+.4,2.85,.4)
+ // Instanced components share their buffers across all LEDs.
+ function repeat(geo,material,points){
+  const o=new T.InstancedMesh(geo,material,points.length)
+  points.forEach(([x,y,z],k)=>o.setMatrixAt(k,new T.Matrix4().makeTranslation(x,y,z)))
+  o.computeBoundingBox();head.add(o)
+ }
+ const lensPts=positions.map(([x,y,z])=>[x,y,z+.55])
+ repeat(new T.CylinderGeometry(1,1,.8,20).rotateX(Math.PI/2).scale(5.93,3.95,1),prism,lensPts)
+ repeat(new T.TorusGeometry(1,.067,4,20).scale(5.56,3.61,5).translate(0,0,.58),highlight,lensPts)
+ repeat(new T.TorusGeometry(1,.039,4,16).scale(4.95,3.21,4).translate(0,0,.6),nickel,lensPts)
+ repeat(new T.BoxGeometry(4.6,3.35,.52).translate(0,0,.7),highlight,lensPts)
+ for(const sign of [-1,1])repeat(new T.BoxGeometry(1.35,2.86,.48).translate(sign*.88,0,1.08),mat(sign>0?0xffd235:0xffe444,.01,.34),lensPts)
+ const glass=new T.MeshPhongMaterial({color:0xdce9f8,transparent:true,opacity:.19,shininess:54,specular:0xffffff,depthWrite:false})
+ repeat(new T.SphereGeometry(1,16,7,0,tau,0,Math.PI/2).rotateX(Math.PI/2).scale(5.5,3.6,2.6).translate(0,0,.47),glass,lensPts)
+ repeat(new T.SphereGeometry(1,8,5).scale(1.34,.5,.14).translate(-2.3,1.65,2.5),highlight,lensPts)
+ // Only the printed brand panel uses image pixels. No photograph on the light engine.
+ const cy=labelY+labelH/2
+ for(const [w,h,z0,z1,m,b] of [[labelW+4,labelH+4,15,21,prism,1.1],[labelW+1,labelH+1,20.5,23.7,porcelain,.76]]){
+  let slab=cast(head,rounded(w,h,4),z0,z1,m,b);slab.position.y=cy
+ }
+ let uv=[[.105,.526,.898,.618],[.105,.552,.898,.649],[.108,.570,.892,.67]][i]
+ obj(head,new T.PlaneGeometry(labelW-2,labelH-2),photo(id,...uv),0,cy,23.81)
+ // Socket cap screws, their washers, and the dark hexagonal drive.
+ function bolt(g,x,y,z,r,h){
+  cyl(g,r*1.19,r*1.19,.85,x,y,z+.34,trim,'z')
+  cyl(g,r*1.12,r*1.12,.74,x,y,z+1,nickel,'z')
+  cyl(g,r,r,h,x,y,z+1.32+h/2,stainless,'z')
+  cyl(g,r*.88,r,.38,x,y,z+1.5+h,highlight,'z')
+  obj(g,new T.CylinderGeometry(.49*r,.49*r,.18,6).rotateX(Math.PI/2),black,x,y,z+1.76+h)
+ }
+ for(let sign of [-1,1]){
+  let screws=[[shoulder-6,edge+8],[31,edge+8],[25+i*2.5,L-7.4],[tip-10,L-23]]
+  const n=[5,6,6][i]
+  for(let k=0;k<n;k++){let y=edge+50+k*(len-122)/(n-1);screws.push([half((y-edge)/len)-7,y])}
+  for(let [x,y] of screws)bolt(head,sign*x,y,front(y)-.8,2.93,.63)
+ }
+ // 60 mm bore and two lobes with real through-holes on 95 mm centres.
+ let flange=new T.Shape()
+ flange.moveTo(-19,29);flange.quadraticCurveTo(0,42.16,19,29);flange.lineTo(53,8.6)
+ flange.quadraticCurveTo(62,0,53,-8.6);flange.lineTo(19,-29);flange.quadraticCurveTo(0,-42.16,-19,-29)
+ flange.lineTo(-53,-8.6);flange.quadraticCurveTo(-62,0,-53,8.6);flange.closePath()
+ for(const x of [0,-47.5,47.5]){let hole=new T.Path();hole.absarc(x,0,x?4.65:30.4,0,tau,false);flange.holes.push(hole)}
+ const plate=cast(root,flange,0,3.5,alloy,.42);plate.rotation.x=-Math.PI/2
+ const profile=[[30,0],[32,0],[34,3.2],[33,5],[32,foot-34],[31.8,foot-32],[30,foot-32],[30,0]]
+ obj(root,new T.LatheGeometry(profile.map(([x,y])=>new T.Vector2(x,y)),56),alloy)
+ for(let sign of [-1,1]){
+  const fin=new T.Shape();fin.moveTo(31,3);fin.lineTo(37,3);fin.lineTo(31,20);fin.closePath()
+  cast(root,fin,-1.5,1.5,alloy,.48).scale.x=sign
+  if(installed){let b=group(root);b.rotation.x=-Math.PI/2;bolt(b,47.5*sign,0,3.3,6.4,3)}
+ }
+ box(root,13,foot-42,5,0,(foot-42)/2+7,33,alloy,4)
+ for(const y of [19,foot-47]){
+  cyl(root,3.4,3.4,14,0,y,27,nickel,'z')
+  for(let j=0;j<6;j++)cyl(root,3.88,3.4,.78,0,y,20.6+j*1.43,stainless,'z')
+  cyl(root,8,8,4,0,y,34,alloy,'z')
+  obj(root,new T.CylinderGeometry(7.8,7.8,3,6).rotateX(Math.PI/2),nickel,0,y,37)
+  bolt(root,0,y,38,6.25,7.15)
+ }
+ // Curved saddle, supporting webs and twin slotted locking screws.
+ const haunches=[]
+ for(let k=0;k<=24;k++){
+  const t=k/24,ring=[],y=foot-34+35*t
+  for(let n=0;n<48;n++){
+   const a=tau*n/48,c=Math.cos(a),s=Math.sin(a),power=1-.53*t
+   const x=(32-6.5*t*t)*Math.sign(c)*Math.abs(c)**power
+   const z=2.2*t+Math.sign(s)*Math.abs(s)**power*(s<0?10+21.6*(1-t)**3:30.9-18*t)
+   ring.push([x,y,z])
+  }
+  haunches.push(ring)
+ }
+ loft(root,haunches,alloy)
+ const neck=new T.Shape()
+ neck.moveTo(foot-39,-31);neck.bezierCurveTo(foot-34,-31,foot-29,-13,foot-8,-12)
+ neck.lineTo(foot+12,11);neck.bezierCurveTo(foot+4,22,foot-8,31,foot-36,32);neck.closePath()
+ function sideCast(g,path,x0,x1,m,b){let o=cast(g,path,x0,x1,m,b);o.quaternion.set(.5,.5,.5,.5);return o}
+ sideCast(root,neck,-16,16,alloy,1.4)
+ for(const sign of [-1,1]){
+  const wing=new T.Shape();wing.moveTo(foot-33,-9);wing.lineTo(foot-7,-12);wing.lineTo(foot+10,11);wing.quadraticCurveTo(foot-1,29,foot-33,30);wing.closePath()
+  sideCast(root,wing,sign*16-1,sign*16+1,rib,.52)
+ }
+ const seat=new T.Shape()
+ seat.moveTo(-45,-16);seat.lineTo(45,-16);seat.lineTo(45,15);seat.quadraticCurveTo(45,23,36,23);seat.lineTo(-36,23);seat.quadraticCurveTo(-45,23,-45,15);seat.closePath()
+ for(let sign of [-1,1]){
+  const sl=new T.Path(),x=34*sign
+  sl.moveTo(x-4.6,-10);sl.absarc(x,-10,4.6,Math.PI,tau);sl.lineTo(x+4.6,10);sl.absarc(x,10,4.6,0,Math.PI);sl.closePath();seat.holes.push(sl)
+ }
+ const saddle=cast(root,seat,0,5,rib,.6)
+ function curve(u,v,r){let a=.69+v/47;return [u,edge-r*Math.cos(a),-20+r*Math.sin(a)]}
+ let pos=saddle.geometry.attributes.position
+ for(let k=0;k<pos.count;k++)pos.setXYZ(k,...curve(pos.getX(k),pos.getY(k),42+pos.getZ(k)))
+ saddle.geometry.computeVertexNormals()
+ for(let sign of [-1,1]){
+  let boltGroup=group(root),v=installed?2:-6
+  boltGroup.position.set(...curve(sign*34,v,47));boltGroup.rotation.x=Math.PI/2-(.69+v/47)
+  cyl(boltGroup,4,4,12,0,0,-5.7,nickel,'z');bolt(boltGroup,0,0,0,6.4,6.5)
+ }
+ // The convex bearing surface keeps contact across the tilted joint.
+ let bearing=[]
+ for(let k=0;k<=32;k++){
+  let a=.13+k/32*1.46
+  bearing.push([[-48,41.9],[48,41.9],[48,35],[-48,35]].map(([x,r])=>[x,edge-r*Math.cos(a),-20+r*Math.sin(a)]))
+ }
+ loft(head,bearing,alloy)
+ // Channels and two small glands under the lower lip of the optical frame.
+ for(const sign of [-1,1]){
+  for(let n=0;n<3;n++){
+   const x=sign*(54+n*7.5),wall=[]
+   for(let j=0;j<=16;j++){
+    const y=foot+6+n*3+j*(36-n*3)/16,z=tail(y)-3.6
+    wall.push([[x-1.7,y,z-4],[x-1,y,z+1.4],[x+1,y,z+1.4],[x+1.7,y,z-4]])
+   }
+   loft(head,wall,rib)
+  }
+  const x=sign*11
+  cyl(head,8.1,8.1,2,x,edge-1,14,seal,'y')
+  obj(head,new T.CylinderGeometry(8,8,5,6),sign===1?nickel:trim,x,edge-4,14)
+  cyl(head,5.6,5.6,2,x,edge-7,14,black,'y')
+ }
 }
-
 
 function flood13(parent,id,w,h,d) {
   // Body edges in the catalog's tightly trimmed front images, normalized from 200 samples.
@@ -654,17 +890,202 @@ function indoor13(parent,id,w,h,d){
 }
 
 
-const ids=['front3','left3','angle3','side3'],out=$('projection'),dialog=$('viewer')
+const ids=['front3','left3','angle3','side3','fifth14','sixth14'],out=$('projection'),dialog=$('viewer')
 function dispose(){
- if(scene)scene.traverse(o=>{o.geometry?.dispose();for(let m of [].concat(o.material||[])){m.map?.dispose();m.dispose()}})
+ subject=null;if(scene)scene.traverse(o=>{if(o.isInstancedMesh)o.dispose();o.geometry?.dispose();for(let m of [].concat(o.material||[])){m.map?.dispose();m.dispose()}})
  sun?.shadow.dispose();scene=sun=cache=boardTexture=null
  for(let k in textures){textures[k].dispose();delete textures[k]}
 }
+// Use the same orthographic camera, geometry, instances and image maps on devices
+// that cannot create a WebGL context. Shading here is diffuse with no shadow map.
+function canvasRenderer14(){
+ const surface=canvas(1,1),ctx=surface.getContext('2d'),maps=new WeakMap()
+ function pixels(map){
+  let img=map.image
+  if(!img||!(img.width&&img.height))return null
+  if(!maps.has(img)){
+   let q=Math.min(1,2048/Math.max(img.width,img.height)),c=canvas(Math.round(img.width*q),Math.round(img.height*q)),k=c.getContext('2d')
+   k.drawImage(img,0,0,c.width,c.height)
+   maps.set(img,k.getImageData(0,0,c.width,c.height))
+  }
+  return maps.get(img)
+ }
+ function render(world,camera){
+  const W=surface.width,H=surface.height,im=ctx.createImageData(W,H),out=im.data,depth=new Float32Array(W*H)
+  depth.fill(Infinity)
+  if(world.background){
+   let c=world.background.getHex()
+   new Uint32Array(out.buffer).fill(0xff000000|((c&255)<<16)|(c&65280)|(c>>16))
+  }
+  world.updateMatrixWorld(true);camera.updateMatrixWorld(true)
+  const proj=new T.Matrix4().multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse)
+  const local=new T.Matrix4(),m=new T.Matrix4(),p=new T.Vector3(),v=new T.Vector3(),u=new T.Vector3(),n=new T.Vector3()
+  const parts=[]
+  world.traverseVisible(o=>{if(o.isMesh&&o.material)parts.push(o)})
+  parts.sort((a,b)=>Number(!!a.material.transparent)-Number(!!b.material.transparent))
+  for(let obj of parts){
+   const geo=obj.geometry,pos=geo.attributes.position,uv=geo.attributes.uv,index=geo.index?.array,count=index?index.length:pos.count
+   const mat=obj.material,hex=mat.color?.getHex()??0x999999,r=hex>>16,g=(hex>>8)&255,b=hex&255
+   const map=mat.map,tex=map&&uv?pixels(map):null,alpha=mat.opacity??1
+   if(tex)map.updateMatrix()
+   const verts=new Float32Array(pos.count*3)
+   for(let ix=0;ix<(obj.isInstancedMesh?obj.count:1);ix++){
+    if(obj.isInstancedMesh){obj.getMatrixAt(ix,local);local.premultiply(obj.matrixWorld)}
+    else local.copy(obj.matrixWorld)
+    m.multiplyMatrices(proj,local)
+    for(let i=0;i<pos.count;i++){
+     p.fromBufferAttribute(pos,i).applyMatrix4(m)
+     verts[i*3]=(p.x+1)*W*.5;verts[i*3+1]=(1-p.y)*H*.5;verts[i*3+2]=p.z
+    }
+    for(let j=0;j<count;j+=3){
+     const a=index?index[j]:j,d=index?index[j+1]:j+1,e=index?index[j+2]:j+2
+     const ax=verts[3*a],ay=verts[3*a+1],az=verts[3*a+2],bx=verts[3*d],by=verts[3*d+1],cx=verts[3*e],cy=verts[3*e+1]
+     const x0=Math.max(0,Math.ceil(Math.min(ax,bx,cx)-.5)),x1=Math.min(W-1,Math.floor(Math.max(ax,bx,cx)-.5))
+     const y0=Math.max(0,Math.ceil(Math.min(ay,by,cy)-.5)),y1=Math.min(H-1,Math.floor(Math.max(ay,by,cy)-.5))
+     if(x0>x1||y0>y1)continue
+     let den=(bx-ax)*(cy-ay)-(cx-ax)*(by-ay)
+     if(Math.abs(den)<1e-7||(mat.side===T.FrontSide&&den>0)||(mat.side===T.BackSide&&den<0))continue
+     let shade=1
+     if(!tex){
+      p.fromBufferAttribute(pos,a)
+      v.fromBufferAttribute(pos,d).sub(p);u.fromBufferAttribute(pos,e).sub(p)
+      n.crossVectors(v,u).transformDirection(local)
+      if(den>0)n.negate()
+      shade=.67+.36*Math.max(0,-.46*n.x+.62*n.y+.63*n.z)+.21*Math.max(0,.61*n.x+.56*n.y-.56*n.z)
+     }
+     const dz=verts[3*d+2]-az,ez=verts[3*e+2]-az,dt=(cy-ay)/den,ds=(ay-by)/den
+     for(let y=y0;y<=y1;y++){
+      let t=((x0+.5-ax)*(cy-ay)-(y+.5-ay)*(cx-ax))/den,s=((bx-ax)*(y+.5-ay)-(by-ay)*(x0+.5-ax))/den
+      for(let x=x0;x<=x1;x++,t+=dt,s+=ds){
+       if(t<-.000001||s<-.000001||t+s>1.000001)continue
+       let at=x+W*y,z=az+t*dz+s*ez
+       if(z>depth[at]+1e-7||z< -1||z>1)continue
+       let R=r*shade,G=g*shade,B=b*shade
+       if(tex){
+        const f=1-t-s,tu=uv.getX(a)*f+uv.getX(d)*t+uv.getX(e)*s,tv=uv.getY(a)*f+uv.getY(d)*t+uv.getY(e)*s,h=map.matrix.elements
+        const tx=Math.max(0,Math.min(tex.width-1,Math.floor((h[0]*tu+h[3]*tv+h[6])*tex.width)))
+        const ty=Math.max(0,Math.min(tex.height-1,Math.floor((1-h[1]*tu-h[4]*tv-h[7])*tex.height)))
+        const k=(tx+ty*tex.width)*4
+        if(tex.data[k+3]<Math.max(1,mat.alphaTest*255))continue
+        R=tex.data[k];G=tex.data[k+1];B=tex.data[k+2]
+       }
+       if(mat.depthWrite)depth[at]=z
+       let k=4*at
+       out[k]=R*alpha+out[k]*(1-alpha);out[k+1]=G*alpha+out[k+1]*(1-alpha);out[k+2]=B*alpha+out[k+2]*(1-alpha);out[k+3]=255
+      }
+     }
+    }
+   }
+  }
+  ctx.putImageData(im,0,0)
+ }
+ return {software:true,domElement:surface,shadowMap:{},setClearColor(){},setSize(w,h){surface.width=w;surface.height=h},render}
+}
+
+let detail=false,evID=48,subject,dx=0,dy=0,pan=null
+const details=['Angled','LED face','Profile','Back','Mount','Low'],boardNames=['Front','Left 35°','Right 35°','Side'],thumbs=new Map()
+const hasEV=a=>a?.on&&a.b===s.active&&a.id>=48&&a.id<=50
+function ensureRenderer(){
+ if(!renderer){
+  try{renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true})}
+  catch{renderer=canvasRenderer14()}
+ }
+ if(!renderer.software&&renderer.getContext().isContextLost())renderer=canvasRenderer14()
+}
+function lights(target){
+ target.add(new T.HemisphereLight(0xf6faff,0xc8d2ea,1.66))
+ for(const [x,y,z,intensity,col] of [[-5,7,6,1.96,0xfffbf3],[5,-2,3,.78,0xd7e6fa],[2,5,-4,2.65,0xe4efff]]){
+  let d=new T.DirectionalLight(col,intensity);d.position.set(x,y,z);target.add(d)
+ }
+}
+function assemble(target,id,installed){
+ const t=textures[id]=new T.Texture(images[id]);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;t.needsUpdate=true
+ let obj=group(target);evolution14(obj,id,installed);return obj
+}
+function cleanup14(tree){
+ tree.traverse(o=>{if(o.isInstancedMesh)o.dispose();o.geometry?.dispose();o.material?.map?.dispose();o.material?.dispose()})
+}
+drawEV14=(c,a)=>{
+ if(!T||failed)return false
+ if(!thumbs.has(a.id)){
+  if(scene)return false
+  const p=catalog[a.id],temp=new T.Scene()
+  try{
+   ensureRenderer();lights(temp);assemble(temp,a.id,true)
+   let ortho=new T.OrthographicCamera(-p.w/2-1,p.w/2+1,p.h-46,-48,.1,2400)
+   ortho.position.z=1200
+   renderer.setClearColor(0x000000,0);renderer.setSize((p.w+2)*3,(p.h+2)*3,false)
+   renderer.render(temp,ortho)
+   const tile=canvas(renderer.domElement.width,renderer.domElement.height)
+   tile.getContext('2d').drawImage(renderer.domElement,0,0);thumbs.set(a.id,tile)
+  }catch(e){console.warn(e);return false}finally{cleanup14(temp);textures[a.id]?.dispose();delete textures[a.id]}
+ }
+ c.save();c.translate(a.x,a.y);c.rotate(a.r*rad);c.drawImage(thumbs.get(a.id),-a.w/2-1,-a.h/2-1,a.w+2,a.h+2);c.restore();return true
+}
+function makeDetail(){
+ const L=catalog[evID].l
+ bounds=L*1.25;scene.background=new T.Color(0xeaf0f6);lights(scene)
+ subject=group(scene)
+ const model=assemble(subject,evID,false)
+ model.position.y=-L/2
+}
+function detailBounds(j){
+ const L=catalog[evID].l,wide=out.clientWidth>out.clientHeight*1.18
+ let [x,y,z]=[[35,-30,wide?57:26],[0,0,wide?90:0],[0,90,wide?90:0],[-18,155,wide?68:12],[-49,-26,wide?52:14],[27,57,wide?113:-14]][j]
+ subject.rotation.set(x*rad,y*rad,z*rad,'ZXY');subject.updateMatrixWorld(true)
+ if(j===4)return new T.Box3(new T.Vector3(-87,-L/2-10,-43),new T.Vector3(87,203-L/2,53)).applyMatrix4(subject.matrixWorld)
+ let key=j+'-'+wide
+ if(subject.userData[key])return subject.userData[key]
+ const b=new T.Box3(),v=new T.Vector3(),tmp=new T.Box3()
+ subject.traverse(o=>{
+  if(!o.geometry)return
+  if(o.isInstancedMesh)b.union(tmp.copy(o.boundingBox).applyMatrix4(o.matrixWorld))
+  else{let a=o.geometry.attributes.position;for(let k=0;k<a.count;k++)b.expandByPoint(v.fromBufferAttribute(a,k).applyMatrix4(o.matrixWorld))}
+ })
+ return subject.userData[key]=b
+}
+function resetLook(){zoom=1;dx=dy=0;pan=null;$('magnify').textContent='1×'}
+function controls(){
+ $('viewTitle').textContent=detail?'EVOLUTION':'Board '+(s.active+1)+' · 3D'
+ $('modelbar').hidden=failed
+ $('watt14').hidden=!detail;$('watt14').value=String(evID)
+ $('place14').hidden=!detail
+ $('place14').textContent=s.placed.some(a=>hasEV(a)&&a.id===evID)?'View board':'Add to board'
+ $('spec14').textContent=detail?catalog[evID].code+'   ·   '+catalog[evID].dims:''
+ $('whole14').classList.toggle('active',!detail);$('part14').classList.toggle('active',detail)
+ for(let [id,flag] of [['whole14',!detail],['part14',detail]])$(id).setAttribute('aria-pressed',String(flag))
+ ids.forEach((id,j)=>{$(id).textContent=(detail?details:boardNames)[j]||''})
+ $('fifth14').hidden=$('sixth14').hidden=!detail
+ $('note3').textContent=detail?'Straight position  ·  83 mm including bolts  ·  Zoom, then drag to pan.':'EVOLUTION mounted at 25°  ·  Brackets and tilt are illustrative. Custom photos are flat.'
+ if(!s.placed.some(hasEV)&&!detail)$('note3').textContent='Mounts, tilt and recessed rims are estimated. Custom photos are flat.'
+ if(failed){$('angle3').textContent='Angled';$('note3').textContent='Simplified preview on this device. Mounting angles are approximate.'}
+}
+function showView(part,initial=part?0:2){
+ dispose();subject=null;detail=part&&!failed;resetLook();controls()
+ if(!dialog.open)dialog.showModal()
+ render(detail?initial:part?2:initial)
+}
+$('whole14').onclick=()=>showView(false)
+$('part14').onclick=()=>showView(true)
+$('place14').onclick=()=>{
+ if(!s.placed.some(a=>hasEV(a)&&a.id===evID)){
+  dispose();place(s.items.find(a=>a.id===evID))
+  if(!s.placed.some(a=>hasEV(a)&&a.id===evID)){dialog.close();return}
+ }
+ showView(false)
+}
+$('watt14').onchange=e=>{evID=Number(e.target.value);showView(true,mode)}
+out.onpointerdown=e=>{if(zoom===1)return;out.setPointerCapture(e.pointerId);pan={x:e.clientX,y:e.clientY,dx,dy}}
+let panFrame=0
+out.onpointermove=e=>{if(!pan)return;dx=Math.max(-.65,Math.min(.65,pan.dx-(e.clientX-pan.x)/out.clientWidth));dy=Math.max(-.65,Math.min(.65,pan.dy+(e.clientY-pan.y)/out.clientHeight));if(!panFrame)panFrame=requestAnimationFrame(()=>{panFrame=0;render()})}
+out.onpointerup=out.onpointercancel=()=>{pan=null}
+
 function build(){
  const {w:W,h:H}=s.boards[s.active],R=Math.max(W,H,700),q=2048/R
- renderer??=new T.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true})
+ ensureRenderer()
  renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap
  scene=new T.Scene();scene.background=new T.Color(0xe9eef5);cam=new T.OrthographicCamera(-1,1,1,-1,1,12*R)
+ if(detail){makeDetail();return}
  let art=canvas(Math.ceil(W*q),Math.ceil(H*q));draw(art,false,true)
  let map=new T.CanvasTexture(art);map.colorSpace=T.SRGBColorSpace;map.anisotropy=4
  box(scene,W,H,18,0,0,-9,mat(0x761323))
@@ -681,11 +1102,11 @@ function build(){
  let base=new T.Group(),t=textures[id]=new T.Texture(images[id]);t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;t.needsUpdate=true
  if(!p)mesh(base,new T.PlaneGeometry(1,1),photo(id,0,0,1,1),0,0,1)
  else (id<23?flood13:id<42?indoor13:street13)(base,id,p.w,p.l||p.h,profile(a).depth)
- base.traverse(o=>{if(o.isMesh)o.castShadow=true})
+ base.traverse(o=>{if(o.isMesh)o.castShadow=!o.isInstancedMesh})
  cache.set(id,base)
  }
  let model=cache.get(id).clone();g.add(model)
- if(p?.l)model.position.y=-a.h/2+36*a.h/p.h
+ if(p?.l)model.position.y=-a.h/2+(id>=48?47:36)*a.h/p.h
  model.scale.set(a.w/(p?.w||1),a.h/(p?.h||1),p?a.h/p.h:1)
  }
  scene.updateMatrixWorld(true)
@@ -698,28 +1119,30 @@ function render(j=mode){
  try{
  if(failed)throw Error()
  if(!scene)build()
- let theta=[0,-35,35,90][j]*rad
+ let theta=detail?0:[0,-35,35,90][j]*rad
  cam.position.set(4*bounds*Math.sin(theta),0,4*bounds*Math.cos(theta));cam.lookAt(0,0,0);cam.updateMatrixWorld()
  let b=new T.Box3(),tmp=new T.Box3(),mx=new T.Matrix4()
- scene.traverse(o=>{if(o.geometry){if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();b.union(tmp.copy(o.geometry.boundingBox).applyMatrix4(mx.multiplyMatrices(cam.matrixWorldInverse,o.matrixWorld)))}})
+ if(detail)b.copy(detailBounds(j))
+ else scene.traverse(o=>{if(o.geometry){if(o.isInstancedMesh){b.union(tmp.copy(o.boundingBox).applyMatrix4(mx.multiplyMatrices(cam.matrixWorldInverse,o.matrixWorld)));return}if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();b.union(tmp.copy(o.geometry.boundingBox).applyMatrix4(mx.multiplyMatrices(cam.matrixWorldInverse,o.matrixWorld)))}})
  let x=(b.min.x+b.max.x)/2,y=(b.min.y+b.max.y)/2,u=1.09*Math.max((b.max.x-b.min.x)/w,(b.max.y-b.min.y)/h)/zoom
- Object.assign(cam,{left:x-w*u/2,right:x+w*u/2,top:y+h*u/2,bottom:y-h*u/2});cam.updateProjectionMatrix()
- const scale=Math.min(2,1920/Math.max(w,h))
+ x+=dx*w*u;y+=dy*h*u;Object.assign(cam,{left:x-w*u/2,right:x+w*u/2,top:y+h*u/2,bottom:y-h*u/2});cam.updateProjectionMatrix()
+ ensureRenderer();const scale=renderer.software?Math.min(1.5,1400/Math.max(w,h)):Math.min(2,1920/Math.max(w,h))
  renderer.setSize(w*scale,h*scale,false);renderer.render(scene,cam)
- if(renderer.getContext().isContextLost())throw Error('WebGL unavailable')
+ if(!renderer.software&&renderer.getContext().isContextLost()){renderer=canvasRenderer14();renderer.setSize(w,h);renderer.render(scene,cam)}
  out.width=renderer.domElement.width;out.height=renderer.domElement.height;out.getContext('2d').drawImage(renderer.domElement,0,0)
  }catch(err){
- if(!failed)console.warn(err);failed=true;dispose();$('left3').hidden=true;$('magnify').hidden=true;$('angle3').textContent='Angled';$('note3').textContent='Simplified preview on this device. Mounting angles are approximate.'
+ if(!failed)console.warn(err);failed=true;dispose();detail=false;controls();$('left3').hidden=true;$('magnify').hidden=true;$('angle3').textContent='Angled';$('note3').textContent='Simplified preview on this device. Mounting angles are approximate.'
  preview3(j===0?0:j===3?2:1)
  }
  ids.forEach((id,i)=>{$(id).classList.toggle('active',i===j);$(id).setAttribute('aria-pressed',String(i===j))})
 }
-ids.forEach((id,i)=>$(id).onclick=()=>render(i))
-$('see3').onclick=()=>{dispose();zoom=1;$('magnify').textContent='1×';$('viewTitle').textContent='Board '+(s.active+1)+' · 3D';dialog.showModal();render(2)}
+ids.forEach((id,i)=>$(id).onclick=()=>{resetLook();render(i)})
+$('see3').onclick=()=>{let a=sel(),v=hasEV(a)?a:s.placed.find(hasEV);evID=v?.id||48;showView(false)}
+openEV14=id=>{evID=id;showView(true)}
 $('exit3').onclick=()=>dialog.close()
-dialog.onclose=dispose
-$('magnify').onclick=()=>{zoom=zoom===1?1.5:zoom===1.5?2:1;$('magnify').textContent=zoom+'×';render()}
-$('save3').onclick=()=>{let a=$('download13');a.download='BSLight-Board-'+(s.active+1)+'-'+['Front','Left','Right','Side'][mode]+'.png';out.toBlob(blob=>{if(!blob)return;if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(blob);$('image13').src=a.href;$('export13').showModal()},'image/png')}
+dialog.onclose=()=>{dispose();if(/^#evolution-(100|150|200)$/i.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
+$('magnify').onclick=()=>{zoom=zoom===1?1.5:zoom===1.5?2:1;dx=dy=0;$('magnify').textContent=zoom+'×';render()}
+$('save3').onclick=()=>{let a=$('download13');a.download=(detail?'BSLight-EVOLUTION-'+(100+(evID-48)*50)+'W-'+details[mode]:'BSLight-Board-'+(s.active+1)+'-'+['Front','Left','Right','Side'][mode])+'.png';out.toBlob(blob=>{if(!blob)return;if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(blob);$('image13').src=a.href;$('export13').showModal()},'image/png')}
 if(typeof ResizeObserver==='function')new ResizeObserver(()=>render()).observe(out)
 })();
 
@@ -839,6 +1262,9 @@ if(on)t.placed.push({id,g,name,x,y,w,h,r,on,b})
 let product=catalog[id];t.items.push({id,g,name,x:0,y:0,w:product?.w??w,h:product?.h??h,r:0,on:false,b:0})}
 if(data.version===7)for(let {id,x,y,w,h,r,b} of data.placed){
 let a=t.items.find(v=>v.id===ids.get(id));if(!a||!Number.isInteger(b)||!t.boards[b]||!valid(w)||!valid(h)||![x,y,r].every(Number.isFinite))throw 0
+if(a.id>=48&&a.id<=50&&[317,359,385][a.id-48]===h){
+ let shift=(h-a.h)/2+11;x-=Math.sin(r*Math.PI/180)*shift;y+=Math.cos(r*Math.PI/180)*shift;h=a.h;w=a.w
+}
 t.placed.push({...a,x,y,w,h,r,b,on:true})}
 for(let item of initial().items)if(!seen.has(item.id))t.items.push(item);change(()=>{s=t;s.placed.forEach(bound);selected=null;z=1});note('Layout opened')}catch{note('Choose a layout saved by Board Studio.')}e.target.value=''}
 $('upload').onclick=()=>$('photo').click()
@@ -964,5 +1390,5 @@ window.addEventListener('pointerup',clear);window.addEventListener('pointercance
 }
 setup9()
 
-init().catch(()=>note('Artwork could not load. Reopen the original HTML file.'))
+init().then(()=>{const show=()=>{let m=location.hash.match(/^#evolution-(100|150|200)$/i);if(m)openEV14(48+(+m[1]-100)/50)};window.addEventListener('hashchange',show);show()}).catch(()=>note('Artwork could not load. Reopen the original HTML file.'))
 </script></html>
