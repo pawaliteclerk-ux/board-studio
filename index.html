@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v14</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v15</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#192538;font:14px 'Segoe UI',Arial,sans-serif;--blue:#245ee8;--line:#dfe4ed;--muted:#657389;display:flex;flex-direction:column;height:100dvh;overflow:hidden}header,.row,button,nav,.tools,footer{display:flex;align-items:center;gap:9px}header{padding:0 22px;height:68px;border-bottom:1px solid var(--line);flex:none}b{font-size:18px;letter-spacing:-.55px}.badge{background:#edf3ff;color:var(--blue);font-size:11px;font-weight:700;padding:4px 7px;border-radius:5px}.grow{flex:1}button,input,select{font:inherit;color:inherit;border:1px solid #d9dfea;border-radius:8px;background:white;height:35px;padding:0 11px;min-width:0}button{cursor:pointer;justify-content:center;font-weight:550;font-size:13px;white-space:nowrap}button:hover,.tile:hover{background:#f1f6ff;border-color:#90b0fa;color:var(--blue)}button:disabled{opacity:.35;cursor:default}.primary,.primary:hover{background:var(--blue);color:white;border-color:transparent}.flat{border-color:transparent;background:transparent;padding:0 7px}svg{width:17px;height:17px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.brand{background:var(--blue);color:white;border-radius:10px;width:36px;height:36px;padding:6px;margin-right:3px}.sep{height:22px;border-left:1px solid var(--line);margin:0 6px}main{display:flex;min-height:0;flex:1}aside{width:276px;flex:none;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:21px 16px 12px;gap:13px}h2{font-size:16px;margin:0;letter-spacing:-.3px}.sub,footer,.hint{color:var(--muted);font-size:12px}.search{border:1px solid var(--line);border-radius:8px;padding-left:10px;color:#75849b;gap:0}.search input{border:none;width:100%;color:#203048}.tabs{display:flex;gap:4px;background:#eef1f6;padding:3px;border-radius:9px}.tabs button{flex:1;border:none;height:29px;background:none;font-size:12px;color:var(--muted);padding:0 4px}.tabs .active{color:#223047;background:white;box-shadow:0 1px 3px #1724451c}#list{overflow:auto;scrollbar-width:thin;flex:1;padding:0 3px 12px 0;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-content:start}.group{grid-column:1/-1;font-size:11px;letter-spacing:1px;font-weight:650;color:var(--muted);margin:9px 0 2px;text-transform:uppercase}.tile{display:block;text-align:left;height:112px;position:relative;padding:7px;font-size:12px;touch-action:pan-y;overflow:hidden;text-overflow:ellipsis}.tile img{width:100%;height:61px;object-fit:contain;display:block;margin-bottom:4px;pointer-events:none}.tile small{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:3px}.tile i{position:absolute;right:4px;top:4px;border:1px solid #e0e6f0;background:white;color:var(--blue);width:19px;height:19px;border-radius:5px;font:16px/17px Arial;text-align:center}.chosen{outline:2px solid var(--blue);outline-offset:-2px}section{flex:1;display:flex;flex-direction:column;min-width:0;background:#f3f5fa}nav{padding:12px 18px;background:white;border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:13px}label{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}input[type=number]{width:72px;padding:0 5px 0 9px;color:#192538}#space{position:relative;flex:1;overflow:auto;background:radial-gradient(#d5dbe6 .85px,transparent 1px) 0 0/18px 18px}#stage{position:relative;display:grid;place-items:center;min-width:100%;min-height:100%}#frame{position:relative;box-shadow:0 12px 28px #27355022,0 2px 6px #27355020}canvas{display:block;width:100%;height:100%;touch-action:none}.measure{position:absolute;display:flex;align-items:center;justify-content:center;color:#526078;gap:10px;font-size:12px;font-weight:600;white-space:nowrap;pointer-events:none}.measure:before,.measure:after{content:'';height:9px;background:linear-gradient(#a6b1c3,#a6b1c3) center/100% 1px no-repeat;flex:1;border-left:1px solid #a6b1c3}.measure:after{transform:rotate(180deg)}#mw{top:-32px;width:100%}#mh{left:-34px;top:50%;transform:translate(-50%,-50%) rotate(-90deg)}.tools{padding:9px 14px;background:white;border-top:1px solid var(--line);min-height:56px;flex-wrap:wrap;font-size:13px}footer{padding:9px 16px;border-top:1px solid var(--line);background:#fff}.hot{background:#edf4ff;box-shadow:inset 0 0 0 2px var(--blue)}#ghost{position:fixed;pointer-events:none;z-index:5;opacity:.85;transform:translate(-50%,-50%)}#note{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#17263c;color:white;padding:11px 18px;border-radius:9px;z-index:6}#note:empty{display:none}#grid.active{color:var(--blue);background:#e9f1ff}#list p{grid-column:1/-1;color:var(--muted);line-height:1.6}#sel{flex-wrap:wrap}#sel strong{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:1000px){aside{width:226px;padding:12px 9px}.optional{display:none}nav,header,.tools{gap:5px;padding:8px}button{padding:0 7px}.tile{font-size:11px}}
@@ -141,14 +141,20 @@
 @media(max-width:380px){#viewer #projection+.row button{padding:0 5px;font-size:11.5px}}
 @media(max-width:620px){#modelbar #place14{padding:0 9px;font-size:12px}#modelbar #spec14{order:4;margin:0}#modelbar .which button{padding:0 6px;font-size:12px}#modelbar #watt14{width:71px;padding:3px;font-size:12px}}
 @media(max-width:353px){#modelbar{gap:5px}#modelbar #spec14{font-size:11px}#modelbar .which button{padding:0 4px;font-size:11.5px}#viewer #modelbar #place14{font-size:11.5px;padding:0 6px}#modelbar #watt14{width:66px}#viewer #projection+.row button{padding:0 4px;font-size:11px}#viewer:has(#modelbar:not([hidden])) #projection{height:max(110px,calc(100dvh - 290px))}}
+#viewer #modelbar #watt14{width:174px;max-width:100%;background:#fff;color:#19375e;border:1px solid #c7d2e3;border-radius:7px;padding-inline:8px;font-size:13px}
+#viewer #projection+.row{flex-wrap:wrap}#viewer #spec14{font-variant-numeric:tabular-nums}
+@media(max-width:860px){#viewer #modelbar #spec14{order:5;width:100%;text-align:center;margin:0;font-size:12px}#modelbar{justify-content:space-between;gap:6px}}
+@media(max-width:520px){#viewer #modelbar #place14{order:2;margin-left:auto}#viewer #modelbar #watt14{order:3;width:100%;height:36px}#viewer #modelbar #spec14{font-size:11.5px}#viewer:has(#modelbar:not([hidden])) #projection{height:max(120px,calc(100dvh - 333px))}#viewer #projection+.row{gap:3px}#viewer #projection+.row button{padding:0 7px;font-size:11.5px;min-height:37px}#viewer #viewTitle{font-size:12px}}
+@media(max-width:365px){#viewer #projection+.row button{font-size:11px;padding:0 4px}}
+@media(max-height:480px) and (min-width:521px){#viewer:has(#modelbar:not([hidden])) #projection{height:max(100px,calc(100dvh - 196px))}#viewer #modelbar #watt14{height:30px}}
 </style>
-<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v14</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
+<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v15</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
 <main><aside id="tray"><div class="row"><h2>Inventory</h2><span class="grow"></span><span id="count" class="sub"></span></div><div class="row search" data-i="search"><input type="search" id="query" placeholder="Search products or model codes"></div><div class="mobileOnly" id="chips"></div><div class="tabs"><button id="all" class="active">All items</button><button id="stored">Stored</button></div><div id="list"></div><button id="upload" data-i="plus">Add product</button></aside>
 <section><div class="settings"><select id="target" aria-label="Selected board"></select><button id="addBoard" class="primary" data-i="plus">Add board</button><button id="removeBoard" title="Return this board’s products to inventory and remove it">Remove</button><span class="grow"></span><label>Logo<select id="logo" aria-label="Logo width"><option value="1.3">1.3 ft</option><option value="1.5">1.5 ft</option><option value="1.8">1.8 ft</option><option value="2" id="large">2 ft</option></select></label><label>Footer<select id="foot" aria-label="Footer style"><option value="0">None</option><option value="1">1</option><option value="2">2</option></select></label><div id="papers" class="row" aria-label="Background"><span>Background</span><button id="paper1" title="Original stripes" aria-label="Original stripes"></button><button id="paper2" title="BG2 · Folds" aria-label="BG2 · Folds"></button><button id="paper3" title="BG3 · Gradient" aria-label="BG3 · Gradient"></button><button id="paper4" title="BG4 · Waves" aria-label="BG4 · Waves"></button></div><button class="mobileOnly" id="sizeBtn"></button></div><nav><label>W<input id="w" type="number" step="any"></label><button id="swap" class="flat" title="Swap width and height" data-i="swap"></button><label>H<input id="h" type="number" step="any"></label><select id="unit" aria-label="Board units"><option>ft</option><option>mm</option><option>in</option></select><select id="preset" aria-label="Preset size"><option value="">Presets</option><option>2 × 4 ft</option><option>4 × 4 ft</option><option>4 × 8 ft</option><option>3 × 5 ft</option></select><span class="grow"></span><button class="flat" id="grid" data-i="grid" title="Toggle 6 inch grid"><span class="optional">Grid</span></button><button id="empty" class="optional">Store this board</button><button id="clearAll" title="Move everything to inventory" data-i="box">Store all</button><button class="flat" id="reset" title="Reset to one empty 2 × 4 ft board" data-i="reset"></button></nav>
 <div id="space"><div id="stage"><div id="frame"><div class="measure" id="mw"></div><div class="measure" id="mh"></div><button id="label0"></button><button id="label1"></button><button id="label2"></button><button id="label3"></button><button id="label4"></button><canvas id="board"></canvas></div></div></div>
 <div class="tools"><div id="sel" class="row"></div><span class="grow"></span><button id="minus" class="flat" title="Zoom out">−</button><span id="zoom"></span><button id="plus" class="flat" title="Zoom in">+</button><button id="fit" data-i="fit">Fit</button></div>
 <footer><span id="status"></span><span class="grow"></span><span>Drag back to inventory to store · Arrow keys to nudge</span></footer><div class="mobileOnly" id="dock"></div></section></main><dialog id="mobilePanel" aria-labelledby="panelTitle"><div id="grip"><div class="row"><h2 id="panelTitle"></h2><span id="panelCount" class="sub"></span><span class="grow"></span><button class="flat" id="closePanel" aria-label="Close panel" autofocus>×</button></div></div><div class="mp" id="boardPane"></div><div class="mp" id="designPane"></div><div class="mp" id="morePane"></div></dialog><div id="note"></div><input hidden type="file" accept="image/png,image/webp,image/jpeg" id="photo"><input hidden type="file" accept=".json" id="file">
-<dialog id="export13" style="border:none;padding:12px;border-radius:14px;max-width:94vw"><img id="image13" alt="Board PNG preview" style="display:block;max-width:86vw;max-height:65dvh;margin:auto"><p style="font-size:13px;text-align:center">On mobile, press and hold the image to save it.</p><form method="dialog" style="display:flex;gap:12px;justify-content:center"><a id="download13" style="background:#1755d2;color:white;padding:12px;border-radius:8px;text-decoration:none">Save PNG</a><button>Back</button></form></dialog><dialog id="viewer"><div class="row"><b id="viewTitle"></b><span class="grow"></span><button id="magnify" title="Zoom">1×</button><button id="save3">PNG</button><button id="exit3">Close</button></div><div id="modelbar"><div class="which"><button id="whole14">Board</button><button id="part14">EVOLUTION</button></div><select id="watt14" aria-label="EVOLUTION model"><option value="48">100W</option><option value="49">150W</option><option value="50">200W</option></select><span id="spec14"></span><button id="place14">Add to board</button></div><canvas id="projection"></canvas><div class="row"><button id="front3">Front</button><button id="left3">Left 35°</button><button id="angle3">Right 35°</button><button id="side3">Side</button><button id="fifth14" hidden>Mount</button><button id="sixth14" hidden>Low</button></div><small id="note3">Mounts, tilt and recessed rims are estimated. Custom photos are flat.</small></dialog><script type="text/javascript">/*The MIT License
+<dialog id="export13" style="border:none;padding:12px;border-radius:14px;max-width:94vw"><img id="image13" alt="Board PNG preview" style="display:block;max-width:86vw;max-height:65dvh;margin:auto"><p style="font-size:13px;text-align:center">On mobile, press and hold the image to save it.</p><form method="dialog" style="display:flex;gap:12px;justify-content:center"><a id="download13" style="background:#1755d2;color:white;padding:12px;border-radius:8px;text-decoration:none">Save PNG</a><button>Back</button></form></dialog><dialog id="viewer"><div class="row"><b id="viewTitle"></b><span class="grow"></span><button id="magnify" title="Zoom">1×</button><button id="save3">PNG</button><button id="exit3">Close</button></div><div id="modelbar"><div class="which"><button id="whole14">Board</button><button id="part14">Street light</button></div><select id="watt14" aria-label="Street light model"><option value="42">ULTRA 100W</option><option value="43">ULTRA 150W</option><option value="44">ULTRA 200W</option><option value="45">ECO 100W</option><option value="46">ECO 150W</option><option value="47">ECO 200W</option><option value="48">EVOLUTION 100W</option><option value="49">EVOLUTION 150W</option><option value="50">EVOLUTION 200W</option></select><span id="spec14"></span><button id="place14">Add to board</button></div><canvas id="projection"></canvas><div class="row"><button id="front3">Front</button><button id="left3">Left 35°</button><button id="angle3">Right 35°</button><button id="side3">Side</button><button id="fifth14" hidden>Mount</button><button id="sixth14" hidden>Low</button></div><small id="note3">Mounts, tilt and recessed rims are estimated. Custom photos are flat.</small></dialog><script type="text/javascript">/*The MIT License
 
 Copyright © 2010-2023 three.js authors
 
@@ -186,7 +192,7 @@ const specs=[
 ['Recessed S',312,145,69,68,1],['Recessed M',306,262,81,81,1],['Recessed L',303,391,101,101,1],['Surface L',405,109,123,122,1],['Surface M',424,267,97,96,1],['Surface S',435,416,75,75,1],
 ['KELUAR',584,139,256,76,2],['Twin LED',900,151,107,51,2],['Emergency bar',646,246,115,39,2],['Square LED',624,316,53,53,2],['Round LED',735,319,45,46,2],['Twin spot',883,241,137,141,2],
 ['Batten 1 ft',540,396,137,21,3],['Batten 2 ft',540,424,270,22,3],['Batten 3 ft',540,450,403,22,3],['Batten 4 ft',540,477,536,22,3]]
-const catalog=[{"g":0,"name":"Floodlight ULTRA 100W","code":"BSFL-8100-1/ULT","dims":"290 × 214 × 47 mm","w":214,"h":290},{"g":0,"name":"Floodlight ULTRA 150W","code":"BSFL-8150-1/ULT","dims":"320 × 260 × 55 mm","w":260,"h":320},{"g":0,"name":"Floodlight ULTRA 200W","code":"BSFL-8200-1/ULT","dims":"372 × 267 × 55 mm","w":267,"h":372},{"g":0,"name":"Floodlight ULTRA 300W","code":"BSFL-8300-1/ULT","dims":"432 × 318 × 55 mm","w":318,"h":432},{"g":1,"name":"Flood Light ECO 50W","code":"BSFL-3050-2/ECO","dims":"167 × 202 × 31 mm","w":202,"h":167},{"g":1,"name":"Flood Light ECO 100W","code":"BSFL-3100-2/ECO","dims":"221 × 262 × 34 mm","w":262,"h":221},{"g":1,"name":"Flood Light ECO 150W","code":"BSFL-3150-2/ECO","dims":"256 × 300 × 38 mm","w":300,"h":256},{"g":1,"name":"Flood Light ECO 200W","code":"BSFL-3200-2/ECO","dims":"290 × 322 × 40 mm","w":322,"h":290},{"g":1,"name":"Flood Light ECO 300W","code":"BSFL-3300-2/ECO","dims":"319 × 429 × 40 mm","w":429,"h":319},{"g":1,"name":"Flood Light ECO 400W","code":"BSFL-3400-2/ECO","dims":"375 × 494 × 44 mm","w":494,"h":375},{"g":1,"name":"Flood Light ECO 500W","code":"BSFL-3500-2/ECO","dims":"421 × 564 × 51 mm","w":564,"h":421},{"g":2,"name":"Flood Light EVOLUTION 30W","code":"BSFL-8030/EVL","dims":"136 × 181 × 26 mm","w":181,"h":136},{"g":2,"name":"Flood Light EVOLUTION 50W","code":"BSFL-8050/EVL","dims":"158 × 201 × 27 mm","w":201,"h":158},{"g":2,"name":"Flood Light EVOLUTION 100W","code":"BSFL-8100/EVL","dims":"209 × 254 × 27 mm","w":254,"h":209},{"g":2,"name":"Flood Light EVOLUTION 150W","code":"BSFL-8150/EVL","dims":"248 × 327 × 30 mm","w":327,"h":248},{"g":2,"name":"Flood Light EVOLUTION 200W","code":"BSFL-8200/EVL","dims":"291 × 387 × 31 mm","w":387,"h":291},{"g":2,"name":"Flood Light EVOLUTION 300W","code":"BSFL-8300/EVL","dims":"327 × 453 × 33 mm","w":453,"h":327},{"g":3,"name":"Flood Light 3C 30W","code":"BSFL-8030/3C","dims":"109 × 181 × 27 mm","w":181,"h":109},{"g":3,"name":"Flood Light 3C 50W","code":"BSFL-8050/3C","dims":"129 × 201 × 27 mm","w":201,"h":129},{"g":3,"name":"Flood Light 3C 100W","code":"BSFL-8100/3C","dims":"179 × 254 × 27 mm","w":254,"h":179},{"g":3,"name":"Flood Light 3C 150W","code":"BSFL-8150/3C","dims":"216 × 304 × 30 mm","w":304,"h":216},{"g":3,"name":"Flood Light 3C 200W","code":"BSFL-8200/3C","dims":"253 × 407 × 30 mm","w":407,"h":253},{"g":3,"name":"Flood Light 3C 300W","code":"BSFL-8300/3C","dims":"289 × 454 × 30 mm","w":454,"h":289},{"g":4,"name":"Recessed Down Light (R) 4 inch 12W","code":"BS-1060R/12W","dims":"146 × 24 mm","w":146,"h":146,"sprite":3},{"g":4,"name":"Recessed Down Light (R) 6 inch 18W","code":"BS-1080R/18W","dims":"176 × 25 mm","w":176,"h":176,"sprite":4},{"g":4,"name":"Recessed Down Light (R) 8 inch 24W","code":"BS-1099R/24W","dims":"225 × 25.5 mm","w":225,"h":225,"sprite":5},{"g":4,"name":"Surface Down Light (R) 6 inch 12W","code":"BS-1060R-SF/12W","dims":"175 × 35 mm","w":175,"h":175,"sprite":8},{"g":4,"name":"Surface Down Light (R) 8 inch 18W","code":"BS-1080R-SF/18W","dims":"225 × 35 mm","w":225,"h":225,"sprite":7},{"g":4,"name":"Surface Down Light (R) 12 inch 28W","code":"BS-1280R-SF/28W","dims":"289 × 35 mm","w":289,"h":289,"sprite":6},{"g":5,"name":"KELUAR Sign","code":"BKR330","dims":"563 × 168 × 33 mm","w":563,"h":168,"sprite":9},{"g":5,"name":"Twin Lamp Emergency Light","code":"BEL99","dims":"233 × 98 × 68.2 mm","w":233,"h":98,"sprite":10},{"g":5,"name":"Surface Box Up Emergency Light","code":"BEL338","dims":"255.5 × 90 × 50.7 mm","w":255.5,"h":90,"sprite":11},{"g":5,"name":"Surface High Power Emergency Light","code":"BEL448","dims":"150 × 150 × 35 mm","w":150,"h":150,"sprite":12},{"g":5,"name":"Recessed High Power Emergency Light","code":"BEL228","dims":"95 × 60 mm","w":95,"h":95,"sprite":13},{"g":5,"name":"Twin Lamp LED Emergency Light","code":"BEL66P","dims":"270 × 300 × 55 mm","w":270,"h":300,"sprite":14},{"g":6,"name":"T5 Fitting 1 ft","code":"BS-T5105","dims":"300 × 22 × 35 mm","w":300,"h":22,"sprite":15},{"g":6,"name":"T5 Fitting 2 ft","code":"BS-T5209","dims":"600 × 22 × 35 mm","w":600,"h":22,"sprite":16},{"g":6,"name":"T5 Fitting 3 ft","code":"BS-T5314","dims":"900 × 22 × 35 mm","w":900,"h":22,"sprite":17},{"g":6,"name":"T5 Fitting 4 ft","code":"BS-T5418","dims":"1200 × 22 × 35 mm","w":1200,"h":22,"sprite":18},{"g":5,"name":"Surface KELUAR Sign","code":"BKR218C-KM","w":575,"h":225,"dims":"575 × 225 × 25 mm"},{"g":5,"name":"Surface KELUAR Sign Short","code":"BKR218C/D-KLR","w":355,"h":240,"dims":"355 × 240 × 25 mm"},{"g":5,"name":"Surface Box Up LED Emergency Light","code":"BEL908","w":362,"h":116,"dims":"362 × 116 × 80 mm"},{"l":546,"w":213,"d":135,"h":386,"g":8,"name":"Street Light ULTRA 100W","code":"BSSL-8100/ULT","dims":"546 x 213 x 135 mm"},{"l":670,"w":293,"d":150,"h":456,"g":8,"name":"Street Light ULTRA 150W","code":"BSSL-8150/ULT","dims":"670 x 293 x 150 mm"},{"l":675,"w":295,"d":150,"h":458,"g":8,"name":"Street Light ULTRA 200W","code":"BSSL-8200/ULT","dims":"675 x 295 x 150 mm"},{"l":567,"w":179,"d":99,"h":373,"g":9,"name":"Street Light ECO 100W","code":"BSSL-1100-1/ECO","dims":"567 x 179 x 99 mm"},{"l":633,"w":203,"d":99,"h":405,"g":9,"name":"Street Light ECO 150W","code":"BSSL-1150-1/ECO","dims":"633 x 203 x 99 mm"},{"l":624,"w":234,"d":92,"h":396,"g":9,"name":"Street Light ECO 200W","code":"BSSL-1200-1/ECO","dims":"624 x 234 x 92 mm"},{"l":486,"w":186,"d":72,"h":189,"g":10,"name":"LED Street Light EVOLUTION 100W","code":"BSSL-1100/EVL","dims":"486 x 186 x 72 mm"},{"l":575,"w":211,"d":72,"h":218,"g":10,"name":"LED Street Light EVOLUTION 150W","code":"BSSL-1150/EVL","dims":"575 x 211 x 72 mm"},{"l":628,"w":236,"d":72,"h":240,"g":10,"name":"LED Street Light EVOLUTION 200W","code":"BSSL-1200/EVL","dims":"628 x 236 x 72 mm"}],legacy=[0,6,15,23,24,25,28,27,26,29,30,31,32,33,34,35,36,37,38]
+const catalog=[{"g":0,"name":"Floodlight ULTRA 100W","code":"BSFL-8100-1/ULT","dims":"290 × 214 × 47 mm","w":214,"h":290},{"g":0,"name":"Floodlight ULTRA 150W","code":"BSFL-8150-1/ULT","dims":"320 × 260 × 55 mm","w":260,"h":320},{"g":0,"name":"Floodlight ULTRA 200W","code":"BSFL-8200-1/ULT","dims":"372 × 267 × 55 mm","w":267,"h":372},{"g":0,"name":"Floodlight ULTRA 300W","code":"BSFL-8300-1/ULT","dims":"432 × 318 × 55 mm","w":318,"h":432},{"g":1,"name":"Flood Light ECO 50W","code":"BSFL-3050-2/ECO","dims":"167 × 202 × 31 mm","w":202,"h":167},{"g":1,"name":"Flood Light ECO 100W","code":"BSFL-3100-2/ECO","dims":"221 × 262 × 34 mm","w":262,"h":221},{"g":1,"name":"Flood Light ECO 150W","code":"BSFL-3150-2/ECO","dims":"256 × 300 × 38 mm","w":300,"h":256},{"g":1,"name":"Flood Light ECO 200W","code":"BSFL-3200-2/ECO","dims":"290 × 322 × 40 mm","w":322,"h":290},{"g":1,"name":"Flood Light ECO 300W","code":"BSFL-3300-2/ECO","dims":"319 × 429 × 40 mm","w":429,"h":319},{"g":1,"name":"Flood Light ECO 400W","code":"BSFL-3400-2/ECO","dims":"375 × 494 × 44 mm","w":494,"h":375},{"g":1,"name":"Flood Light ECO 500W","code":"BSFL-3500-2/ECO","dims":"421 × 564 × 51 mm","w":564,"h":421},{"g":2,"name":"Flood Light EVOLUTION 30W","code":"BSFL-8030/EVL","dims":"136 × 181 × 26 mm","w":181,"h":136},{"g":2,"name":"Flood Light EVOLUTION 50W","code":"BSFL-8050/EVL","dims":"158 × 201 × 27 mm","w":201,"h":158},{"g":2,"name":"Flood Light EVOLUTION 100W","code":"BSFL-8100/EVL","dims":"209 × 254 × 27 mm","w":254,"h":209},{"g":2,"name":"Flood Light EVOLUTION 150W","code":"BSFL-8150/EVL","dims":"248 × 327 × 30 mm","w":327,"h":248},{"g":2,"name":"Flood Light EVOLUTION 200W","code":"BSFL-8200/EVL","dims":"291 × 387 × 31 mm","w":387,"h":291},{"g":2,"name":"Flood Light EVOLUTION 300W","code":"BSFL-8300/EVL","dims":"327 × 453 × 33 mm","w":453,"h":327},{"g":3,"name":"Flood Light 3C 30W","code":"BSFL-8030/3C","dims":"109 × 181 × 27 mm","w":181,"h":109},{"g":3,"name":"Flood Light 3C 50W","code":"BSFL-8050/3C","dims":"129 × 201 × 27 mm","w":201,"h":129},{"g":3,"name":"Flood Light 3C 100W","code":"BSFL-8100/3C","dims":"179 × 254 × 27 mm","w":254,"h":179},{"g":3,"name":"Flood Light 3C 150W","code":"BSFL-8150/3C","dims":"216 × 304 × 30 mm","w":304,"h":216},{"g":3,"name":"Flood Light 3C 200W","code":"BSFL-8200/3C","dims":"253 × 407 × 30 mm","w":407,"h":253},{"g":3,"name":"Flood Light 3C 300W","code":"BSFL-8300/3C","dims":"289 × 454 × 30 mm","w":454,"h":289},{"g":4,"name":"Recessed Down Light (R) 4 inch 12W","code":"BS-1060R/12W","dims":"146 × 24 mm","w":146,"h":146,"sprite":3},{"g":4,"name":"Recessed Down Light (R) 6 inch 18W","code":"BS-1080R/18W","dims":"176 × 25 mm","w":176,"h":176,"sprite":4},{"g":4,"name":"Recessed Down Light (R) 8 inch 24W","code":"BS-1099R/24W","dims":"225 × 25.5 mm","w":225,"h":225,"sprite":5},{"g":4,"name":"Surface Down Light (R) 6 inch 12W","code":"BS-1060R-SF/12W","dims":"175 × 35 mm","w":175,"h":175,"sprite":8},{"g":4,"name":"Surface Down Light (R) 8 inch 18W","code":"BS-1080R-SF/18W","dims":"225 × 35 mm","w":225,"h":225,"sprite":7},{"g":4,"name":"Surface Down Light (R) 12 inch 28W","code":"BS-1280R-SF/28W","dims":"289 × 35 mm","w":289,"h":289,"sprite":6},{"g":5,"name":"KELUAR Sign","code":"BKR330","dims":"563 × 168 × 33 mm","w":563,"h":168,"sprite":9},{"g":5,"name":"Twin Lamp Emergency Light","code":"BEL99","dims":"233 × 98 × 68.2 mm","w":233,"h":98,"sprite":10},{"g":5,"name":"Surface Box Up Emergency Light","code":"BEL338","dims":"255.5 × 90 × 50.7 mm","w":255.5,"h":90,"sprite":11},{"g":5,"name":"Surface High Power Emergency Light","code":"BEL448","dims":"150 × 150 × 35 mm","w":150,"h":150,"sprite":12},{"g":5,"name":"Recessed High Power Emergency Light","code":"BEL228","dims":"95 × 60 mm","w":95,"h":95,"sprite":13},{"g":5,"name":"Twin Lamp LED Emergency Light","code":"BEL66P","dims":"270 × 300 × 55 mm","w":270,"h":300,"sprite":14},{"g":6,"name":"T5 Fitting 1 ft","code":"BS-T5105","dims":"300 × 22 × 35 mm","w":300,"h":22,"sprite":15},{"g":6,"name":"T5 Fitting 2 ft","code":"BS-T5209","dims":"600 × 22 × 35 mm","w":600,"h":22,"sprite":16},{"g":6,"name":"T5 Fitting 3 ft","code":"BS-T5314","dims":"900 × 22 × 35 mm","w":900,"h":22,"sprite":17},{"g":6,"name":"T5 Fitting 4 ft","code":"BS-T5418","dims":"1200 × 22 × 35 mm","w":1200,"h":22,"sprite":18},{"g":5,"name":"Surface KELUAR Sign","code":"BKR218C-KM","w":575,"h":225,"dims":"575 × 225 × 25 mm"},{"g":5,"name":"Surface KELUAR Sign Short","code":"BKR218C/D-KLR","w":355,"h":240,"dims":"355 × 240 × 25 mm"},{"g":5,"name":"Surface Box Up LED Emergency Light","code":"BEL908","w":362,"h":116,"dims":"362 × 116 × 80 mm"},{"l":546,"w":213,"d":135,"h":296,"g":8,"name":"Street Light ULTRA 100W","code":"BSSL-8100/ULT","dims":"546 x 213 x 135 mm"},{"l":670,"w":293,"d":150,"h":349,"g":8,"name":"Street Light ULTRA 150W","code":"BSSL-8150/ULT","dims":"670 x 293 x 150 mm"},{"l":675,"w":295,"d":150,"h":351,"g":8,"name":"Street Light ULTRA 200W","code":"BSSL-8200/ULT","dims":"675 x 295 x 150 mm"},{"l":567,"w":179,"d":99,"h":214,"g":9,"name":"Street Light ECO 100W","code":"BSSL-1100-1/ECO","dims":"567 x 179 x 99 mm"},{"l":633,"w":203,"d":99,"h":242,"g":9,"name":"Street Light ECO 150W","code":"BSSL-1150-1/ECO","dims":"633 x 203 x 99 mm"},{"l":624,"w":234,"d":92,"h":292,"g":9,"name":"Street Light ECO 200W","code":"BSSL-1200-1/ECO","dims":"624 x 234 x 92 mm"},{"l":486,"w":186,"d":72,"h":189,"g":10,"name":"LED Street Light EVOLUTION 100W","code":"BSSL-1100/EVL","dims":"486 x 186 x 72 mm"},{"l":575,"w":211,"d":72,"h":218,"g":10,"name":"LED Street Light EVOLUTION 150W","code":"BSSL-1150/EVL","dims":"575 x 211 x 72 mm"},{"l":628,"w":236,"d":72,"h":240,"g":10,"name":"LED Street Light EVOLUTION 200W","code":"BSSL-1200/EVL","dims":"628 x 236 x 72 mm"}],legacy=[0,6,15,23,24,25,28,27,26,29,30,31,32,33,34,35,36,37,38]
 const names=['Floodlight ULTRA','Floodlight ECO','Floodlight EVOLUTION','Floodlight 3C','Down Light Round','Emergency Light','LED Battens › Casing','My products','Street Light ULTRA','LED Street Light ECO','LED Street Light EVOLUTION'],load=src=>new Promise((ok,no)=>{let i=new Image;i.onload=()=>ok(i);i.onerror=no;i.src=src}),canvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h}),px=304.8/135,fresh=()=>({w:609.6,h:1219.2,logo:1.8,paper:1,foot:0}),initial=()=>({placed:[],boards:[fresh()],n:1,active:0,items:catalog.map(({name,g,w,h},id)=>({name,id,g,b:0,x:0,y:0,w,h,r:0,on:false}))})
 let s=initial(),images=[],selected=null,stored=false,grid=false,z=1,historyList=[],future=[],drag=null,timer,scale=1
 const board=$('board'),space=$('space'),sel=()=>selected?.on&&s.placed.includes(selected)?selected:null,snapshot=()=>JSON.stringify(s),unit=()=>({ft:304.8,mm:1,in:25.4}[$('unit').value]),fmt=n=>+(n/unit()).toFixed(3),clamp=(v,l,h)=>Math.min(h,Math.max(l,v)),size=a=>{let t=a.r*Math.PI/180,c=Math.abs(Math.cos(t)),u=Math.abs(Math.sin(t));return [a.w*c+a.h*u,a.h*c+a.w*u]}
@@ -215,9 +221,9 @@ function change(fn){let old=snapshot();fn();commit(old)}
 function back(from,to){if(!from.length)return;to.push(snapshot());s=JSON.parse(from.pop());selected=null;refresh()}
 $('undo').onclick=()=>back(historyList,future);$('redo').onclick=()=>back(future,historyList)
 const shells=new Map()
-let drawEV14,openEV14
+let drawStreet15,openStreet15
 function mounted(c,a,C,S){
- if(a.id>=48&&a.id<=50&&C===1&&S===0&&drawEV14&&drawEV14(c,a))return
+ if(a.id>=42&&a.id<=50&&C===1&&S===0&&drawStreet15&&drawStreet15(c,a))return
  const p=catalog[a.id],w=a.w,L=p.l*a.h/p.h,D=p.d*.65*a.h/p.h,r=a.r*Math.PI/180,u=Math.cos(r),v=Math.sin(r),m=36*a.h/p.h,b=a.h/2-m,arm=L*.13
  c.save();c.translate(C*a.x,a.y)
  const line=(x,y,X,Y,t,col)=>{c.lineWidth=t;c.strokeStyle=col;c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke()}
@@ -341,98 +347,283 @@ function cyl(parent,a,b,h,x,y,z,m,axis='y'){
 }
 function photo(id,l,t,r,b){let map=textures[id].clone();map.repeat.set(r-l,b-t);map.offset.set(l,1-b);map.needsUpdate=true;return new T.MeshBasicMaterial({map,alphaTest:.42})}
 
-function street13(parent,id,w,h,d){
-  const T=THREE, angle=Math.PI*65/180
-  const steel=mat(0xbcc1ca,.59,.29), graphite=mat(0x303442,.4,.5), dark=mat(0x191f27,.3,.5)
-  const plate=group(parent)
-  if(id>=48){
-    evolution14(plate,id)
-    return
+// The straight model is specified in millimetres. Y points from the socket
+// to the nose, Z toward the optical face. The mounting hardware belongs to
+// the installation and is excluded from the product dimensions.
+function street15(root,id,installed=true){
+ if(id>=48){evolution14(root,id,installed);return}
+ const {w:W,l:L,d:D}=catalog[id],ultra=id<45,hinged=id===45||id===46
+ const body=group(root),head=group(body),casting=group(head)
+ const alloy=mat(ultra?0xadb2b7:id===47?0xc1c0ba:0xa5a7a4,.23,.46),
+ lip=mat(ultra?0xc9cdd2:0xc7c9c6,.3,.33),side=mat(ultra?0x92999f:0x8f928f,.26,.49),
+ gasket=mat(0x414951,.14,.5),charcoal=mat(0x232933,.1,.6),
+ nickel=mat(0xa8b1bc,.39,.24),screw=mat(0xd1d6da,.35,.22),
+ pcb=mat(0xeef1f5,.02,.47),pearl=mat(0xf5f6f8,.02,.3),glass=mat(0xbac9d8,.16,.18),
+ glint=mat(0xf9fcff,.03,.11),gold=mat(0xffcf53,.12,.4),shade=mat(0x73808d,.31,.29)
+ pcb.emissive.setHex(0x555964);pearl.emissive.setHex(0x4a4b50)
+ gold.emissive.setHex(0x74430d);glint.emissive.setHex(0x757f88)
+ const tau=2*Math.PI,edge=ultra?L*(id===42?.168:.132):hinged?L*(id===45?.309:.279):L*.135
+ const len=L-edge,hinge=edge-52
+ // Parametric cross sections. Vertices wind counterclockwise as viewed
+ // from the nose. Duplicate the end rims so they keep a crisp normal.
+ function sweep(parent,rings,m){
+  let pos=[],idx=[],n=rings[0].length
+  rings.forEach((ring,j)=>ring.forEach((pt,k)=>{
+   pos.push(...pt)
+   if(j){let a=(j-1)*n+k,b=(j-1)*n+(k+1)%n;idx.push(a,b,b+n,a,b+n,a+n)}
+  }))
+  for(let j of [0,rings.length-1]){
+   const start=pos.length/3
+   for(const pt of rings[j])pos.push(...pt)
+   for(let k=1;k<n-1;k++)idx.push(start,start+k+(j?0:1),start+k+(j?1:0))
   }
-  const ultra=id<45, straight=ultra||id===47
-  const alloy=mat(ultra?0xb7b8bc:id===47?0xa09f9c:0x797d83,.42,.43)
-  const gasket=mat(0x4c535c,.43,.32), clear=mat(0xc9d2dc,.48,.23)
-  const flange=straight?108:100
-  box(plate,flange,flange-6,8,0,0,4,alloy,9)
-  for(const x of [-1,1])for(const y of [-1,1]){
-    cyl(plate,7,7,2,x*39,y*36,9,gasket,'z')
-    cyl(plate,5,5,4,x*39,y*36,11,steel,'z')
-    cyl(plate,2,2,.7,x*39,y*36,13.3,dark,'z')
+  let geo=new T.BufferGeometry()
+  geo.setAttribute('position',new T.Float32BufferAttribute(pos,3));geo.setIndex(idx)
+  geo.computeVertexNormals()
+  return mesh(parent,geo,m,0,0,0)
+ }
+ const section=(y,r,back,face,power=.3,roll=0)=>{
+  const ring=[]
+  for(let k=0;k<48;k++){
+   let a=tau*k/48,c=Math.cos(a),s=-Math.sin(a),x=Math.sign(c)*Math.abs(c)**power
+   const z=(face+back)/2+Math.sign(s)*Math.abs(s)**power*(face-back)/2
+   ring.push([x*r,y,z+roll*(1-x*x)])
   }
-  const pivot=straight?23:h*.213, head=group(plate)
-  head.rotation.x=angle;head.position.z=pivot
-  const L=h-pivot
-  const face=(W,H,x,y,z,crop)=>{
-    const m=new T.Mesh(new T.PlaneGeometry(W,H),photo(id,...crop))
-    m.position.set(x,y,z);head.add(m)
+  return ring
+ }
+ // Successive contours support different radii at the nose and heel.
+ function panel(parent,w,h,y,bottom,top,z0,z1,m,bevel=1){
+  const ring=(offset,z)=>{
+   const points=[],r=w/2
+   for(let i=0;i<4;i++){
+    let radius=(i<2?top:bottom),cx=(i===0||i===3?1:-1)*(r-radius),cy=y+(i<2?1:-1)*(h/2-radius)
+    for(let k=0;k<=12;k++){
+     const a=(i+k/12)*Math.PI/2
+     points.push([cx+(radius-offset)*Math.cos(a),cy+(radius-offset)*Math.sin(a),z])
+    }
+   }
+   return points
   }
-  if(straight){
-    // The compact ECO 200 and ULTRA sockets are fixed straight tubes.
-    cyl(plate,35,41,19,0,0,17,alloy,'z')
-    const socket=(ultra?.201:.132)*h
-    cyl(head,34,32,socket+37,0,(socket+26)/2,0,alloy)
-    for(const y of [7,socket*.64])cyl(head,34.7,34.7,3,0,y,0,steel)
-    for(const y of [18,socket*.60])cyl(head,5.5,5.5,8,0,y,-34,steel,'z')
+  let b=Math.min(bevel,(z1-z0)*.48,bottom*.9,top*.9)
+  return sweep(parent,[ring(b,z0),ring(b*.24,z0+.3*b),ring(0,z0+b),ring(0,z1-b),ring(.24*b,z1-.3*b),ring(b,z1)],m)
+ }
+ function repeat(parent,geometry,material,points){
+  if(!points.length)return
+  const inst=new T.InstancedMesh(geometry,material,points.length),mx=new T.Matrix4()
+  points.forEach(([x,y,z],k)=>inst.setMatrixAt(k,mx.makeTranslation(x,y,z)))
+  inst.computeBoundingBox();inst.computeBoundingSphere();parent.add(inst)
+ }
+ const disk=(r,R,h,n=12)=>new T.CylinderGeometry(r,R,h,n).rotateX(Math.PI/2)
+ function fasteners(g,pts,r){
+  repeat(g,disk(r*1.12,r*1.35,.8,16),shade,pts)
+  repeat(g,disk(r*.88,r,1.4,12).translate(0,0,.85),screw,pts)
+  repeat(g,disk(r*.45,r*.45,.29,6).translate(0,0,1.62),gasket,pts)
+ }
+ function optics(g,xSpan,y1,y2,z,n,m){
+  const pts=[],bolts=[]
+  const dx=xSpan/n,dy=(y2-y1)/m,r=Math.min(dx,dy)*(ultra?.448:.417)
+  for(let j=0;j<m;j++)for(let k=0;k<n;k++){
+   const x=(k-(n-1)*.5)*dx,y=y1+(j+.5)*dy+(ultra?((k%2)-.5)*dy*.33:0)
+   if(!ultra&&(j===2||j===m-3)&&(k===1+(n>=10?1:0)||k===n-2-(n>=10?1:0)))bolts.push([x,y,z+.6])
+   else if(j||Math.abs(x)>dx*.95)pts.push([x,y,z])
+  }
+  // Optical cups, yellow chips, reflector lips and a tiny off-axis glint.
+  repeat(g,disk(r*.88,r,.92),ultra?shade:glass,pts)
+  repeat(g,disk(r*.70,r*.86,1.27).translate(0,0,1.02),glint,pts)
+  repeat(g,disk(r*.53,r*.64,.41).translate(0,0,1.8),ultra?nickel:pcb,pts)
+  repeat(g,new T.BoxGeometry(r*.58,r*.83,.51).translate(0,0,2.15),gold,pts)
+  repeat(g,disk(r*.18,r*.22,.35,8).translate(-r*.42,r*.34,2.16),glint,pts)
+  if(ultra)for(const x of [-dx*1.5,dx*1.5])for(let j=2;j<m;j+=4)bolts.push([x,y1+j*dy,z+1.25])
+  fasteners(g,bolts,2.65)
+ }
+ const easing=t=>{t=clamp(t,0,1);return t*t*(3-2*t)}
+ if(!ultra){
+  // ECO. The thin die-cast optical end transitions into a deep driver
+  // compartment. The perimeter sweeps under the lens at the lower end.
+  const B=W/2,rt=W*.158,rb=W*.264,cy=edge+len/2
+  const radius=y=>{
+   const t=y-edge,b=L-y
+   let a=t<rb?rb:b<rt?rt:0,stub=Math.min(t,b)
+   return a?B-a+Math.sqrt(Math.max(0,a*a-(a-stub)**2)):B
+  }
+  let shell=[]
+  for(let q=0;q<=90;q++){
+   let t=(1-Math.cos(Math.PI*q/90))/2,y=edge+len*t
+   let depth= (D-3)*(1-.11*easing(t/.25)-.57*easing((t-.26)/.20)-.09*easing((t-.48)/.52))
+   depth-=13*(1-easing(t/.06))+6*easing((t-.958)/.042)
+   shell.push(section(y,radius(y),36-depth,36,.19))
+  }
+  sweep(casting,shell,alloy)
+  const offset=id===47?0:2,base=W-13,up=cy+4,hh=len-24
+  // Nested stepped rims around a separate reflector and driver lid.
+  panel(casting,base+4,hh+11,up-3,rb-4,rt-4,32,37.1,lip,2)
+  panel(casting,base,hh+7,up-2,rb-7,rt-6,35,37.8,id===47?side:gasket,1.3)
+  panel(casting,base-7,hh,up,rb-9,rt-9,37,39,shade)
+  panel(casting,base-12,hh-6,up,rb-11,rt-12,38,40.2,glass)
+  panel(casting,base-16,hh-10,up,rb-14,rt-14,39,41,pcb)
+  const lensW=base-21,join=edge+len*[.395,.36,.397][id-45]
+  const top=L-25-offset,bot=edge+len*.078
+  panel(casting,lensW+1,top-join+4,(top+join)/2,12,10,40.5,42.5,pearl)
+  panel(casting,lensW-1,join-bot+8,(bot+join)/2+2,Math.min(rb-17,42),16,39,45,pearl,2.8)
+  const [nx,ny]=[[8,15],[10,19],[12,21]][id-45]
+  optics(casting,lensW-6,join+6,top-4,42.65,nx,ny)
+  fasteners(casting,[-1,1].map(s=>[s*(B-26),edge+len*.088,40.8]),2.7)
+  // Only the printed wordmark and rating use the supplied label artwork.
+  const crop=[[.195,.454,.825,.603],[.173,.51,.84,.647],[.132,.567,.857,.756]][id-45]
+  const decal=print15(id,crop)
+  mesh(casting,new T.PlaneGeometry(lensW*.852,(join-bot)*.71),decal,0,(bot+join)/2+2,45.24)
+  if(hinged){
+   // Two offset lugs meet on a transverse pivot. The socket remains
+   // horizontal while only the head pitches up when fitted to the board.
+   cyl(body,45,47,5,0,2.5,0,alloy)
+   cyl(body,35,41,10,0,9,0,side)
+   cyl(body,31,34,hinge-10,0,(hinge+10)/2,0,alloy)
+   for(let s of [-1,1]){
+    const g=s<0?body:head
+    cyl(g,33,33,31,16.1*s,hinge,0,alloy,'x')
+    cyl(g,16,16,2,s*32,hinge,0,side,'x')
+    cyl(g,11.2,12.2,2.8,s*33,hinge,0,gasket,'x')
+    mesh(g,new T.CylinderGeometry(8,8,5,6).rotateZ(Math.PI/2),screw,s*35.5,hinge,0)
+    cyl(g,3.5,3.5,1,s*38,hinge,0,charcoal,'x')
+   }
+   cyl(body,32.6,32.6,1.4,0,hinge,0,gasket,'x')
+   for(let k=0;k<5;k++){
+    let t=tau*k/5,spoke=group(body);spoke.rotation.y=t
+    cyl(spoke,3.5,3.5,1,0,5.2,40,gasket)
+    box(spoke,3.5,21,9,0,13,33,alloy,1).rotation.x=-.27
+   }
+   box(head,31,75,50,15.75,hinge+34,0,alloy,9)
+   cyl(head,29,24,32,0,edge+8,-7,side)
+   cyl(head,8,8,9,-28,edge-4,-10,nickel)
+   cyl(head,5.6,5.6,4,-28,edge-10,-10,charcoal)
+   for(let y of [38,78])cyl(body,4.1,4.1,2,0,y,-32,gasket,'z')
+  }
+ }else{
+  // ULTRA. Broad shoulders, a curved taper and a thin, round leading
+  // edge follow the supplied plan and side elevations.
+  const B=W/2
+  const half=t=>{
+   if(t<.27)return B*Math.sqrt(Math.max(0,1-((t-.27)/.27)**2))
+   if(t<.64)return B*(1-.088*((t-.27)/.37)**2)
+   const u=(t-.64)/.36
+   return B*.912*(1-.17*u)*Math.sqrt(Math.max(0,1-u*u))
+  }
+  let deck=[],driver=[]
+  for(let k=0;k<=94;k++){
+   const t=.000002+.999996*(1-Math.cos(k*Math.PI/94))*.5
+   const z=13-6*easing((t-.36)/.2)
+   deck.push(section(edge+t*len,half(t),-13-6*(1-easing((t-.29)/.15)),z,.22))
+  }
+  sweep(casting,deck,alloy)
+  for(let k=0;k<=64;k++){
+   const u=.0003+.9994*(1-Math.cos(k*Math.PI/64))*.5,t=u*.376
+   const hump=Math.sqrt(Math.max(0,1-((u-.5)*2)**2))
+   const halfW=half(t)*(.96-.14*easing((u-.56)/.4))*(1-.24*easing((u-.85)/.15))
+   driver.push(section(edge+t*len,halfW,-14-(D*.31)*hump,9+D*.245*hump,.64))
+  }
+  sweep(casting,driver,alloy)
+  const f0=edge+len*.392,f1=edge+len*(id===42?.881:.898),fw=W*(id===42?.526:.493),cy=(f0+f1)*.5
+  for(const [inset,z0,z1,m] of [[-12,4,17,gasket],[-8,15,20,lip],[-4,18,21,shade],[0,20,22,glass],[8,21,23,pcb]]){
+   panel(casting,fw-inset,f1-f0-inset,cy,7,7,z0,z1,m,1.3)
+  }
+  const [nx,ny]=[[7,19],[9,24],[10,26]][id-42]
+  optics(casting,fw-16,f0+9,f1-9,23.15,nx,ny)
+  let studs=[]
+  for(const s of [-1,1]){
+   for(let i=0;i<=6;i++)studs.push([s*(fw/2+.5),f0+1+(f1-f0-2)*i/6,21])
+   for(let k=0;k<3;k++){
+    const y=edge+len*(.478+k*.052),w=half((y-edge)/len)-fw/2-11
+    box(casting,w*1.06,2.3,1.6,s*(fw/2+7+w*.5),y,7,side,.8).rotation.z=s*.38
+   }
+   for(let n=0;n<2;n++)box(casting,3.6,11,2,s*(W*.345+n*10),edge+.383*len,12.9,gasket,1.7)
+  }
+  for(const y of [f0,f1])studs.push([0,y,22])
+  fasteners(casting,studs,3.35)
+  const slots=[]
+  for(let k=-3;k<=3;k++){
+   for(let j=0;j<3;j++)slots.push([k*5.3,f1+14+j*6,7.35])
+   for(let j=0;j<7;j++)slots.push([k*5,edge+len*.217+j*5.4,D*.244+10])
+  }
+  panel(casting,44,46,edge+len*.217+16,3,3,26,D*.245+9.9,side)
+  repeat(casting,disk(1.35,1.65,1,8),gasket,slots)
+  // Swept cooling ribs arch over the rear deck. They terminate at
+  // the edge of the casting instead of protruding through the nose.
+  const bolts=[]
+  for(let j=0;j<14;j++){
+   const t=.414+.54*j/13,y=edge+t*len,r=half(t)*.932
+   let rib=[]
+   for(let k=0;k<=22;k++){
+    const f=2*k/22-1,x=r*f,h=6+15*(1-f*f)*(1-.35*j/13),rise=(1-f*f)*7
+    rib.push([[x,y+rise-2,-11],[x,y+rise-1.2,-13-h],[x,y+rise+1.2,-13-h],[x,y+rise+2,-11]])
+   }
+   sweep(casting,rib,lip)
+   if(j<13)for(let s of [-1,1])bolts.push([s*(j%2?.22:.45)*r,y+len*.020+5,-14])
+  }
+  repeat(casting,disk(4.3,4,4,6),side,bolts)
+  const sensor=edge+.267*len
+  cyl(casting,39,38,12,0,sensor,-D*.31-14,side,'z')
+  cyl(casting,36,36,4,0,sensor,-D*.31-20,gasket,'z')
+  cyl(casting,35,32,D*.232,0,sensor,-D*.426-21,charcoal,'z')
+  cyl(casting,32.5,31.6,3,0,sensor,-D*.542-21,shade,'z')
+ }
+ if(!hinged){
+  // The 200 W ECO and all ULTRA sockets follow the same axis as the
+  // head all the way to the mounting plate. No separate elbow.
+  const r=ultra?34:33
+  cyl(head,r-1,r,edge+41,0,(edge+43)/2,0,alloy)
+  for(let y of [2,edge*.68])cyl(head,r+1.7,r+1.7,3.3,0,y,0,lip)
+  cyl(head,r+4,r+1,26,0,edge+7,0,side)
+  box(head,18,edge*.69,7,0,edge*.43,r-1,side,3)
+  for(let y of [edge*.19,edge*.61]){
+   cyl(head,7,7,4,0,y,r+3,side,'z')
+   mesh(head,disk(5.85,5.85,6,6),screw,0,y,r+7)
+   cyl(head,2.7,2.7,1,0,y,r+10,gasket,'z')
+  }
+  if(!installed){
+   cyl(head,r-4,r-4,.35,0,.36,0,shade)
+   cyl(head,r-6,r-6,.25,0,.125,0,charcoal)
+  }
+ }
+ // Normalise the casting depth to the specified product envelope.
+ const bb=new T.Box3().setFromObject(casting,true)
+ casting.scale.z=D/(bb.max.z-bb.min.z)
+ casting.position.z=Math.max(0,(hinged?47:ultra?44.5:43.5)-bb.max.z*casting.scale.z)
+ if(installed){
+  if(hinged){
+   body.rotation.x=Math.PI/2
+   head.rotation.x=-25*rad
+   const bearing=new T.Vector3(0,hinge,0)
+   head.position.copy(bearing).sub(bearing.clone().applyEuler(head.rotation))
   }else{
-    cyl(plate,31,40,10,0,0,12,alloy,'z')
-    cyl(plate,30,33,pivot-10,0,0,(pivot+10)/2,alloy,'z')
-    cyl(plate,32,32,65,0,0,pivot,alloy,'x')
-    cyl(plate,32.5,32.5,2,0,0,pivot,graphite,'x')
-    for(const side of [-1,1]){
-      cyl(plate,15,15,5,side*33,0,pivot,gasket,'x')
-      cyl(plate,8,8,6,side*36,0,pivot,steel,'x')
-      cyl(plate,3,3,1,side*39,0,pivot,dark,'x')
-    }
-    box(head,31,h*.146,48,15,h*.071,0,alloy,9)
-    box(head,58,27,46,0,h*.11,0,alloy,7)
+   box(root,99,94,8,0,0,4,alloy,9)
+   for(let x of [-38,38])for(let y of [-35,35]){
+    cyl(root,6,6,2,x,y,9,gasket,'z')
+    mesh(root,disk(4.9,4.9,4,6),screw,x,y,11)
+    cyl(root,2,2,.55,x,y,13.2,charcoal,'z')
+   }
+   cyl(root,34,39,20,0,0,17,side,'z')
+   body.rotation.x=65*rad;body.position.z=24
   }
-  if(!ultra){
-    const body=h*(straight?.865:id===45?.692:.72), cy=L-body/2, f=d/2
-    // Broad silver skirt on the straight-socket 200 W. Other models have dark lips.
-    box(head,w-16,body-13,d-25,0,cy,-12.5,alloy,w*.255)
-    box(head,w,body,d*.29,0,cy,f-12-d*.145,alloy,w*.20)
-    box(head,w-12,body-19,8,0,cy+2,f-8,straight?steel:graphite,w*.184)
-    box(head,w-21,body-30,4,0,cy+3,f-3,gasket,w*.15)
-    box(head,w-29,body-39,1,0,cy+3,f-1,clear,w*.14)
-    face(w-31,body-44,0,cy+3,f,id===47?[.083,.051,.917,.806]:id===45?[.106,.043,.895,.635]:[.103,.044,.903,.67])
-    for(const s of [-1,1]){
-      cyl(head,3.2,3.2,2,s*(w/2-25),cy-body/2+32,f-.6,steel,'z')
-      for(const n of [1,2])box(head,4,body*.64,7,s*w*.127*n,cy+body*.045,-f+3.5,alloy,2)
-    }
-    return
-  }
-  // ULTRA elliptical nose, silver die-cast driver housing and rear photocell.
-  const body=h*.81, y0=L-body, front=d*.30
-  function hull(W,H,base,back,top,bevel,material){
-    const a=W/2-bevel,b=base+bevel,c=base+H-bevel
-    const path=new T.Shape()
-    path.moveTo(0,b)
-    path.bezierCurveTo(a*.94,b,a,b+H*.129,a,b+H*.30)
-    path.bezierCurveTo(a*.96,b+H*.80,a*.87,c,0,c)
-    path.bezierCurveTo(-a*.87,c,-a*.96,b+H*.80,-a,b+H*.30)
-    path.bezierCurveTo(-a,b+H*.129,-a*.94,b,0,b)
-    const part=new T.Mesh(new T.ExtrudeGeometry(path,{depth:top-back-2*bevel,curveSegments:16,bevelSegments:4,bevelThickness:bevel,bevelSize:bevel}),material)
-    part.position.z=back+bevel;head.add(part)
-  }
-  hull(w,body,y0,front-47,front-14,6,alloy)
-  hull(w*.95,body*.44,y0+1,front-d*.67,front-22,15,alloy)
-  for(let i=0;i<12;i++){
-    const t=i/11
-    box(head,w*(.82-.48*t*t*t),4,22,0,y0+body*(.423+.515*t),front-55,alloy,1.5)
-  }
-  cyl(head,41,40,d*.35,w*.108,y0+body*.241,front-d*.825,dark,'z')
-  const ledW=.525*w,ledH=.463*h,cy=L-h*.325
-  box(head,ledW+10,ledH+10,9,0,cy,front-11.5,gasket,8)
-  box(head,ledW+6,ledH+5,7,0,cy,front-4,steel,6)
-  face(ledW,ledH,0,cy,front,[.199,.091,.722,.551])
-  for(const sign of [-1,1]){
-    for(let i=0;i<3;i++){
-      const slot=box(head,w*.168,2,1.8,sign*w*.348,y0+body*(.448+i*.051),front-14,gasket)
-      slot.rotation.z=sign*.38
-    }
-    for(let n=0;n<2;n++)box(head,2.7,12,1.6,sign*(w*.337+n*9),y0+body*.355,front-14,dark,1)
-  }
+ }
 }
+// Extract only dark ink for a transparent decal on the curved white cover.
+// Keep the original catalogue images intact, including their alpha channel.
+function print15(id,[x,y,right,bottom]){
+ const im=textures[id].image
+ const w=Math.round((right-x)*im.width),h=Math.round((bottom-y)*im.height)
+ const sheet=canvas(w,h),c=sheet.getContext('2d')
+ c.drawImage(im,x*im.width,y*im.height,w,h,0,0,w,h)
+ const pixels=c.getImageData(0,0,w,h),a=pixels.data
+ for(let k=0;k<a.length;k+=4){
+  const opacity=clamp((174-a[k+1])/137,0,1)
+  a[k+3]*=opacity;a[k]=17;a[k+1]=20;a[k+2]=25
+ }
+ c.putImageData(pixels,0,0)
+ const map=new T.CanvasTexture(sheet)
+ map.anisotropy=8;map.colorSpace=T.SRGBColorSpace
+ return new T.MeshBasicMaterial({map,transparent:true,alphaTest:.12,depthWrite:false})
+}
+
 // Coordinates in the straight RL-G drawing: X across the casting, Y from the mounting
 // surface towards the nose, +Z towards the optics. The socket stays fixed when installed.
 function evolution14(root,id,installed=true){
@@ -982,9 +1173,9 @@ function canvasRenderer14(){
  return {software:true,domElement:surface,shadowMap:{},setClearColor(){},setSize(w,h){surface.width=w;surface.height=h},render}
 }
 
-let detail=false,evID=48,subject,dx=0,dy=0,pan=null
+let detail=false,modelID=47,subject,dx=0,dy=0,pan=null
 const details=['Angled','LED face','Profile','Back','Mount','Low'],boardNames=['Front','Left 35°','Right 35°','Side'],thumbs=new Map()
-const hasEV=a=>a?.on&&a.b===s.active&&a.id>=48&&a.id<=50
+const isStreet=a=>a?.on&&a.b===s.active&&a.id>=42&&a.id<=50
 function ensureRenderer(){
  if(!renderer){
   try{renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true})}
@@ -1000,12 +1191,12 @@ function lights(target){
 }
 function assemble(target,id,installed){
  const t=textures[id]=new T.Texture(images[id]);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;t.needsUpdate=true
- let obj=group(target);evolution14(obj,id,installed);return obj
+ let obj=group(target);street15(obj,id,installed);return obj
 }
 function cleanup14(tree){
  tree.traverse(o=>{if(o.isInstancedMesh)o.dispose();o.geometry?.dispose();o.material?.map?.dispose();o.material?.dispose()})
 }
-drawEV14=(c,a)=>{
+drawStreet15=(c,a)=>{
  if(!T||failed)return false
  if(!thumbs.has(a.id)){
   if(scene)return false
@@ -1023,17 +1214,17 @@ drawEV14=(c,a)=>{
  c.save();c.translate(a.x,a.y);c.rotate(a.r*rad);c.drawImage(thumbs.get(a.id),-a.w/2-1,-a.h/2-1,a.w+2,a.h+2);c.restore();return true
 }
 function makeDetail(){
- const L=catalog[evID].l
+ const L=catalog[modelID].l
  bounds=L*1.25;scene.background=new T.Color(0xeaf0f6);lights(scene)
  subject=group(scene)
- const model=assemble(subject,evID,false)
+ const model=assemble(subject,modelID,false)
  model.position.y=-L/2
 }
 function detailBounds(j){
- const L=catalog[evID].l,wide=out.clientWidth>out.clientHeight*1.18
+ const L=catalog[modelID].l,wide=out.clientWidth>out.clientHeight*1.18
  let [x,y,z]=[[35,-30,wide?57:26],[0,0,wide?90:0],[0,90,wide?90:0],[-18,155,wide?68:12],[-49,-26,wide?52:14],[27,57,wide?113:-14]][j]
  subject.rotation.set(x*rad,y*rad,z*rad,'ZXY');subject.updateMatrixWorld(true)
- if(j===4)return new T.Box3(new T.Vector3(-87,-L/2-10,-43),new T.Vector3(87,203-L/2,53)).applyMatrix4(subject.matrixWorld)
+ if(j===4){const end=modelID<45?L*.38:modelID===47?162:modelID<48?L*.37:203;return new T.Box3(new T.Vector3(-87,-L/2-10,modelID<45?-76:-53),new T.Vector3(87,end-L/2,53)).applyMatrix4(subject.matrixWorld)}
  let key=j+'-'+wide
  if(subject.userData[key])return subject.userData[key]
  const b=new T.Box3(),v=new T.Vector3(),tmp=new T.Box3()
@@ -1045,19 +1236,20 @@ function detailBounds(j){
  return subject.userData[key]=b
 }
 function resetLook(){zoom=1;dx=dy=0;pan=null;$('magnify').textContent='1×'}
+const familyName=id=>id<45?'ULTRA':id<48?'ECO':'EVOLUTION'
 function controls(){
- $('viewTitle').textContent=detail?'EVOLUTION':'Board '+(s.active+1)+' · 3D'
+ $('viewTitle').textContent=detail?familyName(modelID)+' '+catalog[modelID].name.split(' ').pop():'Board '+(s.active+1)+' · 3D'
  $('modelbar').hidden=failed
- $('watt14').hidden=!detail;$('watt14').value=String(evID)
+ $('watt14').hidden=!detail;$('watt14').value=String(modelID)
  $('place14').hidden=!detail
- $('place14').textContent=s.placed.some(a=>hasEV(a)&&a.id===evID)?'View board':'Add to board'
- $('spec14').textContent=detail?catalog[evID].code+'   ·   '+catalog[evID].dims:''
+ $('place14').textContent=s.placed.some(a=>isStreet(a)&&a.id===modelID)?'View board':'Add to board'
+ $('spec14').textContent=detail?catalog[modelID].code+'   ·   '+catalog[modelID].dims:''
  $('whole14').classList.toggle('active',!detail);$('part14').classList.toggle('active',detail)
  for(let [id,flag] of [['whole14',!detail],['part14',detail]])$(id).setAttribute('aria-pressed',String(flag))
  ids.forEach((id,j)=>{$(id).textContent=(detail?details:boardNames)[j]||''})
  $('fifth14').hidden=$('sixth14').hidden=!detail
- $('note3').textContent=detail?'Straight position  ·  83 mm including bolts  ·  Zoom, then drag to pan.':'EVOLUTION mounted at 25°  ·  Brackets and tilt are illustrative. Custom photos are flat.'
- if(!s.placed.some(hasEV)&&!detail)$('note3').textContent='Mounts, tilt and recessed rims are estimated. Custom photos are flat.'
+ $('note3').textContent=detail?((modelID>=48?'83 mm including bolts':modelID===45||modelID===46?'Adjustable joint':'Fixed straight socket')+'  ·  Zoom, then drag to pan.'):'Street lights shown at 25°  ·  Mounts and tilt are illustrative.'
+ if(!s.placed.some(isStreet)&&!detail)$('note3').textContent='Mounts, tilt and recessed rims are estimated. Custom photos are flat.'
  if(failed){$('angle3').textContent='Angled';$('note3').textContent='Simplified preview on this device. Mounting angles are approximate.'}
 }
 function showView(part,initial=part?0:2){
@@ -1068,13 +1260,13 @@ function showView(part,initial=part?0:2){
 $('whole14').onclick=()=>showView(false)
 $('part14').onclick=()=>showView(true)
 $('place14').onclick=()=>{
- if(!s.placed.some(a=>hasEV(a)&&a.id===evID)){
-  dispose();place(s.items.find(a=>a.id===evID))
-  if(!s.placed.some(a=>hasEV(a)&&a.id===evID)){dialog.close();return}
+ if(!s.placed.some(a=>isStreet(a)&&a.id===modelID)){
+  dispose();place(s.items.find(a=>a.id===modelID))
+  if(!s.placed.some(a=>isStreet(a)&&a.id===modelID)){dialog.close();return}
  }
  showView(false)
 }
-$('watt14').onchange=e=>{evID=Number(e.target.value);showView(true,mode)}
+$('watt14').onchange=e=>{modelID=Number(e.target.value);if(/^#(evolution|eco|ultra)-(100|150|200)$/i.test(location.hash))history.replaceState(null,'','#'+familyName(modelID).toLowerCase()+'-'+(100+modelID%3*50));showView(true,mode)}
 out.onpointerdown=e=>{if(zoom===1)return;out.setPointerCapture(e.pointerId);pan={x:e.clientX,y:e.clientY,dx,dy}}
 let panFrame=0
 out.onpointermove=e=>{if(!pan)return;dx=Math.max(-.65,Math.min(.65,pan.dx-(e.clientX-pan.x)/out.clientWidth));dy=Math.max(-.65,Math.min(.65,pan.dy+(e.clientY-pan.y)/out.clientHeight));if(!panFrame)panFrame=requestAnimationFrame(()=>{panFrame=0;render()})}
@@ -1101,12 +1293,13 @@ function build(){
  if(!cache.has(id)){
  let base=new T.Group(),t=textures[id]=new T.Texture(images[id]);t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;t.needsUpdate=true
  if(!p)mesh(base,new T.PlaneGeometry(1,1),photo(id,0,0,1,1),0,0,1)
- else (id<23?flood13:id<42?indoor13:street13)(base,id,p.w,p.l||p.h,profile(a).depth)
+ else if(p.l)street15(base,id,true)
+ else (id<23?flood13:indoor13)(base,id,p.w,p.h,profile(a).depth)
  base.traverse(o=>{if(o.isMesh)o.castShadow=!o.isInstancedMesh})
  cache.set(id,base)
  }
  let model=cache.get(id).clone();g.add(model)
- if(p?.l)model.position.y=-a.h/2+(id>=48?47:36)*a.h/p.h
+ if(p?.l)model.position.y=-a.h/2+47*a.h/p.h
  model.scale.set(a.w/(p?.w||1),a.h/(p?.h||1),p?a.h/p.h:1)
  }
  scene.updateMatrixWorld(true)
@@ -1137,12 +1330,12 @@ function render(j=mode){
  ids.forEach((id,i)=>{$(id).classList.toggle('active',i===j);$(id).setAttribute('aria-pressed',String(i===j))})
 }
 ids.forEach((id,i)=>$(id).onclick=()=>{resetLook();render(i)})
-$('see3').onclick=()=>{let a=sel(),v=hasEV(a)?a:s.placed.find(hasEV);evID=v?.id||48;showView(false)}
-openEV14=id=>{evID=id;showView(true)}
+$('see3').onclick=()=>{let a=sel(),v=isStreet(a)?a:s.placed.find(isStreet);modelID=v?.id||47;showView(false)}
+openStreet15=id=>{modelID=id;showView(true)}
 $('exit3').onclick=()=>dialog.close()
-dialog.onclose=()=>{dispose();if(/^#evolution-(100|150|200)$/i.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
+dialog.onclose=()=>{dispose();if(/^#(street-demo|(evolution|eco|ultra)-(100|150|200))$/i.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
 $('magnify').onclick=()=>{zoom=zoom===1?1.5:zoom===1.5?2:1;dx=dy=0;$('magnify').textContent=zoom+'×';render()}
-$('save3').onclick=()=>{let a=$('download13');a.download=(detail?'BSLight-EVOLUTION-'+(100+(evID-48)*50)+'W-'+details[mode]:'BSLight-Board-'+(s.active+1)+'-'+['Front','Left','Right','Side'][mode])+'.png';out.toBlob(blob=>{if(!blob)return;if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(blob);$('image13').src=a.href;$('export13').showModal()},'image/png')}
+$('save3').onclick=()=>{let a=$('download13');a.download=(detail?'BSLight-'+familyName(modelID)+'-'+(100+(modelID%3)*50)+'W-'+details[mode]:'BSLight-Board-'+(s.active+1)+'-'+['Front','Left','Right','Side'][mode])+'.png';out.toBlob(blob=>{if(!blob)return;if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(blob);$('image13').src=a.href;$('export13').showModal()},'image/png')}
 if(typeof ResizeObserver==='function')new ResizeObserver(()=>render()).observe(out)
 })();
 
@@ -1262,6 +1455,10 @@ if(on)t.placed.push({id,g,name,x,y,w,h,r,on,b})
 let product=catalog[id];t.items.push({id,g,name,x:0,y:0,w:product?.w??w,h:product?.h??h,r:0,on:false,b:0})}
 if(data.version===7)for(let {id,x,y,w,h,r,b} of data.placed){
 let a=t.items.find(v=>v.id===ids.get(id));if(!a||!Number.isInteger(b)||!t.boards[b]||!valid(w)||!valid(h)||![x,y,r].every(Number.isFinite))throw 0
+// Legacy defaults: keep the board attachment point when the projected height changes.
+if(a.id>=42&&a.id<48&&[386,456,458,373,405,396][a.id-42]===h&&a.w===w){
+ let delta=(h-a.h)/2+11;x-=Math.sin(r*Math.PI/180)*delta;y+=Math.cos(r*Math.PI/180)*delta;h=a.h
+}
 if(a.id>=48&&a.id<=50&&[317,359,385][a.id-48]===h){
  let shift=(h-a.h)/2+11;x-=Math.sin(r*Math.PI/180)*shift;y+=Math.cos(r*Math.PI/180)*shift;h=a.h;w=a.w
 }
@@ -1390,5 +1587,11 @@ window.addEventListener('pointerup',clear);window.addEventListener('pointercance
 }
 setup9()
 
-init().then(()=>{const show=()=>{let m=location.hash.match(/^#evolution-(100|150|200)$/i);if(m)openEV14(48+(+m[1]-100)/50)};window.addEventListener('hashchange',show);show()}).catch(()=>note('Artwork could not load. Reopen the original HTML file.'))
+init().then(()=>{const show=()=>{if(/^#street-demo$/i.test(location.hash)&&!s.placed.length&&s.n===1){
+ // An opt-in example. Ordinary visits still start with one empty board.
+ const sample=[[43,382],[47,737],[48,1032]]
+ for(const [id,y] of sample)place(s.items.find(a=>a.id===id),{x:current().w/2,y,b:0})
+ $('see3').click();return
+}
+let m=location.hash.match(/^#(evolution|eco|ultra)-(100|150|200)$/i);if(m)openStreet15(({ultra:42,eco:45,evolution:48})[m[1].toLowerCase()]+(+m[2]-100)/50)};window.addEventListener('hashchange',show);show()}).catch(()=>note('Artwork could not load. Reopen the original HTML file.'))
 </script></html>
