@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v18</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v19</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#192538;font:14px 'Segoe UI',Arial,sans-serif;--blue:#245ee8;--line:#dfe4ed;--muted:#657389;display:flex;flex-direction:column;height:100dvh;overflow:hidden}header,.row,button,nav,.tools,footer{display:flex;align-items:center;gap:9px}header{padding:0 22px;height:68px;border-bottom:1px solid var(--line);flex:none}b{font-size:18px;letter-spacing:-.55px}.badge{background:#edf3ff;color:var(--blue);font-size:11px;font-weight:700;padding:4px 7px;border-radius:5px}.grow{flex:1}button,input,select{font:inherit;color:inherit;border:1px solid #d9dfea;border-radius:8px;background:white;height:35px;padding:0 11px;min-width:0}button{cursor:pointer;justify-content:center;font-weight:550;font-size:13px;white-space:nowrap}button:hover,.tile:hover{background:#f1f6ff;border-color:#90b0fa;color:var(--blue)}button:disabled{opacity:.35;cursor:default}.primary,.primary:hover{background:var(--blue);color:white;border-color:transparent}.flat{border-color:transparent;background:transparent;padding:0 7px}svg{width:17px;height:17px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.brand{background:var(--blue);color:white;border-radius:10px;width:36px;height:36px;padding:6px;margin-right:3px}.sep{height:22px;border-left:1px solid var(--line);margin:0 6px}main{display:flex;min-height:0;flex:1}aside{width:276px;flex:none;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:21px 16px 12px;gap:13px}h2{font-size:16px;margin:0;letter-spacing:-.3px}.sub,footer,.hint{color:var(--muted);font-size:12px}.search{border:1px solid var(--line);border-radius:8px;padding-left:10px;color:#75849b;gap:0}.search input{border:none;width:100%;color:#203048}.tabs{display:flex;gap:4px;background:#eef1f6;padding:3px;border-radius:9px}.tabs button{flex:1;border:none;height:29px;background:none;font-size:12px;color:var(--muted);padding:0 4px}.tabs .active{color:#223047;background:white;box-shadow:0 1px 3px #1724451c}#list{overflow:auto;scrollbar-width:thin;flex:1;padding:0 3px 12px 0;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-content:start}.group{grid-column:1/-1;font-size:11px;letter-spacing:1px;font-weight:650;color:var(--muted);margin:9px 0 2px;text-transform:uppercase}.tile{display:block;text-align:left;height:112px;position:relative;padding:7px;font-size:12px;touch-action:pan-y;overflow:hidden;text-overflow:ellipsis}.tile img{width:100%;height:61px;object-fit:contain;display:block;margin-bottom:4px;pointer-events:none}.tile small{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:3px}.tile i{position:absolute;right:4px;top:4px;border:1px solid #e0e6f0;background:white;color:var(--blue);width:19px;height:19px;border-radius:5px;font:16px/17px Arial;text-align:center}.chosen{outline:2px solid var(--blue);outline-offset:-2px}section{flex:1;display:flex;flex-direction:column;min-width:0;background:#f3f5fa}nav{padding:12px 18px;background:white;border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:13px}label{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}input[type=number]{width:72px;padding:0 5px 0 9px;color:#192538}#space{position:relative;flex:1;overflow:auto;background:radial-gradient(#d5dbe6 .85px,transparent 1px) 0 0/18px 18px}#stage{position:relative;display:grid;place-items:center;min-width:100%;min-height:100%}#frame{position:relative;box-shadow:0 12px 28px #27355022,0 2px 6px #27355020}canvas{display:block;width:100%;height:100%;touch-action:none}.measure{position:absolute;display:flex;align-items:center;justify-content:center;color:#526078;gap:10px;font-size:12px;font-weight:600;white-space:nowrap;pointer-events:none}.measure:before,.measure:after{content:'';height:9px;background:linear-gradient(#a6b1c3,#a6b1c3) center/100% 1px no-repeat;flex:1;border-left:1px solid #a6b1c3}.measure:after{transform:rotate(180deg)}#mw{top:-32px;width:100%}#mh{left:-34px;top:50%;transform:translate(-50%,-50%) rotate(-90deg)}.tools{padding:9px 14px;background:white;border-top:1px solid var(--line);min-height:56px;flex-wrap:wrap;font-size:13px}footer{padding:9px 16px;border-top:1px solid var(--line);background:#fff}.hot{background:#edf4ff;box-shadow:inset 0 0 0 2px var(--blue)}#ghost{position:fixed;pointer-events:none;z-index:5;opacity:.85;transform:translate(-50%,-50%)}#note{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#17263c;color:white;padding:11px 18px;border-radius:9px;z-index:6}#note:empty{display:none}#grid.active{color:var(--blue);background:#e9f1ff}#list p{grid-column:1/-1;color:var(--muted);line-height:1.6}#sel{flex-wrap:wrap}#sel strong{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:1000px){aside{width:226px;padding:12px 9px}.optional{display:none}nav,header,.tools{gap:5px;padding:8px}button{padding:0 7px}.tile{font-size:11px}}
@@ -248,8 +248,17 @@
 @media(max-height:490px) and (orientation:landscape){.phone #solarBar{gap:5px;justify-content:center;padding:2px}.phone #solarBar .spec17{width:auto}.phone #solarHelp{display:none}.phone #solarTools{grid-column:1;grid-row:4}.phone #tray:has(#solarTools:not([hidden])) #upload{display:none}.phone #solarBar button{height:31px;min-height:31px}}
 
 
-#board{position:absolute;inset:0}#frame>button{z-index:1}#stage{overflow:hidden}#space{overflow-anchor:none}</style>
-<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v18</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
+#board{position:absolute;inset:0}#frame>button{z-index:1}#stage{overflow:hidden}#space{overflow-anchor:none}#viewer.floodPair19{width:min(96vw,1100px)}
+#viewer.floodPair19 #fifth14{order:-1}
+#viewer.floodPair19 #projection+.row{flex-wrap:nowrap}
+@media(max-width:540px){
+ #viewer.floodPair19 #projection+.row{gap:3px}
+ #viewer.floodPair19 #projection+.row button{flex:auto;font-size:11px;padding-inline:3px}
+ #viewer.floodPair19 #projection+.row #fifth14{font-weight:600}
+ #viewer.floodPair19 #projection{height:min(114vw,calc(100dvh - 330px));min-height:130px}
+}
+</style>
+<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v19</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
 <main><aside id="tray"><div class="row"><h2>Inventory</h2><span class="grow"></span><span id="count" class="sub"></span></div><div class="row search" data-i="search"><input type="search" id="query" placeholder="Search products or model codes"></div><div class="mobileOnly" id="chips"></div><div class="tabs"><button id="all" class="active">All items</button><button id="solarTab" aria-pressed="false">Solar · 22</button><button id="stored">Stored</button></div><div id="solarTools" hidden><select id="series17" aria-label="Filter solar series"><option value="-4">All solar models (22)</option><option value="11">Street Light</option><option value="12">Street Light Glory Lens</option><option value="13">Flood Light</option><option value="14">Flood Light Glory Lens</option><option value="15">Flood Light ECO</option><option value="16">Flood Light 3C</option></select></div><div id="list"></div><button id="upload" data-i="plus">Add product</button></aside>
 <section><div class="settings"><select id="target" aria-label="Selected board"></select><button id="addBoard" class="primary" data-i="plus">Add board</button><button id="removeBoard" title="Return this board’s products to inventory and remove it">Remove</button><span class="grow"></span><label>Logo<select id="logo" aria-label="Logo width"><option value="1.3">1.3 ft</option><option value="1.5">1.5 ft</option><option value="1.8">1.8 ft</option><option value="2" id="large">2 ft</option></select></label><label>Footer<select id="foot" aria-label="Footer style"><option value="0">None</option><option value="1">1</option><option value="2">2</option></select></label><div id="papers" class="row" aria-label="Background"><span>Background</span><button id="paper1" title="Original stripes" aria-label="Original stripes"></button><button id="paper2" title="BG2 · Folds" aria-label="BG2 · Folds"></button><button id="paper3" title="BG3 · Gradient" aria-label="BG3 · Gradient"></button><button id="paper4" title="BG4 · Waves" aria-label="BG4 · Waves"></button></div><button class="mobileOnly" id="sizeBtn"></button></div><nav><label>W<input id="w" type="number" step="any"></label><button id="swap" class="flat" title="Swap width and height" data-i="swap"></button><label>H<input id="h" type="number" step="any"></label><select id="unit" aria-label="Board units"><option>ft</option><option>mm</option><option>in</option></select><select id="preset" aria-label="Preset size"><option value="">Presets</option><option>2 × 4 ft</option><option>4 × 4 ft</option><option>4 × 8 ft</option><option>3 × 5 ft</option></select><span class="grow"></span><button class="flat" id="grid" data-i="grid" title="Toggle 6 inch grid"><span class="optional">Grid</span></button><button id="empty" class="optional">Store this board</button><button id="clearAll" title="Move everything to inventory" data-i="box">Store all</button><button class="flat" id="reset" title="Reset to one empty 2 × 4 ft board" data-i="reset"></button></nav>
 <div id="solarBar" hidden><div class="spec17"><b id="solarCaption"></b><span id="lampSize16"></span><span id="solarSize"></span><span id="solarHelp"></span></div><div class="parts17"><button id="rotatePanel" title="Rotate panel 90°" aria-label="Rotate panel 90 degrees">↻ Panel</button><button id="resetPanel" title="Restore the default panel position">Reset panel</button></div><button id="panel2D" class="panelSwitch" aria-controls="board"></button></div><div id="space"><div id="stage"><div id="frame"><div class="measure" id="mw"></div><div class="measure" id="mh"></div><button id="label0"></button><button id="label1"></button><button id="label2"></button><button id="label3"></button><button id="label4"></button><canvas id="board" aria-label="Board workspace. Drag products and panels on or outside the board."></canvas></div></div></div>
@@ -442,14 +451,18 @@ function art17(p,panel=false){
  faces17.set(key,page);return page
 }
 function floodIcon(p){
- const icon=canvas(340,304),c=icon.getContext('2d')
- let k=Math.min(232/p.pw,260/p.ph),m=Math.min(200/p.w,178/p.h)
- c.shadowColor='#12213b3b';c.shadowBlur=9;c.shadowOffsetY=5
- c.drawImage(art17(p,true),320-p.pw*k,8,p.pw*k,p.ph*k)
- c.drawImage(art17(p),16,286-p.h*m,p.w*m,p.h*m)
+ const icon=canvas(340,304),c=icon.getContext('2d'),f=kit19(p)
+ const h=f.hp+f.gap+p.h+f.foot,k=Math.min(310/(f.w+2*f.lug),278/h)
+ c.translate(170,(304-h*k)/2);c.scale(k,k)
+ c.fillStyle='#11151c';c.fillRect(-3.5,f.hp-3,7,f.gap+6)
+ c.fillRect(-8,f.hp+f.gap*.29,16,f.gap*.42)
+ c.shadowColor='#12213b45';c.shadowBlur=7;c.shadowOffsetY=4
+ for(const panel of [true,false]){
+  const m=plate19(p,panel,true),y=panel?f.hp/2:f.hp+f.gap+p.h/2
+  c.drawImage(m.img,m.x,m.y+y,m.w,m.h)
+ }
  return icon
 }
-
 function solarIcon(p,visible=true){
  if(p.flood)return floodIcon(p)
  const page=canvas(320,390),ctx=page.getContext('2d')
@@ -488,12 +501,121 @@ function solarIcon(p,visible=true){
 let drawSolar16
 function panelBox(a){
  const p=catalog[a.id]
+ if(p.flood){
+  const f=kit19(p)
+  return {x:a.px??a.x,y:a.py??(a.y-(a.h+f.hp)/2-f.gap),w:f.w,h:f.hp,r:a.pr||0}
+ }
  if(Number.isFinite(a.px))return {x:a.px,y:a.py,w:p.pw,h:p.ph,r:a.pr||0}
  // Street models start with the panel mounted on its physical arm.
  const offset=(p.panelY+69-p.h/2)*a.h/p.h,angle=a.r*Math.PI/180,tilt=p.tilt*Math.PI/180
  return {x:a.x+Math.sin(angle)*offset,y:a.y-Math.cos(angle)*offset,
  w:p.aw*a.w/p.w,h:(p.along*Math.cos(tilt)+p.panel[2]*Math.sin(tilt))*a.h/p.h,r:a.r}
 }
+// Dimensions in millimetres. The board lies in XY. Mount angles are from vertical.
+function kit19(p){
+ const w=p.ph,h=p.pw,d=p.panel[2],tilt=39*Math.PI/180,pitch=19*Math.PI/180
+ const hp=h*Math.cos(tilt)+d*Math.sin(tilt),gap=Math.max(64,Math.min(115,p.w*.27))
+ const z=h*.5*Math.sin(tilt)+d*.5*Math.cos(tilt)+13
+ const depth=p.h*.5*Math.sin(pitch)+p.d*.5*Math.cos(pitch)+Math.max(30,p.h*.109)
+ return {w,h,d,tilt,pitch,hp,gap,z,depth,sep:(hp+p.h)/2+gap,leg:Math.min(36,gap*.37),
+  foot:Math.max(18,p.h*.118),lug:Math.max(8,Math.min(14,w*.023))}
+}
+function cable19(c,a){
+ const q=panelBox(a),dx=a.x-q.x,dy=a.y-q.y,len=Math.hypot(dx,dy)
+ if(len<2)return
+ const p=catalog[a.id],f=kit19(p)
+ const norm=Math.hypot(dx,dy),ux=dx/norm,uy=dy/norm
+ const rim=(o,x,y)=>{
+  const t=o.r*Math.PI/180,u=x*Math.cos(t)+y*Math.sin(t),v=y*Math.cos(t)-x*Math.sin(t)
+  return .5*Math.min(o.w/(Math.abs(u)||.00001),o.h/(Math.abs(v)||.00001))
+ }
+ const mid=Math.max(0,Math.min(len,(len+rim(q,ux,uy)-rim(a,ux,uy))/2))
+ c.save();c.translate(q.x,q.y);c.rotate(Math.atan2(-dx,dy))
+ const r=Math.min(3.8,p.w*.012),m=Math.min(21,f.gap*.28)
+ c.fillStyle='#0b0e12';c.fillRect(-r,0,2*r,len)
+ c.fillStyle='#ffffff52';c.fillRect(-r*.52,0,.4*r,len)
+ const g=c.createLinearGradient(-2.8*r,0,2.8*r,0)
+ ;['#080a0c','#3f4348','#16191e','#050608','#383a3a'].forEach((s,i)=>g.addColorStop(i/4,s))
+ c.fillStyle=g
+ for(const [w,y,h] of [[1.6,-1,2],[2.35,-.73,1.46],[2.65,-.48,.18],[2.65,.06,.16],[2.1,-.92,.1],[2.1,.82,.1]]){
+  c.fillRect(-w*r,mid+m*y,2*w*r,m*h)
+ }
+ c.restore()
+}
+function hardware19(c,x,y,r){
+ const g=c.createLinearGradient(x-r,y-r,x+r,y+r)
+ ;['#282733','#faf6f2','#b2b2b4','#676874','#202636'].forEach((s,i)=>g.addColorStop(i/4,s))
+ for(const [k,n,col] of [[1.08,24,'#08090b'],[.96,24,g],[.75,6,'#31343d'],[.64,6,g],[.29,6,'#444753']]){
+  c.beginPath()
+  for(let j=0;j<n;j++){const t=j*2*Math.PI/n;c.lineTo(x+Math.cos(t)*k*r,y+Math.sin(t)*k*r)}
+  c.closePath();c.fillStyle=col;c.fill()
+ }
+}
+function panelArt19(p){return art17({...p,code:p.code+'/mount',pw:p.ph,ph:p.pw},true)}
+const parts19=new Map()
+function plate19(p,panel,thumbnail=false){
+ const key=p.code+(panel?'/plate':'/head')
+ if(parts19.has(key))return parts19.get(key)
+ const f=kit19(p),w=panel?f.w:p.w,h=panel?f.hp:p.h
+ const top=panel?0:p.d*.19,bottom=panel?f.leg:f.foot,side=panel?f.lug:0
+ const W=w+2*side,H=h+top+bottom,k=Math.min(4,(thumbnail?340:1500)/Math.max(W,H))
+ const img=canvas(Math.ceil(W*k),Math.ceil(H*k)),c=img.getContext('2d')
+ c.scale(img.width/W,img.height/H);c.translate(side,top)
+ const grad=(x,y,u,v,...a)=>{const g=c.createLinearGradient(x,y,u,v);a.forEach((s,i)=>g.addColorStop(i/(a.length-1),s));return g}
+ const metal=(x,len)=>grad(x,0,x+len,0,'#24272e','#979da2','#fff','#7c848b','#d6dad9','#393d42')
+ const ink=grad(0,0,w,0,'#11131b','#424349','#15181c','#292b33','#08090c')
+ const rect=(x,y,u,v,fill,r=0)=>{c.fillStyle=fill;c.beginPath();c.roundRect(x,y,u,v,r);c.fill()}
+ if(panel){
+  const lip=Math.max(7,f.d*.65),a=h-lip,end=f.lug
+  for(const sign of [-1,1]){
+   const x=w/2+sign*w*.356,L=Math.max(6,w*.04)
+   rect(x-L/2,h-17,L,bottom+15,'#17191d',2)
+   rect(x-L*.39,h-8,L*.14,bottom+3,'#454951')
+   hardware19(c,x,h+bottom*.63,Math.min(L*.34,bottom*.23))
+   const hx=w/2+sign*w*.455
+   rect(hx-end*1.5,h/2-end*.82,3*end,end*1.64,metal(hx-end*1.5,3*end),2)
+   hardware19(c,hx+sign*end,h/2,end*.86)
+  }
+  const art=panelArt19(p),rows=Math.ceil(a*k)
+  const skew=.094*w
+  c.save();c.scale(1,1/k)
+  for(let j=0;j<rows;j++){
+   const t=j/rows,x=skew*(1-t)
+   c.drawImage(art,0,t*art.height,art.width,Math.min(art.height*(1-t),art.height/rows+1),x,j,w-2*x,1.2)
+  }
+  c.restore()
+  rect(0,a,w,lip,grad(0,a,0,h,'#dee0e1','#8f959e','#66676e','#333640'),1)
+  rect(0,a,w,1,'#ffffffc9')
+ }else{
+  const gap=Math.max(8,Math.min(14,w*.045)),r=Math.min(9,w*.034),rear=h+bottom-3
+  c.lineJoin='round'
+  for(const [lw,col] of [[8,'#090a0b'],[5.5,ink],[1.3,'#646870']]){
+   c.lineWidth=lw;c.strokeStyle=col;c.beginPath()
+   c.moveTo(gap*.68,h*.5);c.lineTo(gap*.68,h*.94);c.lineTo(gap+bottom,rear)
+   c.lineTo(w-gap-bottom,rear);c.lineTo(w-gap*.68,h*.94);c.lineTo(w-gap*.68,h*.5);c.stroke()
+  }
+  rect(w*.104,-top*.45,w*.792,top+9,ink,3)
+  for(let j=0;j<15;j++){const x=w*(.11+.78*j/14);rect(x-1.6,-top+1,3.2,top+7,metal(x-1.6,3.2),1)}
+  for(const sign of [-1,1]){
+   const x=sign<0?0:w-2*gap
+   rect(x,h/2-r,2*gap,2*r,metal(x,2*gap),2)
+   hardware19(c,sign<0?gap*.72:w-gap*.72,h/2,gap*.68)
+   hardware19(c,w*(.5+.24*sign),rear-3,Math.min(6,bottom*.32))
+  }
+  c.drawImage(art17(p),gap,0,w-gap*2,h)
+ }
+ const data={img,x:-W/2,y:-h/2-top,w:W,h:H}
+ if(!thumbnail)parts19.set(key,data)
+ return data
+}
+function stamp19(c,p,panel,w,h){
+ const m=plate19(p,panel),f=kit19(p)
+ c.save();c.scale(w/(panel?f.w:p.w),h/(panel?f.hp:p.h))
+ const k=Math.min(5,Math.hypot(c.getTransform().a,c.getTransform().b))
+ c.shadowColor='#12000672';c.shadowBlur=(panel?18:12)*k;c.shadowOffsetX=4*k;c.shadowOffsetY=(panel?20:13)*k
+ c.drawImage(m.img,m.x,m.y,m.w,m.h);c.restore()
+}
+
 function clampPart(q,d){
  const [w,h]=size(q)
  for(const [key,len,lim] of [['x',w,d.w],['y',h,d.h]]){
@@ -511,26 +633,22 @@ function parkPanel(a){
   delete a.px;delete a.py;delete a.pr
   return
  }
- const [w,h]=size(a),sides=[
-  [a.x,a.y-h/2-20-p.ph/2],[a.x,a.y+h/2+20+p.ph/2],
-  [a.x+w/2+20+p.pw/2,a.y],[a.x-w/2-20-p.pw/2,a.y]]
- let best,score=Infinity
- for(let [x,y] of sides){
-  const q={x,y,w:p.pw,h:p.ph,r:0},inside={...q};clampPart(inside,d)
-  const diff=Math.abs(inside.x-x)+Math.abs(inside.y-y)
-  if(diff<score){score=diff;best=q}
- }
- setPanel(a,best.x,best.y)
+ const f=kit19(p)
+ setPanel(a,a.x,a.y-(size(a)[1]+f.hp)/2-f.gap)
 }
 function slotSolar(a,point,source){
  const p=catalog[a.id],d=s.boards[a.b],on=a.panelOn!==false
  if(!point){
   const head=topSpace(d),base=bottom(d),gap=20
-  const full=on?(p.flood?p.ph+a.h+gap:p.ah*a.h/p.h):a.h
+  const f=p.flood?kit19(p):null,full=on?(f?f.hp+a.h+f.gap:p.ah*a.h/p.h):a.h
   const start=Math.max(0,(Math.min(head,Math.max(0,base-full))+base-full)/2)
   a.y=start+full-a.h/2
   let used=s.placed.filter(b=>b.on&&b.b===a.b).flatMap(b=>solar16(b.id)&&b.panelOn!==false?[b,panelBox(b)]:[b])
-  const width=Math.max(a.w,on?p.pw:0)
+  const width=Math.max(a.w,on?(f?f.w+2*f.lug:p.pw):0)
+  if(f)used=s.placed.filter(q=>q.on).map(q=>{
+   const b=partBounds(q)
+   return {x:(b.l+b.r)/2+offset(q.b)-offset(a.b),y:(b.t+b.b)/2,w:b.r-b.l,h:b.b-b.t+2*f.foot,r:0}
+  })
   const free=()=>used.every(q=>{
    let [u,v]=size(q)
    return Math.abs(q.x-a.x)>=(width+u)/2+4||Math.abs(q.y-(a.y+(a.h-full)/2))>=(full+v)/2+4
@@ -542,7 +660,13 @@ function slotSolar(a,point,source){
      a.x=x;a.y=y;if(free()){found=true;break outer}
     }
    }
-   if(!found){
+   if(!found&&f){
+    // No room on this board. Keep the new assembly together in the nearest empty margin.
+    const ext=extent18(),margin=width/2+38
+    const l=ext.l-offset(a.b)-margin,r=ext.r-offset(a.b)+margin
+    a.x=d.w/2-l<r-d.w/2?l:r
+    a.y=start+full-a.h/2
+   }else if(!found){
     const n=used.length
     a.x=d.w/2+((n*67)%179-89)
     a.y=start+full-a.h/2-((n*31)%126)
@@ -568,15 +692,16 @@ function looseArt(c,a){
  if(!Number.isFinite(a.px)||a.panelOn===false)return
  const q=panelBox(a)
  c.save();c.translate(q.x,q.y);c.rotate(q.r*Math.PI/180)
- c.drawImage(art17(catalog[a.id],true),-q.w/2,-q.h/2,q.w,q.h);c.restore()
+ const p=catalog[a.id]
+ if(p.flood)stamp19(c,p,true,q.w,q.h)
+ else c.drawImage(art17(p,true),-q.w/2,-q.h/2,q.w,q.h)
+ c.restore()
 }
 function solarFlat(c,a,C,S){
  const p=catalog[a.id]
  c.save();c.translate(C*a.x,a.y);c.scale(C||.16,1);c.rotate(a.r*Math.PI/180)
  if(p.flood){
-  const t=Math.min(10,a.w*.05)
-  c.fillStyle='#343942';c.fillRect(-a.w/2,-t*.75,a.w,1.5*t)
-  c.drawImage(art17(p),-a.w/2+t,-a.h/2,a.w-2*t,a.h)
+  stamp19(c,p,false,a.w,a.h)
  }else{
   const on=a.panelOn!==false&&!Number.isFinite(a.px)
   if(!drawSolar16||!drawSolar16(c,{...a,panelOn:on})){
@@ -590,7 +715,7 @@ function setupSolarBar17(a){
  const rotate=$('rotatePanel'),reset=$('resetPanel')
  rotate.hidden=reset.hidden=!on
  reset.textContent=p.flood?'Reset panel':linked?'Detach':'Reattach'
- reset.title=linked?'Move the panel independently':'Restore the default panel position'
+ reset.title=p.flood?'Centre panel above the lamp':linked?'Move the panel independently':'Restore the default panel position'
  reset.onclick=()=>change(()=>{
   if(!linked)return parkPanel(a)
   const q=panelBox(a)
@@ -611,7 +736,7 @@ function restoreSolar(a,row,version){
   a.px=row.px;a.py=row.py;a.pr=Number.isFinite(row.pr)?row.pr%360:0
   const d=safeBounds17(a)
   if(!d)throw Error('Invalid placement')
- }else if(p.flood){a.px=a.x;a.py=a.y-(a.h+p.ph)/2-20;a.pr=0}
+ }else if(p.flood)parkPanel(a)
  return a
 }
 const safeBounds17=a=>Math.max(Math.abs(a.px),Math.abs(a.py))<=60960
@@ -772,7 +897,7 @@ function rounded(g,w,h,d,y,z,m,r,bevel=1.3){
  return mesh(g,new T.ExtrudeGeometry(s,{depth:d-2*bevel,bevelEnabled:true,bevelSize:bevel,bevelThickness:bevel,bevelSegments:4,curveSegments:12}).translate(0,0,-d/2+bevel),m,0,y,z)
 }
 function artMaterial(p,panel=false){
- const map=new T.CanvasTexture(art17(p,panel));map.colorSpace=T.SRGBColorSpace;map.anisotropy=4
+ const map=new T.CanvasTexture(p.flood&&panel?panelArt19(p):art17(p,panel));map.colorSpace=T.SRGBColorSpace;map.anisotropy=4
  return new T.MeshBasicMaterial({map,alphaTest:.45})
 }
 function loosePanel(parent,p){
@@ -784,26 +909,100 @@ function loosePanel(parent,p){
  box(g,55,30,11,0,-h*.2,6,back,4)
  return g
 }
-function solarFlood(parent,p){
- const root=group(parent),w=p.w,h=p.h,d=p.d
- const steel=mat(0x9faab4,.35,.38),rim=mat(p.g===14||p.g===15?0x1e2025:0x707984,.26,.41),black=mat(0x30353c,.18,.48)
- const depth=d/2+37,bracket=group(root)
- box(bracket,w-18,18,3,0,0,1.5,black,1.5)
- for(const side of [-1,1]){
-  const x=side*(w/2-9)
-  box(bracket,3,18,depth,x,0,depth/2,black,1.8)
-  cyl(bracket,8,8,7,side*(w/2-6),0,depth,rim,'x')
-  mesh(bracket,new T.CylinderGeometry(6.4,6.4,4,6).rotateZ(Math.PI/2),steel,side*(w/2-2),0,depth)
+function solarFlood(parent,p,a=null,W=0,H=0){
+ const f=kit19(p),root=group(parent),head=group(root),pv=group(root),plate=group(pv)
+ pv.name='panel16';head.name='Floodlight';plate.name='Solar array'
+ if(a){
+  const q=panelBox(a)
+  head.position.set(a.x-W/2,H/2-a.y,0);head.rotation.z=-a.r*rad;head.scale.set(a.w/p.w,a.h/p.h,a.h/p.h)
+  plate.position.set(q.x-W/2,H/2-q.y,0);plate.rotation.z=-q.r*rad
+  pv.visible=a.panelOn!==false
+ }else plate.position.y=f.sep
+ const steel=mat(0xcdced2,.45,.28),enamel=mat(0x26272e,.25,.41),black=mat(0x13151c,.13,.49)
+ const frame=mat(p.g===16||p.g===14?0x272931:0xb7b9bd,.34,.33)
+ const rim=mat(p.g===13?0x787c81:p.g===16?0x42464b:0x1b1c21,.24,.36),wire=mat(0x111317,.02,.63)
+ const pin=(g,x,y,z,r,axis)=>{
+  const pivot=group(g);pivot.position.set(x,y,z)
+  if(axis)pivot.rotation.y=axis*Math.PI/2
+  cyl(pivot,r*1.2,r*1.2,2,0,0,0,black,'z')
+  cyl(pivot,r*1.03,r*1.03,2,0,0,1.8,steel,'z')
+  mesh(pivot,new T.CylinderGeometry(r*.79,r*.79,4,6).rotateX(Math.PI/2),steel,0,0,4.3)
+  cyl(pivot,r*.37,r*.37,.9,0,0,6.5,enamel,'z')
  }
- const lamp=group(root);lamp.position.z=depth
- const r=Math.min(w,h)*(p.g===14?.138:p.g===15?.088:.063)
- rounded(lamp,w-22,h-8,d-8,0,-2,rim,r,1.3)
- rounded(lamp,w-18,h,9,0,d/2-4.5,rim,r,1)
- for(let n=-3;n<=3;n++)box(lamp,w*.54,3,4,0,n*h/11,-d/2+2,rim,1)
- plane(lamp,w-18,h,0,d/2+.15,artMaterial(p))
- const panel=loosePanel(root,p);panel.name='panel16';panel.position.y=(h+p.ph)/2+30
+ function arm(g,x,z,sign,r){
+  const b=2.65*r
+  box(g,2.6*r,7.8*r,5,x-sign*r*.58,0,2.5,enamel,3)
+  for(const v of [-1,1])pin(g,x-sign*r*.58,v*r*2.89,5,r*.58,0)
+  box(g,4.5,b,z-4,x,0,(z+4)/2,enamel)
+  cyl(g,b/2,b/2,4.5,x,0,z,enamel,'x')
+  pin(g,x+sign*2.4,0,z,r,sign)
+ }
+ // A rigid silver-edged array pitches towards the sky. Its top clears the board.
+ const panel=group(plate);panel.rotation.x=-f.tilt;panel.position.z=f.z;panel.name='Tilted panel'
+ box(panel,f.w,f.h,f.d,0,0,0,frame,1.5)
+ box(panel,f.w-15,f.h-15,1,0,0,-f.d/2-.55,mat(0xb2b4b9,.13,.79),1)
+ plane(panel,f.w,f.h,0,f.d/2+.2,artMaterial(p,true))
+ for(const side of [-1,1]){
+  const x=side*(f.w/2+3)
+  arm(plate,x,f.z,side,Math.min(11,f.lug*.86))
+  cyl(plate,8,8,4,x-side*3,0,f.z,steel,'x')
+  box(panel,3.2,f.h-3,2,side*(f.w/2-3),0,-f.d/2-1,frame,1)
+ }
+ box(panel,51,31,11,0,0,-f.d/2-6,black,4)
+ const {w,h,d}=p,lip=Math.max(10,Math.min(15,w*.05)),bw=w-2*lip
+ const lamp=group(head);lamp.name='Downward floodlight';lamp.position.z=f.depth;lamp.rotation.x=f.pitch
+ const r=Math.min(bw,h)*(p.g===14?.136:p.g===15?.087:.075)
+ // A stepped die-cast housing, heat sink and raised optical bezel.
+ rounded(lamp,bw-7,h-8,d*.56,0,d*.046,rim,r,1.8)
+ rounded(lamp,bw-13,h-14,6,0,-d*.255,enamel,r,1.1)
+ rounded(lamp,bw,h,d*.19,0,d*.405,rim,r,1.45)
+ rounded(lamp,bw-2,h-2,2,0,d*.5-.8,black,r,.35)
+ plane(lamp,bw,h,0,d/2+.45,artMaterial(p))
+ const fins=Math.max(9,Math.round(h/18))
+ for(let i=0;i<fins;i++){
+  const y=(h-31)*(i/(fins-1)-.5)
+  box(lamp,bw-20,3.6,d*.22,0,y,-d*.39,rim,1.3)
+ }
+ for(let i=-6;i<=6;i++)box(lamp,3,h*.16,d*.24,(bw-42)*i/12,h*.406,-d*.328,rim,.65)
+ const ry=-h/2-f.foot+4,rx=w/2-lip*.57,run=Math.min(24,f.foot)
+ box(head,2*(rx-run),9,8,0,ry,4,enamel,2)
+ for(const side of [-1,1]){
+  const x=side*rx
+  arm(head,x,f.depth,side,Math.min(10,lip*.77))
+  cyl(head,8,8,lip*.7,x-side*lip*.29,0,f.depth,steel,'x')
+  box(head,8,-ry-run,6,x,(ry+run)/2,3,black,1)
+  const brace=box(head,8,run*Math.SQRT2+3,6,x-side*run*.5,ry+run*.5,3,black,1)
+  brace.rotation.z=-side*Math.PI/4
+  box(head,21,13,8,x*.58,ry+2,4,enamel,2)
+  pin(head,x*.58,ry+2,8,6,0)
+ }
+ // Route from the rear junction box to the back of this lamp only.
+ const start=V(0,-13,-f.d/2-12).applyMatrix4((panel.updateMatrix(),panel.matrix)).applyMatrix4((plate.updateMatrix(),plate.matrix))
+ const end=V(0,12,-d*.49).applyMatrix4((lamp.updateMatrix(),lamp.matrix)).applyMatrix4((head.updateMatrix(),head.matrix))
+ const axis=end.clone().sub(start);axis.z=0
+ const length=axis.length()
+ if(length>1){
+  axis.normalize()
+  const ratio=Math.min(.79,Math.max(.21,(length+(f.hp-aHeight())/2)/(2*length)))
+  const center=start.clone().lerp(end,ratio)
+  center.z=Math.max(17,Math.min(start.z,end.z)-9)
+  const n=Math.min(20,length*.075),radCable=Math.max(2.4,Math.min(3.8,w*.012))
+  const towards=(v,t)=>v.clone().addScaledVector(axis,t)
+  const A=towards(center,-n),B=towards(center,n)
+  const h1=start.clone().lerp(A,.56),h2=B.clone().lerp(end,.65)
+  h1.z=Math.max(14,h1.z-7);h2.z=Math.max(14,h2.z-7)
+  tube(pv,[start,h1,A].map(v=>v.toArray()),radCable,wire)
+  tube(pv,[B,h2,end].map(v=>v.toArray()),radCable,wire)
+  const jack=group(pv);jack.name='Inline connector';jack.position.copy(center)
+  jack.quaternion.setFromUnitVectors(V(0,1,0),axis)
+  for(const [len,y,scale,ink] of [[2.14,0,1.43,wire],[1.48,0,2.24,black],[.14,-.53,2.45,enamel],[.18,.05,2.6,enamel],[.07,.26,2.44,rim],[.12,.65,2.38,black]])
+   cyl(jack,radCable*scale,radCable*scale,len*n,0,n*y,0,ink)
+ }
+ function aHeight(){return a?a.h:h}
+ root.traverse(o=>{if(o.isMesh)o.castShadow=true})
  return root
 }
+
 const placeLoose17=(scene,p,a,W,H)=>{
  const q=panelBox(a),g=loosePanel(scene,p)
  g.position.set(q.x-W/2,H/2-q.y,0);g.rotation.z=-q.r*rad
@@ -1888,6 +2087,8 @@ function viewerTargets(){
 $('solarCopy').onchange=e=>{const a=solarPlaced()[+e.target.value];if(!a)return;selected=a;lastSolar=a.id;panelChoice=a.panelOn!==false;refresh();controls();render()}
 function controlsSolar(){
  const isSolar=detail&&solar16(modelID),p=catalog[modelID],targets=viewerTargets(),show=isSolar||(!detail&&targets.length>0)
+ const allowPair=floodView19()
+ $('viewer').classList.toggle('floodPair19',allowPair)
  $('viewer').classList.toggle('solar3',show)
  $('viewer').classList.toggle('solarPart',isSolar)
  $('solar16pick').hidden=!isSolar
@@ -1907,6 +2108,7 @@ function controlsSolar(){
   $('fifth14').hidden=$('sixth14').hidden=true
   ids.forEach((id,j)=>$(id).textContent=boardNames[j]||'')
  }else $('spec14').hidden=!detail
+ if(allowPair){$('fifth14').textContent='Front + Side';$('fifth14').hidden=false}
  if(!show)return
  const first=isSolar?p:catalog[targets[0].id],on=isSolar?panelChoice:targets.some(a=>a.panelOn!==false)
  panelButton($('panel3D'),on,targets.length>1)
@@ -1916,7 +2118,7 @@ function controlsSolar(){
  else for(const value of [first.code+(first.ip?'  ·  '+first.ip:''),'Lamp '+first.dims,panelInfo(first)]){
   const part=document.createElement('span');part.textContent=value;spec.append(part)
  }
- $('note3').textContent=first.g===15&&first.power>=800?'Illustrative ECO face. Housing dimensions follow the supplied drawing.':first.flood?'Drag the lamp and panel separately in the board editor.':'Arm length and mounting angles are illustrative.'
+ $('note3').textContent=first.g===15&&first.power>=800?'Illustrative ECO face. Housing dimensions follow the supplied drawing.':first.flood?'Panel tilted up 39° · Lamp tilted down 19° · Mounting angles are illustrative.':'Arm length and mounting angles are illustrative.'
 }
 $('panel3D').onclick=()=>{
  const targets=viewerTargets()
@@ -1938,11 +2140,11 @@ function syncViewerLink(){
   history.replaceState(null,'','#'+tag)
  }
 }
-function selectSolar(id,j=2){
+function selectSolar(id,j=catalog[id].flood?4:2){
  modelID=lastSolar=id
  const a=solarTarget(id)
  panelChoice=a?a.panelOn!==false:true
- syncViewerLink();showView(true,j<4?j:2)
+ syncViewerLink();showView(true,j<4||j===4&&catalog[id].flood?j:2)
 }
 $('solar16tab').onclick=()=>selectSolar(lastSolar)
 $('solar16pick').onchange=e=>selectSolar(Number(e.target.value),mode)
@@ -1998,7 +2200,7 @@ function showView(part,initial=part?0:2){
  if(!dialog.open)dialog.showModal()
  render(detail?initial:part?2:initial)
 }
-$('whole14').onclick=()=>showView(false)
+$('whole14').onclick=()=>showView(false,solarPlaced().some(a=>catalog[a.id].flood)?4:2)
 
 $('place14').onclick=()=>{
  if(solar16(modelID)){
@@ -2007,7 +2209,7 @@ $('place14').onclick=()=>{
    place({...s.items.find(a=>a.id===modelID),panelOn:panelChoice})
    if(!solarTarget(modelID)){dialog.close();return}
   }else{selected=solarTarget(modelID);refresh()}
-  showView(false,mode);return
+  showView(false,catalog[modelID].flood?4:mode);return
  }
  if(!s.placed.some(a=>isStreet(a)&&a.id===modelID)){
   dispose();place(s.items.find(a=>a.id===modelID))
@@ -2037,7 +2239,12 @@ function build(){
  let fill=new T.DirectionalLight(0xdce7ff,.68);fill.position.set(900,60,280);scene.add(fill)
  cache=new Map()
  for(let a of s.placed.filter(a=>a.on&&a.b===s.active)){
- let id=a.id,p=catalog[id],g=group(scene)
+ let id=a.id,p=catalog[id]
+ if(p?.flood){
+  const rig=solarFlood(scene,p,a,W,H)
+  mountedPanels.set(a,rig.getObjectByName('panel16'));continue
+ }
+ const g=group(scene)
  g.position.set(a.x-W/2,H/2-a.y,0);g.rotation.z=-a.r*rad
  if(!cache.has(id)){
  let base=new T.Group(),t=textures[id]=new T.Texture(images[id]);t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;t.needsUpdate=true
@@ -2062,6 +2269,81 @@ function build(){
  bounds=Math.max(R,ext.w,ext.h)
  cam.far=12*bounds
 }
+function floodView19(){
+ return !failed&&(detail?catalog[modelID]?.flood:solarPlaced().some(a=>catalog[a.id].flood))
+}
+function paired19(w,h){
+ // Two fixed elevations at the same scale. Use a long front lens and an
+ // orthographic profile so the pivot depth can be read against the board.
+ ensureRenderer()
+ if(detail){subject.rotation.set(0,0,0);subject.updateMatrixWorld(true)}
+ scene.updateMatrixWorld(true)
+ const box=new T.Box3(),temp=new T.Box3()
+ scene.traverseVisible(o=>{
+  if(!o.geometry)return
+  if(!o.isInstancedMesh&&!o.geometry.boundingBox)o.geometry.computeBoundingBox()
+  const bb=o.isInstancedMesh?o.boundingBox:o.geometry.boundingBox
+  if(bb)box.union(temp.copy(bb).applyMatrix4(o.matrixWorld))
+ })
+ const mx=box.max,mn=box.min
+ const focal=Math.max(580,(mx.y-mn.y)*1.56,(mx.x-mn.x)*1.56,mx.z*4.55)
+ const left=new T.Box3(),pt=V(0,0,0)
+ scene.traverseVisible(o=>{
+  if(!o.geometry)return
+  const bb=o.isInstancedMesh?o.boundingBox:o.geometry.boundingBox
+  if(!bb)return
+  for(let i=0;i<8;i++){
+   pt.set(i&1?bb.max.x:bb.min.x,i&2?bb.max.y:bb.min.y,i&4?bb.max.z:bb.min.z).applyMatrix4(o.matrixWorld)
+   const f=focal/(focal-pt.z);pt.x*=f;pt.y*=f;left.expandByPoint(pt)
+  }
+ })
+ const ratio=Math.min(renderer.software?1.8:2.5,(renderer.software?1650:2450)/Math.max(w,h))
+ const W=Math.round(ratio*w),H=Math.round(ratio*h)
+ out.width=W;out.height=H
+ const ctx=out.getContext('2d'),top=Math.ceil(Math.min(h*.12,35)*ratio),avail=H-top
+ const split=Math.round(W*clamp((left.max.x-left.min.x)/(left.max.x-left.min.x+mx.z-mn.z),.55,.65))
+ const low=Math.min(mn.y,left.min.y),high=Math.max(mx.y,left.max.y)
+ const u=Math.max((left.max.x-left.min.x)/split,(mx.z-mn.z)/(W-split),(high-low)/avail)*1.095/zoom
+ const cy=(high+low)/2+dy*avail*u
+ const bg=scene.background
+ scene.background=null
+ try{
+ for(const side of [false,true]){
+  const X=side?split:0,width=side?W-split:split
+  const cx=(side?-(mx.z+mn.z)/2:(left.min.x+left.max.x)/2)+dx*width*u
+  const lo=cx-u*width/2,hi=cx+u*width/2,roof=cy+u*avail/2,floor=cy-u*avail/2
+  const view=side?new T.OrthographicCamera(lo,hi,roof,floor,1,bounds*12):new T.PerspectiveCamera(40,width/avail,1,Math.max(bounds*12,focal*3))
+  if(side){view.position.set(bounds*4,0,0);view.lookAt(0,0,0)}
+  else{
+   view.position.set(0,0,focal)
+   view.projectionMatrix.makePerspective(lo/focal,hi/focal,roof/focal,floor/focal,1,view.far)
+   view.projectionMatrixInverse.copy(view.projectionMatrix).invert()
+  }
+  view.updateMatrixWorld()
+  renderer.setClearColor(0,0);renderer.setSize(width,avail,false);renderer.render(scene,view)
+  ctx.save();ctx.beginPath();ctx.rect(X,0,width,H);ctx.clip()
+  const gradient=ctx.createLinearGradient(X,0,X+width*.3,H)
+  gradient.addColorStop(0,'#e5ebf4');gradient.addColorStop(.81,'#f1f4fa');gradient.addColorStop(1,'#d9e0eb')
+  ctx.fillStyle=gradient;ctx.fillRect(X,0,width,H)
+  if(!detail){
+   const d=current(),foot=X+width/2+((side?9:0)-cx)/u,y=top+avail/2+(cy+d.h/2)/u
+   ctx.save();ctx.translate(foot,y);ctx.scale((side?Math.min(d.w*.6,250):d.w*.74)/u,Math.max(3,d.h*.016/u))
+   const g=ctx.createRadialGradient(0,0,.06,0,0,1)
+   g.addColorStop(0,'rgba(34,41,56,.35)');g.addColorStop(1,'rgba(34,41,56,0)')
+   ctx.fillStyle=g;ctx.fillRect(-1,-1,2,2);ctx.restore()
+  }
+  ctx.drawImage(renderer.domElement,X,top,width,avail)
+  const label=side?'Side view':'Front view',fs=Math.min(14*ratio,top*.44,width*.097),pad=fs*.78
+  ctx.font='600 '+fs+'px "Segoe UI", Arial, sans-serif';ctx.textBaseline='middle'
+  ctx.beginPath();ctx.roundRect(X+pad,pad*.7,ctx.measureText(label).width+pad*2,fs*1.97,fs)
+  ctx.fillStyle='#ffffffdd';ctx.fill();ctx.strokeStyle='#cbd5e2';ctx.lineWidth=ratio;ctx.stroke()
+  ctx.fillStyle='#253348';ctx.fillText(label,X+pad*2,pad*.7+fs)
+  ctx.restore()
+ }
+ ctx.fillStyle='#fff';ctx.fillRect(split-ratio,0,2*ratio,H)
+ }finally{scene.background=bg}
+}
+
 function render(j=mode){
  if(!dialog.open)return
  mode=j;const w=out.clientWidth,h=out.clientHeight
@@ -2069,6 +2351,8 @@ function render(j=mode){
  try{
  if(failed)throw Error()
  if(!scene)build()
+ if(j===4&&floodView19())paired19(w,h)
+ else{
  let theta=detail?0:[0,-35,35,90][j]*rad
  cam.position.set(4*bounds*Math.sin(theta),0,4*bounds*Math.cos(theta));cam.lookAt(0,0,0);cam.updateMatrixWorld()
  let b=new T.Box3(),tmp=new T.Box3(),mx=new T.Matrix4()
@@ -2080,6 +2364,7 @@ function render(j=mode){
  renderer.setSize(w*scale,h*scale,false);renderer.render(scene,cam)
  if(!renderer.software&&renderer.getContext().isContextLost()){renderer=canvasRenderer14();renderer.setSize(w,h);renderer.render(scene,cam)}
  out.width=renderer.domElement.width;out.height=renderer.domElement.height;out.getContext('2d').drawImage(renderer.domElement,0,0)
+ }
  }catch(err){
  if(!failed)console.warn(err);failed=true;dispose();detail=false;controls();$('left3').hidden=true;$('magnify').hidden=true;$('angle3').textContent='Angled';$('note3').textContent='Simplified preview on this device. Mounting angles are approximate.'
  preview3(j===0?0:j===3?2:1)
@@ -2090,13 +2375,13 @@ ids.forEach((id,i)=>$(id).onclick=()=>{resetLook();render(i)})
 $('see3').onclick=()=>{
  const a=sel(),solar=solarTarget(),v=isStreet(a)?a:s.placed.find(isStreet)
  if(solar){lastSolar=solar.id;panelChoice=solar.panelOn!==false}
- modelID=v?.id||47;showView(false)
+ modelID=v?.id||47;showView(false,solarPlaced().some(a=>catalog[a.id].flood)?4:2)
 }
 openStreet15=id=>{modelID=id;showView(true)}
 $('exit3').onclick=()=>dialog.close()
-dialog.onclose=()=>{dispose();if(/^#(street-demo|solar-(?:(?:flood-glory|flood|eco|3c)-)?(?:60|120|150|200|300|400|500|600|700|800|1000)|(evolution|eco|ultra)-(100|150|200))$/i.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
+dialog.onclose=()=>{dispose();if(/^#((?:mounted-)?(?:street-demo|solar-(?:(?:flood-glory|flood|eco|3c)-)?(?:60|120|150|200|300|400|500|600|700|800|1000))|(evolution|eco|ultra)-(100|150|200))$/i.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
 $('magnify').onclick=()=>{zoom=zoom===1?1.5:zoom===1.5?2:1;dx=dy=0;$('magnify').textContent=zoom+'×';render()}
-$('save3').onclick=()=>{let a=$('download13');a.download=(detail&&solar16(modelID)?catalog[modelID].code.replace('/','-')+'-'+['Front','Left','Right','Side'][mode]+(panelChoice?'-panel':'-lamp'):detail?'BSLight-'+familyName(modelID)+'-'+(100+(modelID%3)*50)+'W-'+details[mode]:'BSLight-Board-'+(s.active+1)+'-'+['Front','Left','Right','Side'][mode])+'.png';out.toBlob(blob=>{if(!blob)return;if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(blob);$('image13').src=a.href;$('export13').showModal()},'image/png')}
+$('save3').onclick=()=>{let a=$('download13');a.download=(detail&&solar16(modelID)?catalog[modelID].code.replace('/','-')+'-'+['Front','Left','Right','Side','Front-and-Side'][mode]+(panelChoice?'-panel':'-lamp'):detail?'BSLight-'+familyName(modelID)+'-'+(100+(modelID%3)*50)+'W-'+details[mode]:'BSLight-Board-'+(s.active+1)+'-'+['Front','Left','Right','Side','Front-and-Side'][mode])+'.png';out.toBlob(blob=>{if(!blob)return;if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(blob);$('image13').src=a.href;$('export13').showModal()},'image/png')}
 if(typeof ResizeObserver==='function')new ResizeObserver(()=>render()).observe(out)
 })();
 
@@ -2125,6 +2410,9 @@ ctx.restore()
 }
 if(flatOnly)return
 const items=s.placed.filter(a=>a.on)
+for(const a of items)if(catalog[a.id]?.flood&&a.panelOn!==false){
+ ctx.save();ctx.translate(offset(a.b),0);cable19(ctx,a);ctx.restore()
+}
 for(const a of items)if(solar16(a.id)){
  ctx.save();ctx.translate(offset(a.b),0);looseArt(ctx,a);ctx.restore()
 }
@@ -2185,6 +2473,11 @@ let view18
 function partBounds(a){
  const p=catalog[a.id]
  const parts=[a]
+ if(p?.flood){
+  const f=kit19(p)
+  parts.push({...a,h:a.h*(1+2*f.foot/p.h)})
+  if(a.panelOn!==false){const q=panelBox(a);parts.push({...q,w:q.w+2*f.lug,h:q.h+2*f.leg})}
+ }
  if(p?.panel&&a.panelOn!==false){
   parts.push(panelBox(a))
   if(!p.flood&&!Number.isFinite(a.px)){
@@ -2262,7 +2555,15 @@ function hit17(p){
    const a=s.placed[i]
    if(!a.on||(panel&&(!solar16(a.id)||a.panelOn===false)))continue
    const local=local18(p,a.b)
-   if(inPart(panel?panelBox(a):a,local))return {a,panel,local}
+   const q=panel?panelBox(a):a
+   if(inPart(q,local))return {a,panel,local}
+   const model=catalog[a.id]
+   if(model?.flood){
+    const f=kit19(model),r=q.r*Math.PI/180,extra=panel?f.leg:f.foot*q.h/model.h
+    const lip=panel?0:model.d*.19*q.h/model.h,dist=(extra-lip)/2
+    const hit={...q,x:q.x-dist*Math.sin(r),y:q.y+dist*Math.cos(r),h:q.h+extra+lip,w:q.w+(panel?2*f.lug:0)}
+    if(inPart(hit,local))return {a,panel,local}
+   }
   }
  }
 }
@@ -2295,7 +2596,7 @@ function place(a,p){change(()=>{
 if(a.on){if(p){const dx=p.x-a.x,dy=p.y-a.y,old={...a};Object.assign(a,p);if(Number.isFinite(a.px))setPanel(a,a.px+dx,a.py+dy,a.pr);bound(a)}lift(a);return}
 let b=p?.b??s.active,d=s.boards[b]
 let copy={...a,b,on:true,x:p?.x??d.w/2,y:p?.y??(bottom(d)+topSpace(d))/2}
-if(solar16(copy.id)){slotSolar(copy,p,a);if(!p)clampPart(copy,d);bound(copy);lift(copy);return}
+if(solar16(copy.id)){slotSolar(copy,p,a);if(!p&&!catalog[copy.id].flood)clampPart(copy,d);bound(copy);lift(copy);return}
 bound(copy)
 if(!p){
 let [w,h]=size(copy),y0=topSpace(d),y1=bottom(d)
@@ -2339,7 +2640,7 @@ if(!a)return;if(!e.ctrlKey&&!e.metaKey&&e.key.toLowerCase()==='r')$('turn').clic
 if(e.key.startsWith('Arrow')){e.preventDefault();let v=e.shiftKey?10:1;change(()=>{a.x+=v*((e.key==='ArrowRight')-(e.key==='ArrowLeft'));a.y+=v*((e.key==='ArrowDown')-(e.key==='ArrowUp'));bound(a)})}}
 function download(url,name){let a=document.createElement('a');a.href=url;a.download='Sample-Board.'+name;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)}
 $('png').onclick=()=>{const area=exportView18(),k=3600/Math.max(area.w,area.h),c=canvas(Math.max(1,Math.round(area.w*k)),Math.max(1,Math.round(area.h*k)));draw(c,false,false,area);c.toBlob(b=>download(URL.createObjectURL(b),'png'))}
-$('save').onclick=()=>download(URL.createObjectURL(new Blob([JSON.stringify({...s,version:7,solarVersion:17,items:s.items.map(a=>a.g===7?{...a,src:images[a.id].src}:a)})],{type:'application/json'})),'json')
+$('save').onclick=()=>download(URL.createObjectURL(new Blob([JSON.stringify({...s,version:7,solarVersion:19,items:s.items.map(a=>a.g===7?{...a,src:images[a.id].src}:a)})],{type:'application/json'})),'json')
 $('openFile').onclick=()=>$('file').click()
 $('file').onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text()),t={boards:data.boards||[{w:data.w,h:data.h},{w:1219.2,h:1219.2}],n:data.n??1,active:0,items:[]},valid=x=>Number.isFinite(x)&&x>=1&&x<=30480,seen=new Set,ids=new Map;t.placed=[]
 if(![1,2,3,4,5].includes(t.n)||!Array.isArray(t.boards)||t.boards.length<t.n||t.boards.length>5||!t.boards.every(d=>valid(d.w)&&valid(d.h)&&Math.min(d.w,d.h)>=30)||!Array.isArray(data.items)||data.items.length>500)throw 0
@@ -2489,6 +2790,10 @@ init().then(()=>{const show=()=>{if(/^#street-demo$/i.test(location.hash)&&!s.pl
  const sample=[[43,382],[47,737],[48,1032]]
  for(const [id,y] of sample)place(s.items.find(a=>a.id===id),{x:current().w/2,y,b:0})
  $('see3').click();return
+}
+if(!s.placed.length&&s.n===1&&location.hash.startsWith('#mounted-')){
+ const sample=s.items.find(a=>catalog[a.id]?.flood&&catalog[a.id].slug===location.hash.slice(9).toLowerCase())
+ if(sample){$('solarTab').click();place(sample);$('see3').click();return}
 }
 if(location.hash.toLowerCase()==='#solar'){if(phone()&&!$('mobilePanel').open)$('dock').querySelector('button').click();$('solarTab').click();return}
 const id=catalog.findIndex(p=>p.slug&&p.slug===location.hash.slice(1).toLowerCase())
