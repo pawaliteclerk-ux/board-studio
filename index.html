@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v17</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BSLight Board Studio · v18</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#192538;font:14px 'Segoe UI',Arial,sans-serif;--blue:#245ee8;--line:#dfe4ed;--muted:#657389;display:flex;flex-direction:column;height:100dvh;overflow:hidden}header,.row,button,nav,.tools,footer{display:flex;align-items:center;gap:9px}header{padding:0 22px;height:68px;border-bottom:1px solid var(--line);flex:none}b{font-size:18px;letter-spacing:-.55px}.badge{background:#edf3ff;color:var(--blue);font-size:11px;font-weight:700;padding:4px 7px;border-radius:5px}.grow{flex:1}button,input,select{font:inherit;color:inherit;border:1px solid #d9dfea;border-radius:8px;background:white;height:35px;padding:0 11px;min-width:0}button{cursor:pointer;justify-content:center;font-weight:550;font-size:13px;white-space:nowrap}button:hover,.tile:hover{background:#f1f6ff;border-color:#90b0fa;color:var(--blue)}button:disabled{opacity:.35;cursor:default}.primary,.primary:hover{background:var(--blue);color:white;border-color:transparent}.flat{border-color:transparent;background:transparent;padding:0 7px}svg{width:17px;height:17px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.brand{background:var(--blue);color:white;border-radius:10px;width:36px;height:36px;padding:6px;margin-right:3px}.sep{height:22px;border-left:1px solid var(--line);margin:0 6px}main{display:flex;min-height:0;flex:1}aside{width:276px;flex:none;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:21px 16px 12px;gap:13px}h2{font-size:16px;margin:0;letter-spacing:-.3px}.sub,footer,.hint{color:var(--muted);font-size:12px}.search{border:1px solid var(--line);border-radius:8px;padding-left:10px;color:#75849b;gap:0}.search input{border:none;width:100%;color:#203048}.tabs{display:flex;gap:4px;background:#eef1f6;padding:3px;border-radius:9px}.tabs button{flex:1;border:none;height:29px;background:none;font-size:12px;color:var(--muted);padding:0 4px}.tabs .active{color:#223047;background:white;box-shadow:0 1px 3px #1724451c}#list{overflow:auto;scrollbar-width:thin;flex:1;padding:0 3px 12px 0;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-content:start}.group{grid-column:1/-1;font-size:11px;letter-spacing:1px;font-weight:650;color:var(--muted);margin:9px 0 2px;text-transform:uppercase}.tile{display:block;text-align:left;height:112px;position:relative;padding:7px;font-size:12px;touch-action:pan-y;overflow:hidden;text-overflow:ellipsis}.tile img{width:100%;height:61px;object-fit:contain;display:block;margin-bottom:4px;pointer-events:none}.tile small{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:3px}.tile i{position:absolute;right:4px;top:4px;border:1px solid #e0e6f0;background:white;color:var(--blue);width:19px;height:19px;border-radius:5px;font:16px/17px Arial;text-align:center}.chosen{outline:2px solid var(--blue);outline-offset:-2px}section{flex:1;display:flex;flex-direction:column;min-width:0;background:#f3f5fa}nav{padding:12px 18px;background:white;border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:13px}label{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}input[type=number]{width:72px;padding:0 5px 0 9px;color:#192538}#space{position:relative;flex:1;overflow:auto;background:radial-gradient(#d5dbe6 .85px,transparent 1px) 0 0/18px 18px}#stage{position:relative;display:grid;place-items:center;min-width:100%;min-height:100%}#frame{position:relative;box-shadow:0 12px 28px #27355022,0 2px 6px #27355020}canvas{display:block;width:100%;height:100%;touch-action:none}.measure{position:absolute;display:flex;align-items:center;justify-content:center;color:#526078;gap:10px;font-size:12px;font-weight:600;white-space:nowrap;pointer-events:none}.measure:before,.measure:after{content:'';height:9px;background:linear-gradient(#a6b1c3,#a6b1c3) center/100% 1px no-repeat;flex:1;border-left:1px solid #a6b1c3}.measure:after{transform:rotate(180deg)}#mw{top:-32px;width:100%}#mh{left:-34px;top:50%;transform:translate(-50%,-50%) rotate(-90deg)}.tools{padding:9px 14px;background:white;border-top:1px solid var(--line);min-height:56px;flex-wrap:wrap;font-size:13px}footer{padding:9px 16px;border-top:1px solid var(--line);background:#fff}.hot{background:#edf4ff;box-shadow:inset 0 0 0 2px var(--blue)}#ghost{position:fixed;pointer-events:none;z-index:5;opacity:.85;transform:translate(-50%,-50%)}#note{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#17263c;color:white;padding:11px 18px;border-radius:9px;z-index:6}#note:empty{display:none}#grid.active{color:var(--blue);background:#e9f1ff}#list p{grid-column:1/-1;color:var(--muted);line-height:1.6}#sel{flex-wrap:wrap}#sel strong{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:1000px){aside{width:226px;padding:12px 9px}.optional{display:none}nav,header,.tools{gap:5px;padding:8px}button{padding:0 7px}.tile{font-size:11px}}
@@ -248,13 +248,13 @@
 @media(max-height:490px) and (orientation:landscape){.phone #solarBar{gap:5px;justify-content:center;padding:2px}.phone #solarBar .spec17{width:auto}.phone #solarHelp{display:none}.phone #solarTools{grid-column:1;grid-row:4}.phone #tray:has(#solarTools:not([hidden])) #upload{display:none}.phone #solarBar button{height:31px;min-height:31px}}
 
 
-</style>
-<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v17</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
+#board{position:absolute;inset:0}#frame>button{z-index:1}#stage{overflow:hidden}#space{overflow-anchor:none}</style>
+<header><svg class="brand" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><b>Board Studio</b><span class="badge optional">2D + 3D · v18</span><span class="sep"></span><span class="sub optional">Sample board</span><span class="grow"></span><button id="see3" title="Preview selected board">3D</button><button class="flat" id="undo" title="Undo (Ctrl Z)" data-i="undo"></button><button class="flat" id="redo" title="Redo (Ctrl Y)" data-i="redo"></button><span class="sep"></span><button id="openFile" title="Open layout" data-i="open"><span class="wide">Open</span></button><button id="save" title="Save editable layout" data-i="save"><span class="wide">Save</span></button><button class="primary" id="png" data-i="down">Export<span class="wide">PNG</span></button></header>
 <main><aside id="tray"><div class="row"><h2>Inventory</h2><span class="grow"></span><span id="count" class="sub"></span></div><div class="row search" data-i="search"><input type="search" id="query" placeholder="Search products or model codes"></div><div class="mobileOnly" id="chips"></div><div class="tabs"><button id="all" class="active">All items</button><button id="solarTab" aria-pressed="false">Solar · 22</button><button id="stored">Stored</button></div><div id="solarTools" hidden><select id="series17" aria-label="Filter solar series"><option value="-4">All solar models (22)</option><option value="11">Street Light</option><option value="12">Street Light Glory Lens</option><option value="13">Flood Light</option><option value="14">Flood Light Glory Lens</option><option value="15">Flood Light ECO</option><option value="16">Flood Light 3C</option></select></div><div id="list"></div><button id="upload" data-i="plus">Add product</button></aside>
 <section><div class="settings"><select id="target" aria-label="Selected board"></select><button id="addBoard" class="primary" data-i="plus">Add board</button><button id="removeBoard" title="Return this board’s products to inventory and remove it">Remove</button><span class="grow"></span><label>Logo<select id="logo" aria-label="Logo width"><option value="1.3">1.3 ft</option><option value="1.5">1.5 ft</option><option value="1.8">1.8 ft</option><option value="2" id="large">2 ft</option></select></label><label>Footer<select id="foot" aria-label="Footer style"><option value="0">None</option><option value="1">1</option><option value="2">2</option></select></label><div id="papers" class="row" aria-label="Background"><span>Background</span><button id="paper1" title="Original stripes" aria-label="Original stripes"></button><button id="paper2" title="BG2 · Folds" aria-label="BG2 · Folds"></button><button id="paper3" title="BG3 · Gradient" aria-label="BG3 · Gradient"></button><button id="paper4" title="BG4 · Waves" aria-label="BG4 · Waves"></button></div><button class="mobileOnly" id="sizeBtn"></button></div><nav><label>W<input id="w" type="number" step="any"></label><button id="swap" class="flat" title="Swap width and height" data-i="swap"></button><label>H<input id="h" type="number" step="any"></label><select id="unit" aria-label="Board units"><option>ft</option><option>mm</option><option>in</option></select><select id="preset" aria-label="Preset size"><option value="">Presets</option><option>2 × 4 ft</option><option>4 × 4 ft</option><option>4 × 8 ft</option><option>3 × 5 ft</option></select><span class="grow"></span><button class="flat" id="grid" data-i="grid" title="Toggle 6 inch grid"><span class="optional">Grid</span></button><button id="empty" class="optional">Store this board</button><button id="clearAll" title="Move everything to inventory" data-i="box">Store all</button><button class="flat" id="reset" title="Reset to one empty 2 × 4 ft board" data-i="reset"></button></nav>
-<div id="solarBar" hidden><div class="spec17"><b id="solarCaption"></b><span id="lampSize16"></span><span id="solarSize"></span><span id="solarHelp"></span></div><div class="parts17"><button id="rotatePanel" title="Rotate panel 90°" aria-label="Rotate panel 90 degrees">↻ Panel</button><button id="resetPanel" title="Restore the default panel position">Reset panel</button></div><button id="panel2D" class="panelSwitch" aria-controls="board"></button></div><div id="space"><div id="stage"><div id="frame"><div class="measure" id="mw"></div><div class="measure" id="mh"></div><button id="label0"></button><button id="label1"></button><button id="label2"></button><button id="label3"></button><button id="label4"></button><canvas id="board"></canvas></div></div></div>
-<div class="tools"><div id="sel" class="row"></div><span class="grow"></span><button id="minus" class="flat" title="Zoom out">−</button><span id="zoom"></span><button id="plus" class="flat" title="Zoom in">+</button><button id="fit" data-i="fit">Fit</button></div>
-<footer><span id="status"></span><span class="grow"></span><span>Drag back to inventory to store · Arrow keys to nudge</span></footer><div class="mobileOnly" id="dock"></div></section></main><dialog id="mobilePanel" aria-labelledby="panelTitle"><div id="grip"><div class="row"><h2 id="panelTitle"></h2><span id="panelCount" class="sub"></span><span class="grow"></span><button class="flat" id="closePanel" aria-label="Close panel" autofocus>×</button></div></div><div class="mp" id="boardPane"></div><div class="mp" id="designPane"></div><div class="mp" id="morePane"></div></dialog><div id="note"></div><input hidden type="file" accept="image/png,image/webp,image/jpeg" id="photo"><input hidden type="file" accept=".json" id="file">
+<div id="solarBar" hidden><div class="spec17"><b id="solarCaption"></b><span id="lampSize16"></span><span id="solarSize"></span><span id="solarHelp"></span></div><div class="parts17"><button id="rotatePanel" title="Rotate panel 90°" aria-label="Rotate panel 90 degrees">↻ Panel</button><button id="resetPanel" title="Restore the default panel position">Reset panel</button></div><button id="panel2D" class="panelSwitch" aria-controls="board"></button></div><div id="space"><div id="stage"><div id="frame"><div class="measure" id="mw"></div><div class="measure" id="mh"></div><button id="label0"></button><button id="label1"></button><button id="label2"></button><button id="label3"></button><button id="label4"></button><canvas id="board" aria-label="Board workspace. Drag products and panels on or outside the board."></canvas></div></div></div>
+<div class="tools"><div id="sel" class="row"></div><span class="grow"></span><button id="minus" class="flat" title="Zoom out">−</button><span id="zoom"></span><button id="plus" class="flat" title="Zoom in">+</button><button id="fit" title="Fit boards and all visible products" data-i="fit">Fit</button></div>
+<footer><span id="status"></span><span class="grow"></span><span>Drag beyond board edges · Arrow keys to nudge</span></footer><div class="mobileOnly" id="dock"></div></section></main><dialog id="mobilePanel" aria-labelledby="panelTitle"><div id="grip"><div class="row"><h2 id="panelTitle"></h2><span id="panelCount" class="sub"></span><span class="grow"></span><button class="flat" id="closePanel" aria-label="Close panel" autofocus>×</button></div></div><div class="mp" id="boardPane"></div><div class="mp" id="designPane"></div><div class="mp" id="morePane"></div></dialog><div id="note"></div><input hidden type="file" accept="image/png,image/webp,image/jpeg" id="photo"><input hidden type="file" accept=".json" id="file">
 <dialog id="export13" style="border:none;padding:12px;border-radius:14px;max-width:94vw"><img id="image13" alt="Board PNG preview" style="display:block;max-width:86vw;max-height:65dvh;margin:auto"><p style="font-size:13px;text-align:center">On mobile, press and hold the image to save it.</p><form method="dialog" style="display:flex;gap:12px;justify-content:center"><a id="download13" style="background:#1755d2;color:white;padding:12px;border-radius:8px;text-decoration:none">Save PNG</a><button>Back</button></form></dialog><dialog id="viewer"><div class="row"><b id="viewTitle"></b><span class="grow"></span><button id="magnify" title="Zoom">1×</button><button id="save3">PNG</button><button id="exit3">Close</button></div><div id="modelbar"><div class="which"><button id="whole14">Board</button><button id="part14">Street light</button><button id="solar16tab">Solar</button></div><select id="solar16pick" aria-label="Solar model" hidden><option value="51">Street 200W</option><option value="52">Street 400W</option><option value="53">Street 600W</option><option value="54">Street Glory Lens 300W</option><option value="55">Street Glory Lens 500W</option><option value="56">Street Glory Lens 700W</option><option value="57">Flood 150W</option><option value="58">Flood 300W</option><option value="59">Flood 500W</option><option value="60">Flood Glory Lens 120W</option><option value="61">Flood Glory Lens 200W</option><option value="62">Flood Glory Lens 400W</option><option value="63">Flood ECO 120W</option><option value="64">Flood ECO 200W</option><option value="65">Flood ECO 400W</option><option value="66">Flood ECO 600W</option><option value="67">Flood ECO 800W</option><option value="68">Flood ECO 1000W</option><option value="69">Flood 3C 60W</option><option value="70">Flood 3C 120W</option><option value="71">Flood 3C 200W</option><option value="72">Flood 3C 400W</option></select><select id="solarCopy" aria-label="Solar light on board" hidden></select><select id="watt14" aria-label="Street light model"><option value="42">ULTRA 100W</option><option value="43">ULTRA 150W</option><option value="44">ULTRA 200W</option><option value="45">ECO 100W</option><option value="46">ECO 150W</option><option value="47">ECO 200W</option><option value="48">EVOLUTION 100W</option><option value="49">EVOLUTION 150W</option><option value="50">EVOLUTION 200W</option></select><span id="spec14"></span><button id="place14">Add to board</button><button id="panel3D" class="panelSwitch" aria-controls="projection" hidden></button><div id="solarSpec" hidden></div></div><canvas id="projection"></canvas><div class="row"><button id="front3">Front</button><button id="left3">Left 35°</button><button id="angle3">Right 35°</button><button id="side3">Side</button><button id="fifth14" hidden>Mount</button><button id="sixth14" hidden>Low</button></div><small id="note3">Mounts, tilt and recessed rims are estimated. Custom photos are flat.</small></dialog><script type="text/javascript">/*The MIT License
 
 Copyright © 2010-2023 three.js authors
@@ -308,9 +308,14 @@ const current=()=>s.boards[s.active],gap=()=>s.n>1?Math.max(...s.boards.map(b=>b
 function logoAllowed(d,l){return (l!==2||d.w>609.600001)&&l*304.8<=d.w+.000001&&d.h>=l*304.8*303/975+22}
 function normalize(d){if(![0,1,2].includes(d.foot))d.foot=0;if(![1.3,1.5,1.8,2].includes(d.logo)||!logoAllowed(d,d.logo))d.logo=[1.8,1.5,1.3].find(l=>logoAllowed(d,l))||1.3;if(![1,2,3,4].includes(d.paper))d.paper=1}
 const logoWidth=d=>Math.min(d.logo*304.8,d.w,Math.max(1,(d.h-22)*975/303)),topSpace=d=>logoWidth(d)*303/975+20
+// Limit malformed or wildly distant coordinates without constraining parts to the board.
+const coord18=v=>clamp(Number.isFinite(v)?v:0,-60960,60960)
 function bound(a){
-if(solar16(a.id)){const d=s.boards[a.b];clampPart(a,d,true);if(Number.isFinite(a.px))setPanel(a,a.px,a.py,a.pr,true);return true}let [w,h]=size(a),d=s.boards[a.b],top=topSpace(d);if(w>d.w+.01||h>bottom(d)-top+.01){a.on=false;return false}a.x=clamp(a.x,w/2,d.w-w/2);a.y=clamp(a.y,top+h/2,bottom(d)-h/2);return true}
-function reflow(){let count=0;for(let a of s.placed)if(a.on&&a.b===s.active&&!bound(a))count++;if(count)note(count+' oversized items moved to inventory')}
+ a.x=coord18(a.x);a.y=coord18(a.y)
+ if(Number.isFinite(a.px))setPanel(a,a.px,a.py,a.pr)
+ return true
+}
+function reflow(){for(const a of s.placed)if(a.on&&a.b===s.active)bound(a)}
 $('addBoard').onclick=()=>{if(s.n>=5)return;change(()=>{s.boards.push(fresh());s.active=s.n++;selected=null;z=1})}
 $('removeBoard').onclick=()=>{if(s.n<=1)return;change(()=>{for(let a of s.placed){if(a.b===s.active){a.b=0;a.on=false}else if(a.b>s.active)a.b--}s.boards.splice(s.active,1);s.n--;s.active=Math.min(s.active,s.n-1);selected=null;z=1})}
 $('logo').onchange=e=>{let l=+e.target.value;if(logoAllowed(current(),l))change(()=>{current().logo=l;reflow()});else refresh()}
@@ -318,7 +323,7 @@ for(let j=1;j<=4;j++)$('paper'+j).onclick=()=>change(()=>current().paper=j)
 function choose(i){if(i>=s.n)return;selected=null;s.active=i;refresh()}
 $('target').onchange=e=>choose(+e.target.value)
 $('empty').onclick=()=>change(()=>s.placed.forEach(a=>{if(a.b===s.active)a.on=false}))
-function commit(old){for(const a of s.placed)if(a.on)fitMount17(a);s.placed=s.placed.filter(a=>a.on);if(old!==snapshot()){historyList.push(old);if(historyList.length>60)historyList.shift();future=[]}refresh()}
+function commit(old){s.placed=s.placed.filter(a=>a.on);if(old!==snapshot()){historyList.push(old);if(historyList.length>60)historyList.shift();future=[]}refresh()}
 function change(fn){let old=snapshot();fn();commit(old)}
 function back(from,to){if(!from.length)return;to.push(snapshot());s=JSON.parse(from.pop());selected=null;refresh()}
 $('undo').onclick=()=>back(historyList,future);$('redo').onclick=()=>back(future,historyList)
@@ -344,7 +349,7 @@ function updateSolarBar(){
  $('solarCaption').textContent=p.code
  $('lampSize16').textContent='Lamp '+p.dims
  $('solarSize').textContent=panelInfo(p)
- btn.onclick=()=>change(()=>{a.panelOn=a.panelOn===false;fitMount17(a)})
+ btn.onclick=()=>change(()=>{a.panelOn=a.panelOn===false})
 }
 $('series17').onchange=e=>{filterGroup=Number(e.target.value);$('list').scrollTop=0;list()}
 function solarFilter(on){
@@ -489,33 +494,21 @@ function panelBox(a){
  return {x:a.x+Math.sin(angle)*offset,y:a.y-Math.cos(angle)*offset,
  w:p.aw*a.w/p.w,h:(p.along*Math.cos(tilt)+p.panel[2]*Math.sin(tilt))*a.h/p.h,r:a.r}
 }
-function clampPart(q,d,allowEdge=false){
+function clampPart(q,d){
  const [w,h]=size(q)
  for(const [key,len,lim] of [['x',w,d.w],['y',h,d.h]]){
-  const margin=Math.min(lim/2,allowEdge?0:len/2)
+  const margin=Math.min(lim/2,len/2)
   q[key]=clamp(q[key],margin,lim-margin)
  }
  return q
 }
-function setPanel(a,x,y,r=0,edge=false){
- const p=catalog[a.id],q=clampPart({x,y,r,w:p.pw,h:p.ph},s.boards[a.b],edge)
- a.px=q.x;a.py=q.y;a.pr=r
+function setPanel(a,x,y,r=0){
+ a.px=coord18(x);a.py=coord18(y);a.pr=r
 }
-function fitMount17(a){
+function parkPanel(a){
  const p=catalog[a.id],d=s.boards[a.b]
- if(!p||!p.panel||p.flood||a.panelOn===false||Number.isFinite(a.px))return
- const q=panelBox(a)
- if(q.x<0||q.x>d.w||q.y<0||q.y>d.h){
-  parkPanel(a,true)
-  note('Panel placed separately to keep it on the board.')
- }
-}
-function parkPanel(a,separate=false){
- const p=catalog[a.id],d=s.boards[a.b]
- if(!p.flood&&!separate){
+ if(!p.flood){
   delete a.px;delete a.py;delete a.pr
-  const q=panelBox(a),fit=clampPart({...q},d)
-  a.x+=fit.x-q.x;a.y+=fit.y-q.y;clampPart(a,d,true)
   return
  }
  const [w,h]=size(a),sides=[
@@ -523,8 +516,8 @@ function parkPanel(a,separate=false){
   [a.x+w/2+20+p.pw/2,a.y],[a.x-w/2-20-p.pw/2,a.y]]
  let best,score=Infinity
  for(let [x,y] of sides){
-  const q=clampPart({x,y,w:p.pw,h:p.ph,r:0},d)
-  const diff=Math.abs(q.x-x)+Math.abs(q.y-y)
+  const q={x,y,w:p.pw,h:p.ph,r:0},inside={...q};clampPart(inside,d)
+  const diff=Math.abs(inside.x-x)+Math.abs(inside.y-y)
   if(diff<score){score=diff;best=q}
  }
  setPanel(a,best.x,best.y)
@@ -559,31 +552,13 @@ function slotSolar(a,point,source){
  }
  if(point&&Number.isFinite(source.px))setPanel(a,source.px+a.x-source.x,source.py+a.y-source.y,source.pr)
  else if(p.flood)parkPanel(a)
- if(on&&p.pw>d.w)note('Panel is wider than this board. Use a wider board for a full-size view.')
+
 }
 function inPart(q,p){
  const t=q.r*Math.PI/180,c=Math.cos(t),u=Math.sin(t),dx=p.x-q.x,dy=p.y-q.y
  return Math.abs(dx*c+dy*u)<=q.w/2&&Math.abs(dy*c-dx*u)<=q.h/2
 }
-function hit17(p){
- if(!p.ok)return
- const candidates=s.placed.filter(a=>a.b===p.b&&a.on).reverse()
- for(const a of candidates)if(inPart(a,p))return {a}
- for(const a of candidates)if(solar16(a.id)&&a.panelOn!==false&&inPart(panelBox(a),p))return {a,panel:true}
-}
-function dragSolar(d,p){
- const a=d.a,board=s.boards[p.b]
- if(d.panel){
-  if(a.b!==p.b)return
-  if(!d.moved&&Math.hypot(d.startX-p.x,d.startY-p.y)*scale<3)return
-  d.moved=true
-  setPanel(a,p.x-d.dx,p.y-d.dy,d.rotation,true)
- }else{
-  const moved=a.b!==p.b,was={x:a.x,y:a.y}
-  a.b=s.active=p.b;a.x=p.x-d.dx;a.y=p.y-d.dy;clampPart(a,board,true)
-  if(moved&&Number.isFinite(a.px))setPanel(a,a.px+a.x-was.x,a.py+a.y-was.y,a.pr)
- }
-}
+
 function panelOutline(ctx,q){
  ctx.save();ctx.translate(q.x,q.y);ctx.rotate(q.r*Math.PI/180)
  ctx.lineWidth=1.4/scale;ctx.strokeStyle='#fff';ctx.setLineDash([6/scale,4/scale])
@@ -615,14 +590,14 @@ function setupSolarBar17(a){
  const rotate=$('rotatePanel'),reset=$('resetPanel')
  rotate.hidden=reset.hidden=!on
  reset.textContent=p.flood?'Reset panel':linked?'Detach':'Reattach'
- reset.title=linked?'Place the panel separately on the board':'Restore the default panel position'
+ reset.title=linked?'Move the panel independently':'Restore the default panel position'
  reset.onclick=()=>change(()=>{
   if(!linked)return parkPanel(a)
   const q=panelBox(a)
   setPanel(a,q.x,q.y,0)
  })
- rotate.onclick=()=>change(()=>{const q=panelBox(a);setPanel(a,q.x,q.y,(q.r+90)%360,true)})
- $('solarHelp').textContent=!on?'Drag lamp to move':linked?'Drag panel to detach':'Drag lamp or panel separately'
+ rotate.onclick=()=>change(()=>{const q=panelBox(a);setPanel(a,q.x,q.y,(q.r+90)%360)})
+ $('solarHelp').textContent=!on?'Drag on or outside the board':linked?'Drag panel to detach':'Drag either part beyond the board'
 }
 function restoreSolar(a,row,version){
  const p=catalog[a.id]
@@ -721,16 +696,17 @@ function preview3(j){
  mode3=j
  ;['front3','angle3','side3'].forEach((id,i)=>{$(id).classList.toggle('active',i===j);$(id).setAttribute('aria-pressed',String(i===j))})
  const d=s.boards[s.active],C=[1,.68,0][j],S=-Math.sqrt(1-C*C),items=s.placed.filter(a=>a.on&&a.b===s.active)
- let left=0,right=C*d.w-18*S
+ const ext=extent18(s.active)
+ let left=C*ext.l,right=Math.max(C*d.w-18*S,(C||.16)*ext.r)
  for(let a of items){
   let p=catalog[a.id],{front,back}=profile(a),extent=p?.l?p.l*a.h/p.h*1.02:front
-  left=Math.min(left,S*extent+C*Math.max(0,a.x-size(a)[0]/2))
+  left=Math.min(left,S*extent+C*(a.x-size(a)[0]/2))
   right=Math.max(right,C*d.w+back*S)
  }
  let W=right-left,H=d.h,o=$('projection'),c=o.getContext('2d')
  o.width=o.clientWidth*2;o.height=o.clientHeight*2
- let k=.92*Math.min(o.width/W,o.height/H)
- c.setTransform(k,0,0,k,(o.width-k*W)/2-left*k,(o.height-k*H)/2)
+ let k=.92*Math.min(o.width/W,o.height/ext.h)
+ c.setTransform(k,0,0,k,(o.width-k*W)/2-left*k,(o.height-k*ext.h)/2-k*ext.t)
  c.fillStyle='#72171d';c.fillRect(C*d.w,0,-18*S,H)
  if(C){
   if(!boardTexture){
@@ -2082,7 +2058,9 @@ function build(){
  model.scale.set(a.w/(p?.w||1),a.h/(p?.h||1),p?a.h/p.h:1)
  }
  scene.updateMatrixWorld(true)
- bounds=R
+ const ext=extent18(s.active)
+ bounds=Math.max(R,ext.w,ext.h)
+ cam.far=12*bounds
 }
 function render(j=mode){
  if(!dialog.open)return
@@ -2122,12 +2100,16 @@ $('save3').onclick=()=>{let a=$('download13');a.download=(detail&&solar16(modelI
 if(typeof ResizeObserver==='function')new ResizeObserver(()=>render()).observe(out)
 })();
 
-function draw(c=board,edit=true,flatOnly=false){
+function draw(c=board,edit=true,flatOnly=false,viewport=view18){
 
-let ctx=c.getContext('2d'),k=c.width/(flatOnly?s.boards[s.active].w:total()),v=c.height/(flatOnly?s.boards[s.active].h:high())
-ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,c.width,c.height);ctx.setTransform(k,0,0,v,0,0)
+const area=flatOnly?{...current(),l:0,t:0}:viewport
+if(!area)return
+const ctx=c.getContext('2d'),k=c.width/area.w,v=c.height/area.h
+ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,c.width,c.height)
+ctx.setTransform(k,0,0,v,-area.l*k,-area.t*v)
 for(let i=0;i<s.n;i++){
 if(flatOnly&&i!==s.active)continue;let {w:W,h:H}=s.boards[i];ctx.save();ctx.translate(flatOnly?0:offset(i),0)
+ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip()
 let d=s.boards[i];if(d.paper>1){ctx.drawImage(papers[d.paper],0,0,W,H)}else{
 let bg=ctx.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#91161b');bg.addColorStop(.54,'#cc2027');bg.addColorStop(1,'#861d1a')
 ctx.fillStyle=bg;ctx.fillRect(0,0,W,H)
@@ -2139,21 +2121,30 @@ if(grid&&edit){ctx.strokeStyle='#ffffff50';ctx.lineWidth=1/scale;ctx.beginPath()
 
 let fw=footerWidth(d);if(fw>0)ctx.drawImage(feet[d.foot],(W-fw)/2,bottom(d),fw,H-bottom(d))
 let lw=logoWidth(d);ctx.drawImage(logoImg,54,138,975,303,(W-lw)/2,10,lw,lw*303/975)
-if(!flatOnly){
- ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip()
- const items=s.placed.filter(a=>a.on&&a.b===i)
- for(const a of items)if(solar16(a.id))looseArt(ctx,a)
- for(const a of items){ctx.save();ctx.translate(a.x,a.y);ctx.rotate(a.r*Math.PI/180);if(catalog[a.id]?.l||solar16(a.id))mounted(ctx,{...a,x:0,y:0,r:0},1,0);else ctx.drawImage(images[a.id],-a.w/2,-a.h/2,a.w,a.h);ctx.restore()}
- if(edit&&sel()?.b===i&&solar16(sel().id)&&sel().panelOn!==false)panelOutline(ctx,panelBox(sel()))
+ctx.restore()
 }
+if(flatOnly)return
+const items=s.placed.filter(a=>a.on)
+for(const a of items)if(solar16(a.id)){
+ ctx.save();ctx.translate(offset(a.b),0);looseArt(ctx,a);ctx.restore()
+}
+for(const a of items){
+ ctx.save();ctx.translate(offset(a.b)+a.x,a.y);ctx.rotate(a.r*Math.PI/180)
+ if(catalog[a.id]?.l||solar16(a.id))mounted(ctx,{...a,x:0,y:0,r:0},1,0)
+ else ctx.drawImage(images[a.id],-a.w/2,-a.h/2,a.w,a.h)
+ ctx.restore()
+}
+if(edit&&sel()){
+ const i=sel().b;ctx.save();ctx.translate(offset(i),0)
+ if(solar16(sel().id)&&sel().panelOn!==false)panelOutline(ctx,panelBox(sel()))
 let a=sel();if(edit&&a&&a.b===i){ctx.translate(a.x,a.y);ctx.rotate(a.r*Math.PI/180);for(let [ink,l] of [['#fff',3],['#2461ff',1.5]]){ctx.strokeStyle=ink;ctx.lineWidth=l/scale;ctx.strokeRect(-a.w/2,-a.h/2,a.w,a.h)}if(phone()){ctx.fillStyle='#fff';ctx.lineWidth=1.8/scale;for(let x of [-a.w/2,a.w/2])for(let y of [-a.h/2,a.h/2]){ctx.beginPath();ctx.arc(x,y,4/scale,0,2*Math.PI);ctx.fill();ctx.stroke()}}}
 ctx.restore()
 }
 }
 function labels(){
-for(let i=0;i<5;i++){let el=$('label'+i),d=s.boards[i];if(i>=s.n){el.style.display='none';continue}el.textContent=d.w*scale<110?'#'+(i+1):'Board '+(i+1)+' · '+fmt(d.w)+' × '+fmt(d.h)+' '+$('unit').value;Object.assign(el.style,{position:'absolute',top:'-32px',height:'26px',left:(offset(i)+d.w/2)*scale+'px',transform:'translateX(-50%)',maxWidth:Math.max(28,d.w*scale+gap()*scale*.7)+'px',overflow:'hidden',fontSize:innerWidth<700?'10px':'12px',color:i===s.active?'#184fc4':'#596a80',borderColor:i===s.active?'#82a7ff':'#ccd5e1',display:i>=s.n?'none':'flex'});el.onclick=()=>choose(i)}
+for(let i=0;i<5;i++){let el=$('label'+i),d=s.boards[i];if(i>=s.n){el.style.display='none';continue}el.textContent=d.w*scale<110?'#'+(i+1):'Board '+(i+1)+' · '+fmt(d.w)+' × '+fmt(d.h)+' '+$('unit').value;Object.assign(el.style,{position:'absolute',top:Math.max(2,(extent18().t-view18.t)*scale-36)+'px',height:'26px',left:(offset(i)+d.w/2-view18.l)*scale+'px',transform:'translateX(-50%)',maxWidth:Math.max(28,d.w*scale+gap()*scale*.7)+'px',overflow:'hidden',fontSize:innerWidth<700?'10px':'12px',color:i===s.active?'#184fc4':'#596a80',borderColor:i===s.active?'#82a7ff':'#ccd5e1',display:i>=s.n?'none':'flex'});el.onclick=()=>choose(i)}
 }
-function fit(){let pad=phone()?(s.n===1?34:74):114;scale=Math.max(.001,Math.min((space.clientWidth-pad)/total(),(space.clientHeight-pad+6)/high())*z);let w=total()*scale,h=high()*scale;Object.assign($('stage').style,{width:w+pad+'px',height:h+pad-6+'px'});Object.assign($('frame').style,{width:w+'px',height:h+'px'});$('mh').style.width=h+'px';board.width=Math.max(1,Math.round(w*2));board.height=Math.max(1,Math.round(h*2));$('zoom').textContent=Math.round(z*100)+'%';labels();draw()}
+
 function resize(w,h){if(!(w>=30&&h>=30&&w<=30480&&h<=30480)){note('Choose a size between 30 mm and 100 ft.');refresh();return}change(()=>{let count=0;for(let a of s.placed)if(a.b===s.active){a.x*=w/current().w;a.y*=h/current().h;if(Number.isFinite(a.px)){a.px*=w/current().w;a.py*=h/current().h}}current().w=w;current().h=h;normalize(current());reflow();z=1})}
 $('w').onchange=e=>resize(+e.target.value*unit(),current().h);$('h').onchange=e=>resize(current().w,+e.target.value*unit());$('swap').onclick=()=>resize(current().h,current().w);$('unit').onchange=()=>refresh();$('preset').onchange=e=>{let v=e.target.value.match(/\d+/g);if(v)resize(v[0]*304.8,v[1]*304.8);e.target.selectedIndex=0}
 function list(){
@@ -2179,8 +2170,8 @@ let a=sel(),bar=$('sel');if(!a){selected=null;bar.innerHTML='<span class="sub">S
 else{
 bar.innerHTML='<strong></strong><label>W<input id="pw" type="number" min="1"></label><label>H<input id="ph" type="number" min="1">mm</label><button id="turn" title="Rotate clockwise (R)">↻ 90°</button><label>Angle<input id="angle" aria-label="Angle in degrees" type="number" step="any">°</label><button id="copy">Duplicate</button><button id="store">Store</button>'
 bar.firstChild.textContent=a.name
-for(let k of ['w','h']){let input=$('p'+k);if(solar16(a.id))input.title='Lamp footprint on the board in mm';input.step="any";input.value=+a[k].toFixed(2);input.onchange=()=>change(()=>{let v=+input.value;if(v>=1&&v<=30480){a[k]=v;if(!bound(a))note('Too large for this board. Product stored.')}else note('Enter 1–30480 mm')})}
-function rotate(v){change(()=>{let old=a.r;if(!Number.isFinite(v))return;a.r=((v%360)+360)%360;if(!bound(a)){a.r=old;a.on=true;note('Not enough space at that angle. Try a larger board.')}})}
+for(let k of ['w','h']){let input=$('p'+k);if(solar16(a.id))input.title='Lamp footprint on the board in mm';input.step="any";input.value=+a[k].toFixed(2);input.onchange=()=>change(()=>{let v=+input.value;if(v>=1&&v<=30480){a[k]=v;bound(a)}else note('Enter 1–30480 mm')})}
+function rotate(v){change(()=>{let old=a.r;if(!Number.isFinite(v))return;a.r=((v%360)+360)%360;bound(a)})}
 $('turn').onclick=()=>rotate(a.r+90)
 $('angle').value=+a.r.toFixed(3)
 $('angle').onchange=e=>rotate(+e.target.value)
@@ -2188,13 +2179,124 @@ $('copy').onclick=()=>place({...a,on:false},{x:a.x+30,y:a.y+30,b:a.b})
 $('store').onclick=()=>change(()=>a.on=false)
 }toolbar9(a);updateSolarBar();list();fit()
 }
+// Keep saved coordinates relative to a board. The view and image export have
+// their own origins, so an overhang never changes the board's physical size.
+let view18
+function partBounds(a){
+ const p=catalog[a.id]
+ const parts=[a]
+ if(p?.panel&&a.panelOn!==false){
+  parts.push(panelBox(a))
+  if(!p.flood&&!Number.isFinite(a.px)){
+   const h=p.ah*a.h/p.h,d=(h-a.h)/2,t=a.r*Math.PI/180
+   parts.push({w:p.aw*a.w/p.w,h,r:a.r,x:a.x+d*Math.sin(t),y:a.y-d*Math.cos(t)})
+  }
+ }
+ let l=Infinity,t=Infinity,r=-Infinity,b=-Infinity
+ for(const q of parts){
+  const [w,h]=size(q)
+  l=Math.min(l,q.x-w/2);t=Math.min(t,q.y-h/2)
+  r=Math.max(r,q.x+w/2);b=Math.max(b,q.y+h/2)
+ }
+ return {l,t,r,b}
+}
+function extent18(index=null){
+ const single=index!==null
+ let l=0,t=0,r=single?s.boards[index].w:total(),b=single?s.boards[index].h:high()
+ for(const a of s.placed){
+  if(!a.on||(single&&a.b!==index))continue
+  const off=single?0:offset(a.b),box=partBounds(a)
+  l=Math.min(l,off+box.l);r=Math.max(r,off+box.r)
+  t=Math.min(t,box.t);b=Math.max(b,box.b)
+ }
+ return {l,t,r,b,w:r-l,h:b-t}
+}
+function exportView18(){
+ const box=extent18()
+ const over=box.l<-.001||box.t<-.001||box.r>total()+.001||box.b>high()+.001
+ const pad=over?Math.max(box.w,box.h)*.015:0
+ return {l:box.l-pad,t:box.t-pad,w:box.w+pad*2,h:box.h+pad*2}
+}
+function fit(){
+ const box=extent18(),cw=space.clientWidth,ch=space.clientHeight
+ if(!cw||!ch)return
+ const mobile=phone(),px=Math.min(cw*.13,mobile?24:60)
+ const py=Math.min(ch*.18,Math.max(mobile&&s.n===1?27:53,ch*.10))
+ scale=Math.max(.0001,Math.min((cw-px*2)/box.w,(ch-py*2)/box.h)*z)
+ const w=Math.max(cw,Math.ceil(box.w*scale+2*px)),h=Math.max(ch,Math.ceil(box.h*scale+2*py))
+ // Keep the board steady while the products fit in the empty workspace.
+ const x=clamp((w-total()*scale)/2,px-box.l*scale,w-px-box.r*scale)
+ const y=clamp((h-high()*scale)/2,py-box.t*scale,h-py-box.b*scale)
+ view18={l:-x/scale,t:-y/scale,w:w/scale,h:h/scale}
+ const dims={width:w+'px',height:h+'px'}
+ Object.assign($('stage').style,dims)
+ Object.assign($('frame').style,dims)
+ const density=Math.min(2,8192/Math.max(w,h),Math.sqrt(16000000/(w*h)))
+ const bw=Math.max(1,Math.round(w*density)),bh=Math.max(1,Math.round(h*density))
+ if(board.width!==bw)board.width=bw
+ if(board.height!==bh)board.height=bh
+ $('zoom').textContent=Math.round(z*100)+'%'
+ labels()
+ draw()
+}
+function point(e){
+ const rect=board.getBoundingClientRect()
+ const gx=view18.l+(e.clientX-rect.left)*view18.w/rect.width
+ const y=view18.t+(e.clientY-rect.top)*view18.h/rect.height
+ let b=s.active,min=Infinity
+ for(let i=0;i<s.n;i++){
+  const d=s.boards[i],x=gx-offset(i)
+  const dist=Math.hypot(x-clamp(x,0,d.w),y-clamp(y,0,d.h))
+  if(dist<min){min=dist;b=i}
+ }
+ return {b,x:gx-offset(b),y,ok:inside(board,e)&&inside(space,e),onBoard:min===0}
+}
+function local18(p,b){
+ return {...p,x:p.x+offset(p.b)-offset(b),b}
+}
+function hit17(p){
+ if(!p.ok)return
+ // Match paint order even if a product overlaps the gap or another board.
+ for(const panel of [false,true]){
+  for(let i=s.placed.length-1;i>=0;i--){
+   const a=s.placed[i]
+   if(!a.on||(panel&&(!solar16(a.id)||a.panelOn===false)))continue
+   const local=local18(p,a.b)
+   if(inPart(panel?panelBox(a):a,local))return {a,panel,local}
+  }
+ }
+}
+function dragSolar(d,p){
+ const a=d.a
+ if(d.panel){
+  const q=local18(p,a.b)
+  if(!d.moved&&Math.hypot(d.startX-q.x,d.startY-q.y)*scale<3)return
+  d.moved=true
+  setPanel(a,q.x-d.dx,q.y-d.dy,d.rotation)
+  return
+ }
+ const worldX=p.x+offset(p.b)-d.dx,y=p.y-d.dy
+ let dest=a.b
+ // Only transfer a lamp when its centre actually enters a different board.
+ // Blank space and a detached panel continue to belong to the original board.
+ for(let i=0;i<s.n;i++){
+  const x=worldX-offset(i),board=s.boards[i]
+  if(x>=0&&x<=board.w&&y>=0&&y<=board.h){dest=i;break}
+ }
+ const x=worldX-offset(dest)
+ if(dest!==a.b&&Number.isFinite(a.px)){
+  setPanel(a,a.px+offset(a.b)-offset(dest),a.py,a.pr)
+ }
+ a.b=s.active=dest;a.x=x;a.y=y;bound(a)
+}
+
 function lift(a){s.active=a.b;let i=s.placed.indexOf(a);if(i>=0)s.placed.splice(i,1);s.placed.push(a);selected=a}
 function place(a,p){change(()=>{
-if(a.on){if(p){const dx=p.x-a.x,dy=p.y-a.y,old={...a};Object.assign(a,p);if(Number.isFinite(a.px))setPanel(a,a.px+dx,a.py+dy,a.pr,true);if(!bound(a))Object.assign(a,old)}lift(a);return}
+if(a.on){if(p){const dx=p.x-a.x,dy=p.y-a.y,old={...a};Object.assign(a,p);if(Number.isFinite(a.px))setPanel(a,a.px+dx,a.py+dy,a.pr);bound(a)}lift(a);return}
 let b=p?.b??s.active,d=s.boards[b]
 let copy={...a,b,on:true,x:p?.x??d.w/2,y:p?.y??(bottom(d)+topSpace(d))/2}
-if(solar16(copy.id)){slotSolar(copy,p,a);clampPart(copy,d,!!p);lift(copy);return}
-if(!bound(copy)){copy.on=true;copy.r=(copy.r+90)%360;if(!bound(copy)){note('Too large. Increase the board size to place this product.');return}}
+if(solar16(copy.id)){slotSolar(copy,p,a);if(!p)clampPart(copy,d);bound(copy);lift(copy);return}
+bound(copy)
 if(!p){
 let [w,h]=size(copy),y0=topSpace(d),y1=bottom(d)
 let occupied=s.placed.filter(v=>v.b===b).map(v=>[v.x,v.y,...size(v)])
@@ -2206,21 +2308,24 @@ if(!found){let n=occupied.length;copy.x+=((n*37)%151)-75;copy.y+=((n*53)%151)-75
 }}
 lift(copy)
 })}
-function point(e){let r=board.getBoundingClientRect(),x=(e.clientX-r.left)*total()/r.width,y=(e.clientY-r.top)*high()/r.height,b=0;for(let i=1;i<s.n;i++)if(x>=offset(i))b=i;x-=offset(b);return{x,y,b,ok:x>=0&&x<=s.boards[b].w&&y>=0&&y<=s.boards[b].h}}
+
 function inside(el,e){let r=el.getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom}
-function start(e,a,tray){if(drag||e.button!==0)return;e.currentTarget.setPointerCapture(e.pointerId);let p=point(e);drag={a,tray,id:e.pointerId,dx:p.x-a.x,dy:p.y-a.y,x:e.clientX,y:e.clientY,old:snapshot()};if(!tray){lift(a);draw()}}
-board.onpointerdown=e=>{const p=point(e),hit=hit17(p);if(hit){start(e,hit.a,false);if(hit.panel&&drag&&drag.id===e.pointerId){const q=panelBox(hit.a);Object.assign(drag,{panel:true,startX:p.x,startY:p.y,dx:p.x-q.x,dy:p.y-q.y,rotation:q.r})}}else if(p.ok)choose(p.b)}
-board.onpointermove=e=>board.style.cursor=drag?'grabbing':'crosshair'
+function start(e,a,tray){if(drag||e.button!==0)return;e.currentTarget.setPointerCapture(e.pointerId);let p=local18(point(e),a.b);drag={a,tray,id:e.pointerId,dx:p.x-a.x,dy:p.y-a.y,x:e.clientX,y:e.clientY,old:snapshot()};if(!tray){lift(a);draw()}}
+board.onpointerdown=e=>{const p=point(e),hit=hit17(p);if(hit){start(e,hit.a,false);if(hit.panel&&drag&&drag.id===e.pointerId){const q=panelBox(hit.a);Object.assign(drag,{panel:true,startX:hit.local.x,startY:hit.local.y,dx:hit.local.x-q.x,dy:hit.local.y-q.y,rotation:q.r})}}else if(p.ok)choose(p.onBoard?p.b:s.active)}
+board.onpointermove=e=>board.style.cursor=drag?'grabbing':hit17(point(e))?'grab':'crosshair'
 window.onpointermove=e=>{let d=drag;if(!d||e.pointerId!==d.id)return
 let p=point(e),a=d.a
 if(d.tray){if(Math.hypot(e.clientX-d.x,e.clientY-d.y)<5&&!d.ghost)return
 if(!d.ghost){let i=d.ghost=new Image;i.src=images[a.id].src;i.id='ghost';i.style.width=a.w*scale+'px';i.style.height=a.h*scale+'px';i.style.transform="translate(-50%,-50%) rotate("+a.r+"deg)";document.body.append(i)}
 d.ghost.style.left=e.clientX+'px';d.ghost.style.top=e.clientY+'px'
-}else if(solar16(a.id)){if(p.ok)dragSolar(d,p);draw()}else{if(p.ok){let [w,h]=size(a),dest=s.boards[p.b];if(w<=dest.w+.01&&h<=bottom(dest)-topSpace(dest)+.01){a.b=p.b;s.active=p.b;a.x=p.x-d.dx;a.y=p.y-d.dy;bound(a)}}$('tray').classList.toggle('hot',inside($('tray'),e));draw()}}
+}else{
+ if(p.ok)dragSolar(d,p)
+ $('tray').classList.toggle('hot',!d.panel&&inside($('tray'),e));draw()
+}}
 function end(e){let d=drag;if(!d||e.pointerId!==d.id)return;drag=null;d.ghost?.remove();$('tray').classList.remove('hot')
 if(e.type==='pointercancel'){s=JSON.parse(d.old);refresh();return}
 if(d.tray){if(!d.ghost)place(d.a);else if(inside(board,e)&&inside(space,e)&&point(e).ok)place(d.a,point(e));return}
-if(d.panel){commit(d.old);return}if(!d.tray&&point(e).ok&&point(e).b!==d.a.b)note('This product is too large for the other board.');if(inside($('tray'),e)){d.a.on=false;note(d.a.name+' stored')}commit(d.old)}
+if(d.panel){commit(d.old);return}if(inside($('tray'),e)){d.a.on=false;note(d.a.name+' stored')}commit(d.old)}
 window.onpointerup=window.onpointercancel=end
 $('query').oninput=list
 for(let id of ['stored','all'])$(id).onclick=()=>{stored=id==='stored';if(!phone()||id==='all')solarFilter(false);$('all').classList.toggle('active',!stored);$('stored').classList.toggle('active',stored);list()}
@@ -2233,7 +2338,7 @@ if(e.ctrlKey&&['z','y'].includes(e.key)){e.preventDefault();$(e.key==='z'?'undo'
 if(!a)return;if(!e.ctrlKey&&!e.metaKey&&e.key.toLowerCase()==='r')$('turn').click();if(e.key==='Escape'){selected=null;refresh()}if(e.key==='Delete'||e.key==='Backspace')$('store').click()
 if(e.key.startsWith('Arrow')){e.preventDefault();let v=e.shiftKey?10:1;change(()=>{a.x+=v*((e.key==='ArrowRight')-(e.key==='ArrowLeft'));a.y+=v*((e.key==='ArrowDown')-(e.key==='ArrowUp'));bound(a)})}}
 function download(url,name){let a=document.createElement('a');a.href=url;a.download='Sample-Board.'+name;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)}
-$('png').onclick=()=>{let k=3600/Math.max(total(),high()),c=canvas(Math.max(1,total()*k),Math.max(1,high()*k));draw(c,false);c.toBlob(b=>download(URL.createObjectURL(b),'png'))}
+$('png').onclick=()=>{const area=exportView18(),k=3600/Math.max(area.w,area.h),c=canvas(Math.max(1,Math.round(area.w*k)),Math.max(1,Math.round(area.h*k)));draw(c,false,false,area);c.toBlob(b=>download(URL.createObjectURL(b),'png'))}
 $('save').onclick=()=>download(URL.createObjectURL(new Blob([JSON.stringify({...s,version:7,solarVersion:17,items:s.items.map(a=>a.g===7?{...a,src:images[a.id].src}:a)})],{type:'application/json'})),'json')
 $('openFile').onclick=()=>$('file').click()
 $('file').onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text()),t={boards:data.boards||[{w:data.w,h:data.h},{w:1219.2,h:1219.2}],n:data.n??1,active:0,items:[]},valid=x=>Number.isFinite(x)&&x>=1&&x<=30480,seen=new Set,ids=new Map;t.placed=[]
@@ -2351,7 +2456,7 @@ for(let k of ['x','y']){let el=$('pos'+k.toUpperCase());el.value=+a[k].toFixed(1
 $('done').onclick=()=>{selected=null;refresh()}
 const dial=$('dial');dial.value=a.r
 let old
-dial.oninput=()=>{old??=snapshot();let r=a.r;a.r=+dial.value%360;if(!bound(a)){a.on=true;a.r=r} $('angle').value=a.r;draw()}
+dial.oninput=()=>{old??=snapshot();let r=a.r;a.r=+dial.value%360;bound(a); $('angle').value=a.r;draw()}
 dial.onchange=()=>{if(old)commit(old)}
 }
 function setupTouch9(){
